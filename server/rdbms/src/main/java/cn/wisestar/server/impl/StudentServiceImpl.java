@@ -7,6 +7,7 @@ import cn.wisestar.server.core.constant.SectionType;
 import cn.wisestar.server.core.constant.StudentRewardConstants;
 import cn.wisestar.server.core.security.PasswordEncoder;
 import cn.wisestar.server.core.uitls.AnswerJudgeUtil;
+import cn.wisestar.server.core.uitls.EnglishTextbook;
 import cn.wisestar.server.core.uitls.SecurityContextUtils;
 import cn.wisestar.server.domain.dto.CampusScope;
 import cn.wisestar.server.domain.dto.PracticeSubmitRequest;
@@ -386,8 +387,21 @@ public class StudentServiceImpl extends BaseService<StudentMapper, Student> impl
 			view.setId(sub.getId());
 			view.setName(sub.getName());
 			view.setIcon(sub.getIcon());
-			view.setVersions(new ArrayList<>(versionsBySubject.getOrDefault(sub.getId(), Collections.emptySet())));
-			view.setGrades(new ArrayList<>(gradesBySubject.getOrDefault(sub.getId(), Collections.emptySet())));
+			Set<String> versions = versionsBySubject.getOrDefault(sub.getId(), Collections.emptySet());
+			Set<String> grades = gradesBySubject.getOrDefault(sub.getId(), Collections.emptySet());
+			// 英语：只保留合法版本+年级组合（外研版三-六、人教版七-九）
+			if (EnglishTextbook.isEnglishSubject(sub.getName())) {
+				List<StudentPermission> validEnglishPerms = perms.stream()
+						.filter(p -> sub.getId().equals(p.getSubjectId()))
+						.filter(p -> EnglishTextbook.isValidPair(p.getVersion(), p.getGrade()))
+						.collect(Collectors.toList());
+				versions = validEnglishPerms.stream().map(StudentPermission::getVersion)
+						.filter(StringUtils::hasText).collect(Collectors.toSet());
+				grades = validEnglishPerms.stream().map(StudentPermission::getGrade)
+						.filter(StringUtils::hasText).collect(Collectors.toSet());
+			}
+			view.setVersions(new ArrayList<>(versions));
+			view.setGrades(new ArrayList<>(grades));
 			List<String> terms = new ArrayList<>(termsBySubject.getOrDefault(sub.getId(), Collections.emptySet()));
 			view.setTerms(terms.isEmpty() ? new ArrayList<>(Arrays.asList("上册", "下册")) : terms);
 			return view;

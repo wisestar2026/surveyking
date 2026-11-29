@@ -24,8 +24,7 @@ import { PlusOutlined, EditOutlined, DeleteOutlined, RobotOutlined } from '@ant-
 import { usePermission } from '../../utils/usePermission';
 import { getGrammars, saveGrammar, deleteGrammar, enrichGrammar } from '../../api/englishAdmin';
 import {
-  ENGLISH_VERSION_OPTIONS as VERSION_OPTIONS,
-  gradeOptionsOfVersion,
+  gradeOptionsOfVersion, versionOptionsOfGrade, gradeAfterVersion, versionAfterGrade,
 } from '../../utils/englishOptions';
 
 const { Title } = Typography;
@@ -110,12 +109,14 @@ export default function GrammarManagePage() {
   const [editing, setEditing] = useState(null);
   const [form] = Form.useForm();
   const formVersion = Form.useWatch('version', form);
+  const formGrade = Form.useWatch('grade', form);
 
   const [enrichOpen, setEnrichOpen] = useState(false);
   const [enrichLoading, setEnrichLoading] = useState(false);
   const [previews, setPreviews] = useState([]);
   const [aiForm] = Form.useForm();
   const aiVersion = Form.useWatch('version', aiForm);
+  const aiGrade = Form.useWatch('grade', aiForm);
 
   const loadList = () => {
     setLoading(true);
@@ -299,8 +300,22 @@ export default function GrammarManagePage() {
       </Space>
 
       <Space wrap style={{ marginBottom: 16 }}>
-        <Select placeholder="教材版本" allowClear style={{ width: 120 }} value={version || undefined} onChange={setVersion} options={VERSION_OPTIONS} />
-        <Select placeholder="年级" allowClear style={{ width: 100 }} value={grade || undefined} onChange={setGrade} options={gradeOptionsOfVersion(version)} />
+        <Select
+          placeholder="教材版本"
+          allowClear
+          style={{ width: 120 }}
+          value={version || undefined}
+          onChange={(v) => { const nv = v || ''; setVersion(nv); setGrade((g) => gradeAfterVersion(nv, g)); }}
+          options={versionOptionsOfGrade(grade)}
+        />
+        <Select
+          placeholder="年级"
+          allowClear
+          style={{ width: 100 }}
+          value={grade || undefined}
+          onChange={(v) => { const ng = v || ''; setGrade(ng); setVersion((prev) => versionAfterGrade(prev, ng)); }}
+          options={gradeOptionsOfVersion(version)}
+        />
         <Select placeholder="册别" allowClear style={{ width: 90 }} value={term || undefined} onChange={setTerm} options={TERM_OPTIONS} />
         <Input placeholder="单元" allowClear style={{ width: 150 }} value={unit} onChange={(e) => setUnit(e.target.value)} onPressEnter={loadList} />
         <Input placeholder="小节" allowClear style={{ width: 120 }} value={section} onChange={(e) => setSection(e.target.value)} onPressEnter={loadList} />
@@ -411,10 +426,18 @@ export default function GrammarManagePage() {
           </Form.Item>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
             <Form.Item name="version" label="版本" rules={[{ required: true, message: '请选择版本' }]}>
-              <Select options={VERSION_OPTIONS} />
+              <Select
+                options={versionOptionsOfGrade(formGrade)}
+                onChange={(v) => {
+                  if (!gradeAfterVersion(v, form.getFieldValue('grade'))) form.setFieldValue('grade', undefined);
+                }}
+              />
             </Form.Item>
             <Form.Item name="grade" label="年级" rules={[{ required: true, message: '请选择年级' }]}>
-              <Select options={gradeOptionsOfVersion(formVersion)} />
+              <Select
+                options={gradeOptionsOfVersion(formVersion)}
+                onChange={(g) => form.setFieldValue('version', versionAfterGrade(form.getFieldValue('version'), g))}
+              />
             </Form.Item>
             <Form.Item name="term" label="册别">
               <Select allowClear options={TERM_OPTIONS} />
@@ -459,8 +482,22 @@ export default function GrammarManagePage() {
           message="AI 只负责生成预览，确认无误后再入库；同标题会覆盖已有语法点，新标题会新增。"
         />
         <Form form={aiForm} layout="inline" style={{ marginBottom: 12 }}>
-          <Form.Item name="version" rules={[{ required: true }]}><Select style={{ width: 110 }} options={VERSION_OPTIONS} /></Form.Item>
-          <Form.Item name="grade" rules={[{ required: true }]}><Select style={{ width: 100 }} options={gradeOptionsOfVersion(aiVersion)} /></Form.Item>
+          <Form.Item name="version" rules={[{ required: true }]}>
+            <Select
+              style={{ width: 110 }}
+              options={versionOptionsOfGrade(aiGrade)}
+              onChange={(v) => {
+                if (!gradeAfterVersion(v, aiForm.getFieldValue('grade'))) aiForm.setFieldValue('grade', undefined);
+              }}
+            />
+          </Form.Item>
+          <Form.Item name="grade" rules={[{ required: true }]}>
+            <Select
+              style={{ width: 100 }}
+              options={gradeOptionsOfVersion(aiVersion)}
+              onChange={(g) => aiForm.setFieldValue('version', versionAfterGrade(aiForm.getFieldValue('version'), g))}
+            />
+          </Form.Item>
           <Form.Item name="term"><Select style={{ width: 90 }} allowClear options={TERM_OPTIONS} /></Form.Item>
           <Form.Item name="unit" rules={[{ required: true, message: '请填写单元' }]}>
             <Input style={{ width: 240 }} placeholder="单元，如 Unit 1 Helping at home" />

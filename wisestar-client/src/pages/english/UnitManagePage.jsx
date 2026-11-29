@@ -22,8 +22,7 @@ import { Table, Space, Button, Input, Select, Modal, Form, message, Typography }
 import { PlusOutlined, EditOutlined, DeleteOutlined } from '@ant-design/icons';
 import { usePermission } from '../../utils/usePermission';
 import {
-  ENGLISH_VERSION_OPTIONS as VERSION_OPTIONS,
-  gradeOptionsOfVersion,
+  gradeOptionsOfVersion, versionOptionsOfGrade, gradeAfterVersion, versionAfterGrade,
 } from '../../utils/englishOptions';
 
 const API_BASE = '/api/english/unit';
@@ -48,6 +47,7 @@ export default function UnitManagePage() {
   const [editing, setEditing] = useState(null);
   const [form] = Form.useForm();
   const formVersion = Form.useWatch('version', form);
+  const formGrade = Form.useWatch('grade', form);
 
   const loadList = () => {
     setLoading(true);
@@ -167,8 +167,22 @@ export default function UnitManagePage() {
       </Space>
 
       <Space wrap style={{ marginBottom: 16 }}>
-        <Select placeholder="教材版本" allowClear style={{ width: 120 }} value={version || undefined} onChange={setVersion} options={VERSION_OPTIONS} />
-        <Select placeholder="年级" allowClear style={{ width: 100 }} value={grade || undefined} onChange={setGrade} options={gradeOptionsOfVersion(version)} />
+        <Select
+          placeholder="教材版本"
+          allowClear
+          style={{ width: 120 }}
+          value={version || undefined}
+          onChange={(v) => { const nv = v || ''; setVersion(nv); setGrade((g) => gradeAfterVersion(nv, g)); }}
+          options={versionOptionsOfGrade(grade)}
+        />
+        <Select
+          placeholder="年级"
+          allowClear
+          style={{ width: 100 }}
+          value={grade || undefined}
+          onChange={(v) => { const ng = v || ''; setGrade(ng); setVersion((prev) => versionAfterGrade(prev, ng)); }}
+          options={gradeOptionsOfVersion(version)}
+        />
         <Select placeholder="册别" allowClear style={{ width: 90 }} value={term || undefined} onChange={setTerm} options={TERM_OPTIONS} />
         <Input placeholder="单元" allowClear style={{ width: 160 }} value={unit} onChange={(e) => setUnit(e.target.value)} onPressEnter={loadList} />
         <Button type="primary" onClick={loadList}>查询</Button>
@@ -201,10 +215,18 @@ export default function UnitManagePage() {
       >
         <Form form={form} layout="vertical">
           <Form.Item name="version" label="教材版本" rules={[{ required: true, message: '请选择教材版本' }]}>
-            <Select options={VERSION_OPTIONS} />
+            <Select
+              options={versionOptionsOfGrade(formGrade)}
+              onChange={(v) => {
+                if (!gradeAfterVersion(v, form.getFieldValue('grade'))) form.setFieldValue('grade', undefined);
+              }}
+            />
           </Form.Item>
           <Form.Item name="grade" label="年级" rules={[{ required: true, message: '请选择年级' }]}>
-            <Select options={gradeOptionsOfVersion(formVersion)} />
+            <Select
+              options={gradeOptionsOfVersion(formVersion)}
+              onChange={(g) => form.setFieldValue('version', versionAfterGrade(form.getFieldValue('version'), g))}
+            />
           </Form.Item>
           <Form.Item name="term" label="册别" rules={[{ required: true, message: '请选择册别' }]}>
             <Select options={TERM_OPTIONS} />

@@ -27,6 +27,7 @@ import {
 import { listStudents } from '../../api/student';
 import { listSubjects } from '../../api/knowledge';
 import { usePermission } from '../../utils/usePermission';
+import { gradesOfVersion } from '../../utils/englishOptions';
 
 const { Title } = Typography;
 
@@ -115,6 +116,15 @@ export default function OrderManagePage() {
 
   const handleCreate = () => {
     form.validateFields().then((values) => {
+      // 英语：教材版本与年级必须成对（外研版三-六、人教版七-九）
+      const englishIds = new Set(subjects.filter((s) => s.name === '英语').map((s) => s.id));
+      if ((values.subjectIds || []).some((id) => englishIds.has(id))) {
+        const badGrade = (values.grades || []).find((g) => !gradesOfVersion(values.version).includes(g));
+        if (badGrade) {
+          message.error(`英语教材版本与年级不匹配：外研版对应三至六年级，人教版对应七至九年级（当前 ${values.version} / ${badGrade}）`);
+          return;
+        }
+      }
       setSaving(true);
       createOrder({
         studentId: values.studentId,

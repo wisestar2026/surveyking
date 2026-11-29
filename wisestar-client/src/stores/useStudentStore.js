@@ -17,6 +17,9 @@ import {
   getStudySubjects, getStudyChapters, getStudySections, getStudyPoints, getStudyQuestions,
   getStudyProgress,
 } from '../api/student';
+import {
+  ENGLISH_GRADES, ENGLISH_VERSIONS, gradesOfVersion, versionsOfGrade, defaultVersionOfGrade,
+} from '../utils/englishOptions';
 
 // ---- 年级枚举（与订单管理/后台内容年级一致，顺序即展示顺序） ----
 export const GRADES = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级'];
@@ -36,6 +39,15 @@ export const sortGrades = (grades) => {
   });
   known.sort((a, b) => GRADE_ORDER.get(a) - GRADE_ORDER.get(b));
   return [...known, ...unknown];
+};
+
+// 英语学科：教材版本与年级强耦合（外研版=三至六年级，人教版=七至九年级）
+const isEnglishSubject = (subject) => !!subject && (subject.name === '英语' || subject.key === 'english');
+
+// 真实学科（key=学科 id）或 mock 学科的原始对象
+const findSubject = (real, key) => {
+  const rs = Array.isArray(real) && real.length ? real.find((s) => s.id === key) : null;
+  return rs || SUBJECTS.find((s) => s.key === key) || null;
 };
 
 // ---- 五级头衔 + 证书体系（学海积分自动晋升，无降级） ----
@@ -323,8 +335,24 @@ const useStudentStore = create((set, get) => ({
       next.version = realSubject.versions?.includes(curVersion) ? curVersion : (realSubject.versions?.[0] || curVersion);
       next.grade = realSubject.grades?.includes(curGrade) ? curGrade : (realSubject.grades?.[0] || curGrade);
       next.term = realSubject.terms?.includes(curTerm) ? curTerm : (realSubject.terms?.[0] || curTerm);
+      // 英语：版本与年级强耦合，订单授权出现不合法组合时收敛到合法组合
+      if (isEnglishSubject(realSubject) && !gradesOfVersion(next.version).includes(next.grade)) {
+        const allGrades = realSubject.grades?.length ? realSubject.grades : ENGLISH_GRADES;
+        const gradeForVersion = allGrades.find((g) => gradesOfVersion(next.version).includes(g));
+        if (gradeForVersion) {
+          next.grade = gradeForVersion;
+        } else {
+          const prefer = defaultVersionOfGrade(next.grade);
+          const allVersions = realSubject.versions?.length ? realSubject.versions : ENGLISH_VERSIONS;
+          if (prefer && allVersions.includes(prefer)) next.version = prefer;
+        }
+      }
     } else if (subject) {
       next.version = subject.version;
+      // mock 英语默认年级可能是一年级，切到英语时对齐到外研版首个合法年级
+      if (isEnglishSubject(subject) && !gradesOfVersion(next.version).includes(get().grade)) {
+        next.grade = gradesOfVersion(next.version)[0] || get().grade;
+      }
     }
     localStorage.setItem('sh-active-subject', key);
     if (next.version) localStorage.setItem('sh-version', next.version);
@@ -334,11 +362,31 @@ const useStudentStore = create((set, get) => ({
   },
   setVersion: (v) => {
     localStorage.setItem('sh-version', v);
-    set({ version: v });
+    const patch = { version: v };
+    const subject = findSubject(get().studyContent?.subjects, get().activeSubject);
+    if (isEnglishSubject(subject) && !gradesOfVersion(v).includes(get().grade)) {
+      const visible = get().getVisibleGrades(get().activeSubject);
+      const allowed = gradesOfVersion(v);
+      const nextGrade = allowed.find((g) => visible.includes(g)) || allowed[0];
+      if (nextGrade) {
+        patch.grade = nextGrade;
+        localStorage.setItem('sh-grade', nextGrade);
+      }
+    }
+    set(patch);
   },
   setGrade: (g) => {
     localStorage.setItem('sh-grade', g);
-    set({ grade: g });
+    const patch = { grade: g };
+    const subject = findSubject(get().studyContent?.subjects, get().activeSubject);
+    if (isEnglishSubject(subject) && !gradesOfVersion(get().version).includes(g)) {
+      const nextVersion = defaultVersionOfGrade(g) || versionsOfGrade(g)[0];
+      if (nextVersion) {
+        patch.version = nextVersion;
+        localStorage.setItem('sh-version', nextVersion);
+      }
+    }
+    set(patch);
   },
   setTerm: (t) => {
     localStorage.setItem('sh-term', t);
@@ -362,6 +410,22 @@ const useStudentStore = create((set, get) => ({
     }
     if (has.terms?.length && !has.terms.includes(get().term)) {
       next.term = has.terms[0];
+    }
+    // 英语：授权范围内版本/年级必须成对合法
+    const curGrade = next.grade ?? get().grade;
+    const curVersion = next.version ?? get().version;
+    if (isEnglishSubject(has) && !gradesOfVersion(curVersion).includes(curGrade)) {
+      const allVersions = has.versions?.length ? has.versions : ENGLISH_VERSIONS;
+      const allGrades = has.grades?.length ? has.grades : ENGLISH_GRADES;
+      const prefer = defaultVersionOfGrade(curGrade);
+      if (prefer && allVersions.includes(prefer)) {
+        next.version = prefer;
+      } else {
+        const version = allVersions.find((v) => ENGLISH_VERSIONS.includes(v)) || allVersions[0];
+        const grade = allGrades.find((g) => gradesOfVersion(version).includes(g)) || gradesOfVersion(version)[0];
+        if (version) next.version = version;
+        if (grade) next.grade = grade;
+      }
     }
     if (next.grade) localStorage.setItem('sh-grade', next.grade);
     if (next.version) localStorage.setItem('sh-version', next.version);
@@ -469,25 +533,40 @@ const useStudentStore = create((set, get) => ({
   // 按订单权限过滤可见年级（真实模式 = 该学科授权年级；mock 回退全部六档）
   getVisibleGrades: (subjectKey) => {
     const real = get().studyContent?.subjects;
+    const rs = real && real.length > 0 ? real.find((s) => s.id === subjectKey) : null;
+    let grades;
     if (real && real.length > 0) {
-      const rs = real.find((s) => s.id === subjectKey);
-      if (rs && rs.grades?.length) return sortGrades(rs.grades);
-      if (rs) return [];
+      grades = rs && rs.grades?.length ? sortGrades(rs.grades) : [];
+    } else {
+      grades = sortGrades(GRADES);
     }
-    return sortGrades(GRADES);
+    // 英语：年级列出三至九年级（选外研版年级时版本自动收敛为外研版，选人教版年级收敛为人教版）
+    if (isEnglishSubject(rs || (real && real.length > 0 ? null : findSubject(null, subjectKey)))) {
+      return grades.filter((g) => ENGLISH_GRADES.includes(g));
+    }
+    return grades;
   },
   // 按订单权限过滤可见教材版本（优先真实学科版本）
   getVisibleVersions: (subjectKey) => {
     const real = get().studyContent?.subjects;
+    const rs = real && real.length > 0 ? real.find((s) => s.id === subjectKey) : null;
+    let versions;
     if (real && real.length > 0) {
-      const rs = real.find((s) => s.id === subjectKey);
-      if (rs && rs.versions?.length) return rs.versions;
-      if (rs) return ['人教版'];
+      versions = rs && rs.versions?.length ? rs.versions : (rs ? ['人教版'] : []);
+    } else {
+      const sub = SUBJECTS.find((s) => s.key === subjectKey) || SUBJECTS[1];
+      const perms = get().permissions;
+      versions = (!perms || (perms.versions || []).length === 0)
+        ? (sub.versions || [])
+        : (sub.versions || []).filter((v) => (perms.versions || []).includes(v));
     }
-    const sub = SUBJECTS.find((s) => s.key === subjectKey) || SUBJECTS[1];
-    const perms = get().permissions;
-    if (!perms || (perms.versions || []).length === 0) return sub.versions || [];
-    return (sub.versions || []).filter((v) => (perms.versions || []).includes(v));
+    // 英语：版本随当前年级收敛（选三年级只留外研版，选七年级只留人教版）
+    if (isEnglishSubject(rs || (real && real.length > 0 ? null : findSubject(null, subjectKey)))) {
+      const allowed = versionsOfGrade(get().grade);
+      const matched = versions.filter((v) => allowed.includes(v));
+      return matched.length ? matched : versions.filter((v) => ENGLISH_VERSIONS.includes(v));
+    }
+    return versions;
   },
   // 按订单权限过滤可见册别（真实模式 = 该学科授权册别；无授权或 mock 回退上下册）
   getVisibleTerms: (subjectKey) => {

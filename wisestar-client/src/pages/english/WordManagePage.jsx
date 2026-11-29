@@ -24,8 +24,7 @@ import { usePermission } from '../../utils/usePermission';
 import { getSections, fillDictionary } from '../../api/englishAdmin';
 import { speakEnglish } from '../../utils/english';
 import {
-  ENGLISH_VERSION_OPTIONS,
-  gradeOptionsOfVersion,
+  gradeOptionsOfVersion, versionOptionsOfGrade, gradeAfterVersion, versionAfterGrade,
 } from '../../utils/englishOptions';
 
 const API_BASE = '/api/english/word-manager';
@@ -348,8 +347,22 @@ export default function WordManagePage() {
 
       {/* 筛选栏 */}
       <Space wrap style={{ marginBottom: 16 }}>
-        <Select placeholder="教材版本" allowClear style={{ width: 120 }} value={version} onChange={setVersion} options={ENGLISH_VERSION_OPTIONS} />
-        <Select placeholder="年级" allowClear style={{ width: 100 }} value={grade} onChange={setGrade} options={gradeOptionsOfVersion(version)} />
+        <Select
+          placeholder="教材版本"
+          allowClear
+          style={{ width: 120 }}
+          value={version || undefined}
+          onChange={(v) => { const nv = v || ''; setVersion(nv); setGrade((g) => gradeAfterVersion(nv, g)); }}
+          options={versionOptionsOfGrade(grade)}
+        />
+        <Select
+          placeholder="年级"
+          allowClear
+          style={{ width: 100 }}
+          value={grade || undefined}
+          onChange={(v) => { const ng = v || ''; setGrade(ng); setVersion((prev) => versionAfterGrade(prev, ng)); }}
+          options={gradeOptionsOfVersion(version)}
+        />
         <Select placeholder="册别" allowClear style={{ width: 90 }} value={term} onChange={setTerm} options={[
           { value: '上册', label: '上册' },
           { value: '下册', label: '下册' },
@@ -419,10 +432,18 @@ export default function WordManagePage() {
           </Form.Item>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: 16 }}>
             <Form.Item name="version" label="版本">
-              <Select options={ENGLISH_VERSION_OPTIONS} />
+              <Select
+                options={versionOptionsOfGrade(watchedGrade)}
+                onChange={(v) => {
+                  if (!gradeAfterVersion(v, form.getFieldValue('grade'))) form.setFieldValue('grade', undefined);
+                }}
+              />
             </Form.Item>
             <Form.Item name="grade" label="年级">
-              <Select options={gradeOptionsOfVersion(watchedVersion)} />
+              <Select
+                options={gradeOptionsOfVersion(watchedVersion)}
+                onChange={(g) => form.setFieldValue('version', versionAfterGrade(form.getFieldValue('version'), g))}
+              />
             </Form.Item>
             <Form.Item name="term" label="册别">
               <Select allowClear options={[

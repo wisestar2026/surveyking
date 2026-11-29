@@ -1,6 +1,7 @@
 package cn.wisestar.server.impl;
 
 import cn.wisestar.server.core.common.PaginationResponse;
+import cn.wisestar.server.core.uitls.EnglishTextbook;
 import cn.wisestar.server.domain.dto.CampusScope;
 import cn.wisestar.server.domain.dto.student.OrderQuery;
 import cn.wisestar.server.domain.dto.student.OrderRequest;
@@ -9,6 +10,7 @@ import cn.wisestar.server.domain.mapper.OrderViewMapper;
 import cn.wisestar.server.domain.model.Student;
 import cn.wisestar.server.domain.model.StudentOrder;
 import cn.wisestar.server.domain.model.StudentPermission;
+import cn.wisestar.server.domain.model.Subject;
 import cn.wisestar.server.mapper.StudentMapper;
 import cn.wisestar.server.mapper.StudentOrderMapper;
 import cn.wisestar.server.mapper.StudentPermissionMapper;
@@ -235,6 +237,16 @@ public class OrderServiceImpl extends BaseService<StudentOrderMapper, StudentOrd
 		}
 		if (!Arrays.asList(UNIT_DAY, UNIT_MONTH, UNIT_YEAR).contains(request.getDurationUnit())) {
 			throw new ValidationException("时长单位不合法");
+		}
+		// 英语教材版本与年级必须成对：外研版三-六年级，人教版七-九年级
+		List<Subject> subjects = subjectMapper.selectBatchIds(request.getSubjectIds());
+		boolean hasEnglish = subjects.stream().anyMatch(s -> EnglishTextbook.isEnglishSubject(s.getName()));
+		if (hasEnglish) {
+			for (String grade : request.getGrades()) {
+				if (!EnglishTextbook.isValidPair(request.getVersion(), grade)) {
+					throw new ValidationException("英语教材版本与年级不匹配：外研版对应三至六年级，人教版对应七至九年级");
+				}
+			}
 		}
 	}
 

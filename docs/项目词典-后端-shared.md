@@ -956,6 +956,21 @@
   - `public static String getJarFilePath()`
     获取当前 jar 运行目录
 
+### `shared/src/main/java/cn/wisestar/server/core/uitls/EnglishTextbook.java`
+- 包: `cn.wisestar.server.core.uitls`
+- 类型: `final class EnglishTextbook`
+- **类说明**：英语教材版本与年级合法组合的唯一判定源。平台仅维护 `外研版`（三/四/五/六年级）与 `人教版`（七/八/九年级）两套英语教材，前端下拉、后端建单与学习科目查询统一调用本类，避免出现「外研版+七年级」「人教版+三年级」这类非法组合。
+- 常量：`WAIYAN`、`RENJIAO`、`SUBJECT_NAME`、`PRIMARY_GRADES`、`JUNIOR_GRADES`
+- 方法:
+  - `public static List<String> gradesOf(String version)`
+    版本对应的合法年级；未知版本返回空列表。
+  - `public static List<String> versionsOf(String grade)`
+    年级对应的合法版本；未知年级返回空列表。
+  - `public static boolean isValidPair(String version, String grade)`
+    版本+年级是否合法；任一为空视为未限定（兼容历史数据）。
+  - `public static boolean isEnglishSubject(String subjectName)`
+    是否英语学科。
+
 ### `shared/src/main/java/cn/wisestar/server/core/uitls/ExcelExporter.java`
 - 包: `cn.wisestar.server.core.uitls`
 - 类型: `class ExcelExporter`

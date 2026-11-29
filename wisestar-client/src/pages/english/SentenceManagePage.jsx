@@ -26,8 +26,7 @@ import { usePermission } from '../../utils/usePermission';
 import { speakEnglish } from '../../utils/english';
 import { getSections } from '../../api/englishAdmin';
 import {
-  ENGLISH_VERSION_OPTIONS as VERSION_OPTIONS,
-  gradeOptionsOfVersion,
+  gradeOptionsOfVersion, versionOptionsOfGrade, gradeAfterVersion, versionAfterGrade,
 } from '../../utils/englishOptions';
 
 const API_BASE = '/api/english/sentence';
@@ -273,8 +272,22 @@ export default function SentenceManagePage() {
       )}
 
       <Space wrap style={{ marginBottom: 16 }}>
-        <Select placeholder="教材版本" allowClear style={{ width: 120 }} value={version || undefined} onChange={setVersion} options={VERSION_OPTIONS} />
-        <Select placeholder="年级" allowClear style={{ width: 100 }} value={grade || undefined} onChange={setGrade} options={gradeOptionsOfVersion(version)} />
+        <Select
+          placeholder="教材版本"
+          allowClear
+          style={{ width: 120 }}
+          value={version || undefined}
+          onChange={(v) => { const nv = v || ''; setVersion(nv); setGrade((g) => gradeAfterVersion(nv, g)); }}
+          options={versionOptionsOfGrade(grade)}
+        />
+        <Select
+          placeholder="年级"
+          allowClear
+          style={{ width: 100 }}
+          value={grade || undefined}
+          onChange={(v) => { const ng = v || ''; setGrade(ng); setVersion((prev) => versionAfterGrade(prev, ng)); }}
+          options={gradeOptionsOfVersion(version)}
+        />
         <Select placeholder="册别" allowClear style={{ width: 90 }} value={term || undefined} onChange={setTerm} options={TERM_OPTIONS} />
         <Input placeholder="单元" allowClear style={{ width: 160 }} value={unit} onChange={(e) => setUnit(e.target.value)} />
         <Input placeholder="小节" allowClear style={{ width: 120 }} value={section} onChange={(e) => setSection(e.target.value)} onPressEnter={loadList} />
@@ -320,10 +333,18 @@ export default function SentenceManagePage() {
           </Form.Item>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr 1fr', gap: 16 }}>
             <Form.Item name="version" label="版本">
-              <Select options={VERSION_OPTIONS} />
+              <Select
+                options={versionOptionsOfGrade(watchedGrade)}
+                onChange={(v) => {
+                  if (!gradeAfterVersion(v, form.getFieldValue('grade'))) form.setFieldValue('grade', undefined);
+                }}
+              />
             </Form.Item>
             <Form.Item name="grade" label="年级">
-              <Select options={gradeOptionsOfVersion(watchedVersion)} />
+              <Select
+                options={gradeOptionsOfVersion(watchedVersion)}
+                onChange={(g) => form.setFieldValue('version', versionAfterGrade(form.getFieldValue('version'), g))}
+              />
             </Form.Item>
             <Form.Item name="term" label="册别">
               <Select options={TERM_OPTIONS} />

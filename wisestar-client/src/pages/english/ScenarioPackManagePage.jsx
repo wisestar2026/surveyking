@@ -24,7 +24,9 @@ import {
   generateScenarioPack, saveScenarioPack, listScenarioPacks,
   getScenarioPackDetail, deleteScenarioPack, listScenarioPackUnits,
 } from '../../api/scenarioPack';
-import { ENGLISH_VERSIONS as VERSIONS, gradeOptionsOfVersion } from '../../utils/englishOptions';
+import {
+  gradeOptionsOfVersion, versionOptionsOfGrade, gradeAfterVersion, versionAfterGrade,
+} from '../../utils/englishOptions';
 
 const TERMS = ['上册', '下册'];
 const FALLBACK_UNITS = ['Unit 1', 'Unit 2', 'Unit 3', 'Unit 4', 'Unit 5', 'Unit 6', 'Unit 7', 'Unit 8'];
@@ -395,15 +397,23 @@ export default function ScenarioPackManagePage() {
             allowClear
             style={{ width: 140 }}
             value={version || undefined}
-            onChange={(v) => setVersion(v || '')}
-            options={VERSIONS.map((v) => ({ value: v, label: v }))}
+            onChange={(v) => {
+              const nv = v || '';
+              setVersion(nv);
+              setGrade((g) => gradeAfterVersion(nv, g));
+            }}
+            options={versionOptionsOfGrade(grade)}
           />
           <Select
             placeholder="年级"
             allowClear
             style={{ width: 120 }}
             value={grade || undefined}
-            onChange={(v) => setGrade(v || '')}
+            onChange={(v) => {
+              const ng = v || '';
+              setGrade(ng);
+              setVersion((prev) => versionAfterGrade(prev, ng));
+            }}
             options={gradeOptionsOfVersion(version)}
           />
           <Select
@@ -493,15 +503,27 @@ export default function ScenarioPackManagePage() {
             allowClear
             style={{ width: 130 }}
             value={version || undefined}
-            onChange={(v) => { setVersion(v || ''); setPage(1); setTimeout(() => loadList(1, pageSize), 0); }}
-            options={VERSIONS.map((v) => ({ value: v, label: v }))}
+            onChange={(v) => {
+              const nv = v || '';
+              setVersion(nv);
+              setGrade((g) => gradeAfterVersion(nv, g));
+              setPage(1);
+              setTimeout(() => loadList(1, pageSize), 0);
+            }}
+            options={versionOptionsOfGrade(grade)}
           />
           <Select
             placeholder="年级筛选"
             allowClear
             style={{ width: 110 }}
             value={grade || undefined}
-            onChange={(v) => { setGrade(v || ''); setPage(1); setTimeout(() => loadList(1, pageSize), 0); }}
+            onChange={(v) => {
+              const ng = v || '';
+              setGrade(ng);
+              setVersion((prev) => versionAfterGrade(prev, ng));
+              setPage(1);
+              setTimeout(() => loadList(1, pageSize), 0);
+            }}
             options={gradeOptionsOfVersion(version)}
           />
           <Select

@@ -29,8 +29,7 @@ import {
 import request from '../../api/request';
 import { getWordImageCandidates, confirmWordImage, uploadWordImage, autoFillWordImages } from '../../api/englishAdmin';
 import {
-  ENGLISH_VERSION_OPTIONS as VERSION_OPTIONS,
-  gradeOptionsOfVersion,
+  gradeOptionsOfVersion, versionOptionsOfGrade, gradeAfterVersion, versionAfterGrade,
 } from '../../utils/englishOptions';
 
 const { Title } = Typography;
@@ -268,8 +267,22 @@ export default function WordImageReviewPage() {
 
       {/* 筛选栏 */}
       <Space wrap style={{ marginBottom: 16 }}>
-        <Select placeholder="教材版本" allowClear style={{ width: 120 }} value={version} onChange={setVersion} options={VERSION_OPTIONS} />
-        <Select placeholder="年级" allowClear style={{ width: 100 }} value={grade} onChange={setGrade} options={gradeOptionsOfVersion(version)} />
+        <Select
+          placeholder="教材版本"
+          allowClear
+          style={{ width: 120 }}
+          value={version || undefined}
+          onChange={(v) => { const nv = v || ''; setVersion(nv); setGrade((g) => gradeAfterVersion(nv, g)); }}
+          options={versionOptionsOfGrade(grade)}
+        />
+        <Select
+          placeholder="年级"
+          allowClear
+          style={{ width: 100 }}
+          value={grade || undefined}
+          onChange={(v) => { const ng = v || ''; setGrade(ng); setVersion((prev) => versionAfterGrade(prev, ng)); }}
+          options={gradeOptionsOfVersion(version)}
+        />
         <Select placeholder="册别" allowClear style={{ width: 90 }} value={term} onChange={setTerm} options={TERM_OPTIONS} />
         <Input placeholder="单元" allowClear style={{ width: 100 }} value={unit} onChange={(e) => setUnit(e.target.value)} />
         <Input placeholder="小节" allowClear style={{ width: 120 }} value={section} onChange={(e) => setSection(e.target.value)} onPressEnter={loadList} />
