@@ -38,6 +38,7 @@ import { listTemplate } from '../../api/template';
 import { extractCorrectAnswers } from '../../utils/practiceHelpers';
 import { usePermission } from '../../utils/usePermission';
 import SelectTemplateModal from '../../components/repo/SelectTemplateModal';
+import { GRADE_VALUES } from '../../utils/gradeOptions';
 
 const { Title, Text } = Typography;
 
@@ -47,10 +48,6 @@ const TYPE_LABELS = {
   FillBlank: '填空题', Text: '多行文本', Score: '评分题',
   Remark: '备注说明', Judge: '判断题', MultipleBlank: '多项填空',
 };
-
-// 年级选项（与知识管理各页保持一致，一年级 ~ 九年级）
-const GRADE_OPTIONS = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级']
-  .map((g) => ({ label: g, value: g }));
 
 export default function RepoListPage() {
   const { can } = usePermission();
@@ -378,7 +375,7 @@ export default function RepoListPage() {
             <Select
               allowClear
               placeholder="选择年级（可留空）"
-              options={GRADE_OPTIONS}
+              options={GRADE_VALUES}
             />
           </Form.Item>
 

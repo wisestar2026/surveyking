@@ -20,9 +20,10 @@ import {
 import {
   ENGLISH_GRADES, ENGLISH_VERSIONS, gradesOfVersion, versionsOfGrade, defaultVersionOfGrade,
 } from '../utils/englishOptions';
+import { GRADE_VALUES } from '../utils/gradeOptions';
 
 // ---- 年级枚举（与订单管理/后台内容年级一致，顺序即展示顺序） ----
-export const GRADES = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级'];
+export const GRADES = GRADE_VALUES;
 
 const GRADE_ORDER = GRADES.reduce((map, name, index) => map.set(name, index), new Map());
 

@@ -28,12 +28,9 @@ import { listStudents } from '../../api/student';
 import { listSubjects } from '../../api/knowledge';
 import { usePermission } from '../../utils/usePermission';
 import { gradesOfVersion } from '../../utils/englishOptions';
+import { GRADE_VALUES } from '../../utils/gradeOptions';
 
 const { Title } = Typography;
-
-// 年级（前端常量：固定枚举）
-const GRADE_OPTIONS = ['一年级', '二年级', '三年级', '四年级', '五年级', '六年级', '七年级', '八年级', '九年级']
-  .map((g) => ({ value: g, label: g }));
 
 // 教材版本（前端常量：固定枚举）
 const VERSION_OPTIONS = ['人教版', '外研版', '苏教版', '北师大版']
@@ -268,7 +265,7 @@ export default function OrderManagePage() {
           <Form.Item
             name="grades" label="年级" rules={[{ required: true, message: '请至少选择一个年级' }]}
           >
-            <Select mode="multiple" placeholder="可多选" options={GRADE_OPTIONS} />
+            <Select mode="multiple" placeholder="可多选" options={GRADE_VALUES} />
           </Form.Item>
           <Form.Item
             name="terms" label="上下册" rules={[{ required: true, message: '请至少选择一个册别' }]}
