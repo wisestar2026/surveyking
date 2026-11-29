@@ -87,19 +87,19 @@ public class EnglishGrammarExampleSeeder implements ApplicationRunner {
 		boolean changed = false;
 		EnglishGrammar update = new EnglishGrammar();
 		update.setId(entity.getId());
-		if (node.path("examples").isArray()) {
+		if (node.path("examples").isArray() && !sameJson(entity.getExamples(), node.path("examples"))) {
 			update.setExamples(node.path("examples").toString());
 			changed = true;
 		}
-		if (node.path("samples").isArray()) {
+		if (node.path("samples").isArray() && !sameJson(entity.getSamples(), node.path("samples"))) {
 			update.setSamples(node.path("samples").toString());
 			changed = true;
 		}
-		if (node.path("textbook").isArray()) {
+		if (node.path("textbook").isArray() && !sameJson(entity.getTextbook(), node.path("textbook"))) {
 			update.setTextbook(node.path("textbook").toString());
 			changed = true;
 		}
-		if (node.path("exercises").isArray()) {
+		if (node.path("exercises").isArray() && !sameJson(entity.getExercises(), node.path("exercises"))) {
 			update.setExercises(node.path("exercises").toString());
 			changed = true;
 		}
@@ -179,6 +179,23 @@ public class EnglishGrammarExampleSeeder implements ApplicationRunner {
 			return true;
 		}
 		return true;
+	}
+
+	/** 结构化比较两段 JSON，空白/字段顺序差异不算变化，避免每次启动重复写库。 */
+	private boolean sameJson(String current, JsonNode target) {
+		if (!StringUtils.hasText(current)) {
+			return false;
+		}
+		try {
+			JsonNode parsed = objectMapper.readTree(current);
+			if (parsed.isTextual()) {
+				parsed = objectMapper.readTree(parsed.asText());
+			}
+			return parsed.equals(target);
+		}
+		catch (Exception e) {
+			return false;
+		}
 	}
 
 	private ArrayNode parseArray(String json) {

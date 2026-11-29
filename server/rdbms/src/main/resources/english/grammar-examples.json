@@ -4,348 +4,3594 @@
       "id": "erjgr7a0001",
       "mode": "append",
       "examples": [
-        { "en": "I am a new student here.", "zh": "我是这里的一名新生。" },
-        { "en": "She is my English teacher.", "zh": "她是我的英语老师。" },
-        { "en": "They are in the same class.", "zh": "他们在同一个班。" },
-        { "en": "We are good friends.", "zh": "我们是好朋友。" }
+        {
+          "en": "I am a new student here.",
+          "zh": "我是这里的一名新生。"
+        },
+        {
+          "en": "She is my English teacher.",
+          "zh": "她是我的英语老师。"
+        },
+        {
+          "en": "They are in the same class.",
+          "zh": "他们在同一个班。"
+        },
+        {
+          "en": "We are good friends.",
+          "zh": "我们是好朋友。"
+        }
       ]
     },
     {
       "id": "erjgr7a0003",
       "mode": "append",
       "examples": [
-        { "en": "That is my new bike.", "zh": "那是我的新自行车。" },
-        { "en": "These are my favourite books.", "zh": "这些是我最喜欢的书。" },
-        { "en": "Those are not my shoes.", "zh": "那些不是我的鞋。" },
-        { "en": "How many students are there in your class?", "zh": "你们班有多少名学生？" }
+        {
+          "en": "That is my new bike.",
+          "zh": "那是我的新自行车。"
+        },
+        {
+          "en": "These are my favourite books.",
+          "zh": "这些是我最喜欢的书。"
+        },
+        {
+          "en": "Those are not my shoes.",
+          "zh": "那些不是我的鞋。"
+        },
+        {
+          "en": "How many students are there in your class?",
+          "zh": "你们班有多少名学生？"
+        }
       ]
     },
     {
       "id": "erjgr7a0701",
       "mode": "replace",
       "examples": [
-        { "en": "I like English and I also like music.", "zh": "我喜欢英语，也喜欢音乐。" },
-        { "en": "He is good at maths, but he doesn't like history.", "zh": "他擅长数学，但不喜欢历史。" },
-        { "en": "I like PE because it is fun.", "zh": "我喜欢体育，因为它很有趣。" },
-        { "en": "We have art on Monday and Friday.", "zh": "我们周一和周五有美术课。" },
-        { "en": "She was tired, but she finished her homework.", "zh": "她很累，但还是完成了作业。" },
-        { "en": "I didn't go to school because I was ill.", "zh": "我没去上学，因为我生病了。" }
+        {
+          "en": "I like English and I also like music.",
+          "zh": "我喜欢英语，也喜欢音乐。"
+        },
+        {
+          "en": "He is good at maths, but he doesn't like history.",
+          "zh": "他擅长数学，但不喜欢历史。"
+        },
+        {
+          "en": "I like PE because it is fun.",
+          "zh": "我喜欢体育，因为它很有趣。"
+        },
+        {
+          "en": "We have art on Monday and Friday.",
+          "zh": "我们周一和周五有美术课。"
+        },
+        {
+          "en": "She was tired, but she finished her homework.",
+          "zh": "她很累，但还是完成了作业。"
+        },
+        {
+          "en": "I didn't go to school because I was ill.",
+          "zh": "我没去上学，因为我生病了。"
+        }
       ],
       "samples": [
-        { "en": "I like English and I also like music.", "zh": "我喜欢英语，也喜欢音乐。", "note": "" },
-        { "en": "He is good at maths, but he doesn't like history.", "zh": "他擅长数学，但不喜欢历史。", "note": "" },
-        { "en": "I like PE because it is fun.", "zh": "我喜欢体育，因为它很有趣。", "note": "" }
+        {
+          "en": "I like English and I also like music.",
+          "zh": "我喜欢英语，也喜欢音乐。",
+          "note": ""
+        },
+        {
+          "en": "He is good at maths, but he doesn't like history.",
+          "zh": "他擅长数学，但不喜欢历史。",
+          "note": ""
+        },
+        {
+          "en": "I like PE because it is fun.",
+          "zh": "我喜欢体育，因为它很有趣。",
+          "note": ""
+        }
       ],
       "textbook": [
-        { "en": "I like English and I also like music.", "zh": "我喜欢英语，也喜欢音乐。", "source": "人教版 七年级上册 Unit 4 My Favourite Subject" },
-        { "en": "I like PE because it is fun.", "zh": "我喜欢体育，因为它很有趣。", "source": "人教版 七年级上册 Unit 4 My Favourite Subject" }
+        {
+          "en": "I like English and I also like music.",
+          "zh": "我喜欢英语，也喜欢音乐。",
+          "source": "人教版 七年级上册 Unit 4 My Favourite Subject"
+        },
+        {
+          "en": "I like PE because it is fun.",
+          "zh": "我喜欢体育，因为它很有趣。",
+          "source": "人教版 七年级上册 Unit 4 My Favourite Subject"
+        }
       ],
-      "exercises": [
-        { "type": "choice", "q": "I like apples ___ bananas.", "options": ["and", "but", "because", "or"], "answer": "and", "explanation": "and 表示并列，连接两个并列的宾语。" },
-        { "type": "choice", "q": "He is short ___ he plays basketball well.", "options": ["and", "but", "because", "so"], "answer": "but", "explanation": "前后语义转折，用 but。" },
-        { "type": "choice", "q": "We stayed at home ___ it was raining.", "options": ["and", "but", "because", "or"], "answer": "because", "explanation": "because 引导原因状语从句。" },
-        { "type": "choice", "q": "Tom was late ___ the bus didn't come.", "options": ["and", "but", "because", "or"], "answer": "because", "explanation": "说明迟到的原因，用 because。" },
-        { "type": "choice", "q": "The room is small ___ very clean.", "options": ["and", "but", "because", "or"], "answer": "but", "explanation": "small 与 clean 形成对比，用 but。" },
-        { "type": "choice", "q": "I called him ___ he didn't answer.", "options": ["and", "but", "because", "or"], "answer": "but", "explanation": "前后意思相反，用 but。" },
-        { "type": "choice", "q": "You can have tea ___ coffee.", "options": ["and", "but", "because", "or"], "answer": "or", "explanation": "在两者中选择其一，用 or。" },
-        { "type": "choice", "q": "He didn't go to school ___ he was ill.", "options": ["and", "but", "because", "or"], "answer": "because", "explanation": "because 说明没上学的原因。" },
-        { "type": "choice", "q": "She can sing ___ she can dance.", "options": ["and", "but", "because", "or"], "answer": "and", "explanation": "两个并列的能力，用 and。" },
-        { "type": "choice", "q": "It was cold, ___ we still went out.", "options": ["and", "but", "because", "or"], "answer": "but", "explanation": "天气冷却仍外出，语义转折用 but。" },
-        { "type": "choice", "q": "I like the bag ___ it is too expensive.", "options": ["and", "but", "because", "or"], "answer": "but", "explanation": "喜欢与太贵形成转折，用 but。" },
-        { "type": "choice", "q": "She studied hard ___ she passed the exam.", "options": ["and", "but", "because", "or"], "answer": "and", "explanation": "两个顺承的并列动作，用 and。" }
-      ]
+      "exercises": "[{\"type\":\"choice\",\"q\":\"I like apples ___ bananas.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"and\",\"explanation\":\"and 表示并列，连接两个并列的宾语。\"},{\"type\":\"choice\",\"q\":\"He is short ___ he plays basketball well.\",\"options\":[\"and\",\"but\",\"because\",\"so\"],\"answer\":\"but\",\"explanation\":\"前后语义转折，用 but。\"},{\"type\":\"choice\",\"q\":\"We stayed at home ___ it was raining.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"because\",\"explanation\":\"because 引导原因状语从句。\"},{\"type\":\"choice\",\"q\":\"Tom was late ___ the bus didn't come.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"because\",\"explanation\":\"说明迟到的原因，用 because。\"},{\"type\":\"choice\",\"q\":\"The room is small ___ very clean.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"but\",\"explanation\":\"small 与 clean 形成对比，用 but。\"},{\"type\":\"choice\",\"q\":\"I called him ___ he didn't answer.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"but\",\"explanation\":\"前后意思相反，用 but。\"},{\"type\":\"choice\",\"q\":\"You can have tea ___ coffee.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"or\",\"explanation\":\"在两者中选择其一，用 or。\"},{\"type\":\"choice\",\"q\":\"He didn't go to school ___ he was ill.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"because\",\"explanation\":\"because 说明没上学的原因。\"},{\"type\":\"choice\",\"q\":\"She can sing ___ she can dance.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"and\",\"explanation\":\"两个并列的能力，用 and。\"},{\"type\":\"choice\",\"q\":\"It was cold, ___ we still went out.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"but\",\"explanation\":\"天气冷却仍外出，语义转折用 but。\"},{\"type\":\"choice\",\"q\":\"I like the bag ___ it is too expensive.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"but\",\"explanation\":\"喜欢与太贵形成转折，用 but。\"},{\"type\":\"choice\",\"q\":\"She studied hard ___ she passed the exam.\",\"options\":[\"and\",\"but\",\"because\",\"or\"],\"answer\":\"and\",\"explanation\":\"两个顺承的并列动作，用 and。\"}]"
     },
     {
       "id": "erjgr9a0101",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "He has worked in this school for five years.", "zh": "他已经在这所学校工作五年了。" },
-        { "en": "They have just opened a new library.", "zh": "他们刚刚开设了一个新图书馆。" },
-        { "en": "The old bridge was built in 1998.", "zh": "这座老桥建于1998年。" },
-        { "en": "We are proud of our hometown now.", "zh": "我们现在为家乡感到自豪。" }
-      ]
+        {
+          "en": "He became a good friend of your grandfather about 20 years ago.",
+          "zh": "大约20年前，他成了你爷爷的好朋友。"
+        },
+        {
+          "en": "They haven’t seen each other for ages!",
+          "zh": "他们已经好久没见面了！"
+        },
+        {
+          "en": "We used to have to travel far to see a doctor.",
+          "zh": "我们以前得走很远的路才能去看医生。"
+        },
+        {
+          "en": "Our village has just built a new hospital.",
+          "zh": "我们的村子刚刚建了一家新医院。"
+        },
+        {
+          "en": "Many people used to work in big cities.",
+          "zh": "很多人以前在大城市工作。"
+        },
+        {
+          "en": "Now, more of them have come back to live and work here.",
+          "zh": "现在，有更多的人回到这里生活和工作。"
+        },
+        {
+          "en": "He has worked in this school for five years.",
+          "zh": "他已经在这所学校工作五年了。"
+        },
+        {
+          "en": "They have just opened a new library.",
+          "zh": "他们刚刚开设了一个新图书馆。"
+        },
+        {
+          "en": "The old bridge was built in 1998.",
+          "zh": "这座老桥建于1998年。"
+        },
+        {
+          "en": "We are proud of our hometown now.",
+          "zh": "我们现在为家乡感到自豪。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "They haven’t seen each other for ages!",
+          "zh": "他们已经好久没见面了！",
+          "note": ""
+        },
+        {
+          "en": "We used to have to travel far to see a doctor.",
+          "zh": "我们以前得走很远的路才能去看医生。",
+          "note": ""
+        },
+        {
+          "en": "Our village has just built a new hospital.",
+          "zh": "我们的村子刚刚建了一家新医院。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "He became a good friend of your grandfather about 20 years ago.",
+          "zh": "大约20年前，他成了你爷爷的好朋友。",
+          "source": "人教版 九年级上册 Unit 1 The Changing World"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“大约20年前，他成了你爷爷的好朋友”？\", \"options\": [\"We used to have to travel far to see a doctor.\", \"He became a good friend of your grandfather about 20 years ago.\", \"They haven’t seen each other for ages!\", \"Our village has just built a new hospital.\"], \"answer\": \"He became a good friend of your grandfather about 20 years ago.\", \"explanation\": \"课本原句：He became a good friend of your grandfather about 20 years ago.\"}, {\"type\": \"build\", \"q\": \"连词成句： . / grandfather / ago / He / friend / 20 / became / a / your / about / of / good / years\", \"answer\": \"He became a good friend of your grandfather about 20 years ago.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“他们已经好久没见面了”？\", \"options\": [\"We used to have to travel far to see a doctor.\", \"He became a good friend of your grandfather about 20 years ago.\", \"They haven’t seen each other for ages!\", \"Our village has just built a new hospital.\"], \"answer\": \"They haven’t seen each other for ages!\", \"explanation\": \"课本原句：They haven’t seen each other for ages!\"}]"
     },
     {
       "id": "erjgr9a0301",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "I don't know whether he will come.", "zh": "我不知道他是否会来。" },
-        { "en": "We hope that you can join us.", "zh": "我们希望你能加入我们。" },
-        { "en": "She asked if the homework was difficult.", "zh": "她问作业是否很难。" }
-      ]
+        {
+          "en": "I believe (that) reading is important for learning.",
+          "zh": "我认为阅读对于学习很重要。"
+        },
+        {
+          "en": "I think (that) the best way is to do maths problems.",
+          "zh": "我认为最好的方法是做数学题。"
+        },
+        {
+          "en": "Peter finds (that) he can connect physics with something in real life.",
+          "zh": "Peter发现（他）可以将物理学与现实生活中的事物联系起来。"
+        },
+        {
+          "en": "I wonder if / whether you could help me.",
+          "zh": "我想知道你能否帮我个忙。"
+        },
+        {
+          "en": "I want to know if / whether you read English books outside class.",
+          "zh": "我想知道你是否在课外阅读英文书籍。"
+        },
+        {
+          "en": "I don't know whether he will come.",
+          "zh": "我不知道他是否会来。"
+        },
+        {
+          "en": "We hope that you can join us.",
+          "zh": "我们希望你能加入我们。"
+        },
+        {
+          "en": "She asked if the homework was difficult.",
+          "zh": "她问作业是否很难。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I think (that) the best way is to do maths problems.",
+          "zh": "我认为最好的方法是做数学题。",
+          "note": ""
+        },
+        {
+          "en": "Peter finds (that) he can connect physics with something in real life.",
+          "zh": "Peter发现（他）可以将物理学与现实生活中的事物联系起来。",
+          "note": ""
+        },
+        {
+          "en": "I wonder if / whether you could help me.",
+          "zh": "我想知道你能否帮我个忙。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I believe (that) reading is important for learning.",
+          "zh": "我认为阅读对于学习很重要。",
+          "source": "人教版 九年级上册 Unit 3 Smart Learning"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我认为阅读对于学习很重要”？\", \"options\": [\"I believe (that) reading is important for learning.\", \"Peter finds (that) he can connect physics with something in real life.\", \"I think (that) the best way is to do maths problems.\", \"I wonder if / whether you could help me.\"], \"answer\": \"I believe (that) reading is important for learning.\", \"explanation\": \"课本原句：I believe (that) reading is important for learning.\"}, {\"type\": \"build\", \"q\": \"连词成句： believe / learning / that / reading / ( / I / ) / is / important / for / .\", \"answer\": \"I believe (that) reading is important for learning.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我认为最好的方法是做数学题”？\", \"options\": [\"I think (that) the best way is to do maths problems.\", \"Peter finds (that) he can connect physics with something in real life.\", \"I wonder if / whether you could help me.\", \"I believe (that) reading is important for learning.\"], \"answer\": \"I think (that) the best way is to do maths problems.\", \"explanation\": \"课本原句：I think (that) the best way is to do maths problems.\"}]"
     },
     {
       "id": "erjgr9a0401",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "Can you tell me where the library is?", "zh": "你能告诉我图书馆在哪里吗？" },
-        { "en": "I wonder who the new teacher is.", "zh": "我想知道新老师是谁。" },
-        { "en": "Do you know why he is late?", "zh": "你知道他为什么迟到吗？" },
-        { "en": "Please tell me when the film starts.", "zh": "请告诉我电影什么时候开始。" }
-      ]
+        {
+          "en": "I don’t understand what she’s going through.",
+          "zh": "我不明白她正在经历什么。"
+        },
+        {
+          "en": "I can’t remember which things you asked me to buy.",
+          "zh": "我不记得你让我买哪些东西了。"
+        },
+        {
+          "en": "Study how they are different from each other.",
+          "zh": "研究它们之间的不同之处。"
+        },
+        {
+          "en": "Could you tell me why it is easy to forget a word?",
+          "zh": "你能告诉我为什么容易忘记一个词吗？"
+        },
+        {
+          "en": "Can you tell me where the library is?",
+          "zh": "你能告诉我图书馆在哪里吗？"
+        },
+        {
+          "en": "I wonder who the new teacher is.",
+          "zh": "我想知道新老师是谁。"
+        },
+        {
+          "en": "Do you know why he is late?",
+          "zh": "你知道他为什么迟到吗？"
+        },
+        {
+          "en": "Please tell me when the film starts.",
+          "zh": "请告诉我电影什么时候开始。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I can’t remember which things you asked me to buy.",
+          "zh": "我不记得你让我买哪些东西了。",
+          "note": ""
+        },
+        {
+          "en": "Study how they are different from each other.",
+          "zh": "研究它们之间的不同之处。",
+          "note": ""
+        },
+        {
+          "en": "Could you tell me why it is easy to forget a word?",
+          "zh": "你能告诉我为什么容易忘记一个词吗？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I don’t understand what she’s going through.",
+          "zh": "我不明白她正在经历什么。",
+          "source": "人教版 九年级上册 Unit 4 Our Memory"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我不明白她正在经历什么”？\", \"options\": [\"Could you tell me why it is easy to forget a word?\", \"Study how they are different from each other.\", \"I don’t understand what she’s going through.\", \"I can’t remember which things you asked me to buy.\"], \"answer\": \"I don’t understand what she’s going through.\", \"explanation\": \"课本原句：I don’t understand what she’s going through.\"}, {\"type\": \"build\", \"q\": \"连词成句： . / going / I / understand / don’t / through / she’s / what\", \"answer\": \"I don’t understand what she’s going through.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我不记得你让我买哪些东西了”？\", \"options\": [\"I don’t understand what she’s going through.\", \"I can’t remember which things you asked me to buy.\", \"Study how they are different from each other.\", \"Could you tell me why it is easy to forget a word?\"], \"answer\": \"I can’t remember which things you asked me to buy.\", \"explanation\": \"课本原句：I can’t remember which things you asked me to buy.\"}]"
     },
     {
       "id": "erjgr9a0501",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "The classroom is cleaned by us every day.", "zh": "教室每天由我们打扫。" },
-        { "en": "These books were written by a famous writer.", "zh": "这些书是一位著名作家写的。" },
-        { "en": "The trees are planted in spring.", "zh": "这些树在春天种下。" },
-        { "en": "The song was sung by a young girl.", "zh": "这首歌由一位年轻女孩演唱。" }
-      ]
+        {
+          "en": "A mini-camera is connected to the front of the glasses.",
+          "zh": "眼镜的前端连接着一个迷你摄像头。"
+        },
+        {
+          "en": "The oil and salt are also added by the machine itself.",
+          "zh": "油和盐也是由机器本身添加的。"
+        },
+        {
+          "en": "Toys, chairs, tables, and even houses can all be made by the 3D printer.",
+          "zh": "玩具、椅子、桌子，甚至房子都可以用3D打印机制作。"
+        },
+        {
+          "en": "A radio message was sent across the Atlantic Ocean for the first time in 1901.",
+          "zh": "1901年，第一封无线电报跨越大西洋被成功发送。"
+        },
+        {
+          "en": "The classroom is cleaned by us every day.",
+          "zh": "教室每天由我们打扫。"
+        },
+        {
+          "en": "These books were written by a famous writer.",
+          "zh": "这些书是一位著名作家写的。"
+        },
+        {
+          "en": "The trees are planted in spring.",
+          "zh": "这些树在春天种下。"
+        },
+        {
+          "en": "The song was sung by a young girl.",
+          "zh": "这首歌由一位年轻女孩演唱。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "The oil and salt are also added by the machine itself.",
+          "zh": "油和盐也是由机器本身添加的。",
+          "note": ""
+        },
+        {
+          "en": "Toys, chairs, tables, and even houses can all be made by the 3D printer.",
+          "zh": "玩具、椅子、桌子，甚至房子都可以用3D打印机制作。",
+          "note": ""
+        },
+        {
+          "en": "A radio message was sent across the Atlantic Ocean for the first time in 1901.",
+          "zh": "1901年，第一封无线电报跨越大西洋被成功发送。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "A mini-camera is connected to the front of the glasses.",
+          "zh": "眼镜的前端连接着一个迷你摄像头。",
+          "source": "人教版 九年级上册 Unit 5 Power of Ideas"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“眼镜的前端连接着一个迷你摄像头”？\", \"options\": [\"Toys, chairs, tables, and even houses can all be made by the 3D printer.\", \"The oil and salt are also added by the machine itself.\", \"A radio message was sent across the Atlantic Ocean for the first time in 1901.\", \"A mini-camera is connected to the front of the glasses.\"], \"answer\": \"A mini-camera is connected to the front of the glasses.\", \"explanation\": \"课本原句：A mini-camera is connected to the front of the glasses.\"}, {\"type\": \"build\", \"q\": \"连词成句： of / to / A / . / is / front / glasses / connected / mini-camera / the / the\", \"answer\": \"A mini-camera is connected to the front of the glasses.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“油和盐也是由机器本身添加的”？\", \"options\": [\"A radio message was sent across the Atlantic Ocean for the first time in 1901.\", \"The oil and salt are also added by the machine itself.\", \"A mini-camera is connected to the front of the glasses.\", \"Toys, chairs, tables, and even houses can all be made by the 3D printer.\"], \"answer\": \"The oil and salt are also added by the machine itself.\", \"explanation\": \"课本原句：The oil and salt are also added by the machine itself.\"}]"
     },
     {
       "id": "erjgr9a0601",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "The new school will be opened next month.", "zh": "新学校将于下个月启用。" },
-        { "en": "Many trees will be planted in our city.", "zh": "我们城市将种下许多树。" },
-        { "en": "Our homework will be checked by the teacher.", "zh": "我们的作业将由老师检查。" },
-        { "en": "A new park will be built near my home.", "zh": "我家附近将建一个新公园。" }
-      ]
+        {
+          "en": "Will you be visited by other astronauts?",
+          "zh": "会有其他宇航员来拜访您吗？"
+        },
+        {
+          "en": "More astronauts will be sent there.",
+          "zh": "将有更多宇航员被送往那里。"
+        },
+        {
+          "en": "Exploration of the planet Mars and the moon will be continued.",
+          "zh": "对火星和月球的探索将继续进行。"
+        },
+        {
+          "en": "A new home for us human beings will be needed.",
+          "zh": "我们需要一个属于人类的新家园。"
+        },
+        {
+          "en": "It is believed that our understanding of the moon and the universe will be greatly improved.",
+          "zh": "人们认为，我们对月球和宇宙的认识将得到极大提升。"
+        },
+        {
+          "en": "The new school will be opened next month.",
+          "zh": "新学校将于下个月启用。"
+        },
+        {
+          "en": "Many trees will be planted in our city.",
+          "zh": "我们城市将种下许多树。"
+        },
+        {
+          "en": "Our homework will be checked by the teacher.",
+          "zh": "我们的作业将由老师检查。"
+        },
+        {
+          "en": "A new park will be built near my home.",
+          "zh": "我家附近将建一个新公园。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "More astronauts will be sent there.",
+          "zh": "将有更多宇航员被送往那里。",
+          "note": ""
+        },
+        {
+          "en": "Exploration of the planet Mars and the moon will be continued.",
+          "zh": "对火星和月球的探索将继续进行。",
+          "note": ""
+        },
+        {
+          "en": "A new home for us human beings will be needed.",
+          "zh": "我们需要一个属于人类的新家园。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Will you be visited by other astronauts?",
+          "zh": "会有其他宇航员来拜访您吗？",
+          "source": "人教版 九年级上册 Unit 6 Beyond Earth"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“会有其他宇航员来拜访您吗”？\", \"options\": [\"A new home for us human beings will be needed.\", \"More astronauts will be sent there.\", \"Will you be visited by other astronauts?\", \"Exploration of the planet Mars and the moon will be continued.\"], \"answer\": \"Will you be visited by other astronauts?\", \"explanation\": \"课本原句：Will you be visited by other astronauts?\"}, {\"type\": \"build\", \"q\": \"连词成句： be / astronauts / by / you / ? / Will / visited / other\", \"answer\": \"Will you be visited by other astronauts?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“将有更多宇航员被送往那里”？\", \"options\": [\"Exploration of the planet Mars and the moon will be continued.\", \"A new home for us human beings will be needed.\", \"More astronauts will be sent there.\", \"Will you be visited by other astronauts?\"], \"answer\": \"More astronauts will be sent there.\", \"explanation\": \"课本原句：More astronauts will be sent there.\"}]"
     },
     {
       "id": "erjgr9a0701",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "The girl who is singing is my sister.", "zh": "正在唱歌的女孩是我妹妹。" },
-        { "en": "This is the book that I want to buy.", "zh": "这就是我想买的那本书。" },
-        { "en": "I have a friend who can speak English well.", "zh": "我有一个英语说得很好的朋友。" },
-        { "en": "The film which we saw was very moving.", "zh": "我们看的那部电影非常感人。" }
-      ]
+        {
+          "en": "I love traditional music that / which tells a story.",
+          "zh": "我喜欢能讲故事的传统音乐。"
+        },
+        {
+          "en": "I prefer music that / which is full of joy and celebration.",
+          "zh": "我更喜欢充满欢乐和喜庆的音乐。"
+        },
+        {
+          "en": "We want to find out the kind of music (that / which) everyone likes.",
+          "zh": "我们想弄清楚每个人都喜欢哪种音乐。"
+        },
+        {
+          "en": "I like musicians who / that are creative.",
+          "zh": "我喜欢有创意的音乐人。"
+        },
+        {
+          "en": "The girl who is singing is my sister.",
+          "zh": "正在唱歌的女孩是我妹妹。"
+        },
+        {
+          "en": "This is the book that I want to buy.",
+          "zh": "这就是我想买的那本书。"
+        },
+        {
+          "en": "I have a friend who can speak English well.",
+          "zh": "我有一个英语说得很好的朋友。"
+        },
+        {
+          "en": "The film which we saw was very moving.",
+          "zh": "我们看的那部电影非常感人。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I prefer music that / which is full of joy and celebration.",
+          "zh": "我更喜欢充满欢乐和喜庆的音乐。",
+          "note": ""
+        },
+        {
+          "en": "We want to find out the kind of music (that / which) everyone likes.",
+          "zh": "我们想弄清楚每个人都喜欢哪种音乐。",
+          "note": ""
+        },
+        {
+          "en": "I like musicians who / that are creative.",
+          "zh": "我喜欢有创意的音乐人。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I love traditional music that / which tells a story.",
+          "zh": "我喜欢能讲故事的传统音乐。",
+          "source": "人教版 九年级上册 Unit 7 Feel the Rhythm"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我喜欢能讲故事的传统音乐”？\", \"options\": [\"I prefer music that / which is full of joy and celebration.\", \"We want to find out the kind of music (that / which) everyone likes.\", \"I love traditional music that / which tells a story.\", \"I like musicians who / that are creative.\"], \"answer\": \"I love traditional music that / which tells a story.\", \"explanation\": \"课本原句：I love traditional music that / which tells a story.\"}, {\"type\": \"build\", \"q\": \"连词成句： a / story / . / which / traditional / I / that / love / music / tells / /\", \"answer\": \"I love traditional music that / which tells a story.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我更喜欢充满欢乐和喜庆的音乐”？\", \"options\": [\"We want to find out the kind of music (that / which) everyone likes.\", \"I prefer music that / which is full of joy and celebration.\", \"I love traditional music that / which tells a story.\", \"I like musicians who / that are creative.\"], \"answer\": \"I prefer music that / which is full of joy and celebration.\", \"explanation\": \"课本原句：I prefer music that / which is full of joy and celebration.\"}]"
     },
     {
       "id": "erjgr9a0801",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "The number of students is growing.", "zh": "学生的数量在增长。" },
-        { "en": "A number of books are on the desk.", "zh": "许多书在桌子上。" },
-        { "en": "Each of the boys has a book.", "zh": "每个男孩都有一本书。" },
-        { "en": "There is a pen and two books on the desk.", "zh": "桌上有一支笔和两本书。" }
-      ]
+        {
+          "en": "Everybody is looking forward to the 4 × 100 m relay.",
+          "zh": "大家都期待着4×100米接力赛。"
+        },
+        {
+          "en": "Both are quite fast.",
+          "zh": "两者都相当快。"
+        },
+        {
+          "en": "Either Wang Yaming or Adam is a possible choice.",
+          "zh": "王亚明或Adam都是可能的选择。"
+        },
+        {
+          "en": "The Winter Olympics start next month.",
+          "zh": "冬奥会将于下个月开幕。"
+        },
+        {
+          "en": "Neither is really suitable for me.",
+          "zh": "两者都不太适合我。"
+        },
+        {
+          "en": "My family also watch / watches team sports together.",
+          "zh": "我的家人也会一起观看团体运动。"
+        },
+        {
+          "en": "The number of students is growing.",
+          "zh": "学生的数量在增长。"
+        },
+        {
+          "en": "A number of books are on the desk.",
+          "zh": "许多书在桌子上。"
+        },
+        {
+          "en": "Each of the boys has a book.",
+          "zh": "每个男孩都有一本书。"
+        },
+        {
+          "en": "There is a pen and two books on the desk.",
+          "zh": "桌上有一支笔和两本书。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Both are quite fast.",
+          "zh": "两者都相当快。",
+          "note": ""
+        },
+        {
+          "en": "Either Wang Yaming or Adam is a possible choice.",
+          "zh": "王亚明或Adam都是可能的选择。",
+          "note": ""
+        },
+        {
+          "en": "The Winter Olympics start next month.",
+          "zh": "冬奥会将于下个月开幕。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Everybody is looking forward to the 4 × 100 m relay.",
+          "zh": "大家都期待着4×100米接力赛。",
+          "source": "人教版 九年级上册 Unit 8 More than a Game"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“大家都期待着4×100米接力赛”？\", \"options\": [\"Both are quite fast.\", \"Either Wang Yaming or Adam is a possible choice.\", \"The Winter Olympics start next month.\", \"Everybody is looking forward to the 4 × 100 m relay.\"], \"answer\": \"Everybody is looking forward to the 4 × 100 m relay.\", \"explanation\": \"课本原句：Everybody is looking forward to the 4 × 100 m relay.\"}, {\"type\": \"build\", \"q\": \"连词成句： is / m / forward / 100 / Everybody / . / relay / 4 / the / to / looking / ×\", \"answer\": \"Everybody is looking forward to the 4 × 100 m relay.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“两者都相当快”？\", \"options\": [\"Everybody is looking forward to the 4 × 100 m relay.\", \"Both are quite fast.\", \"The Winter Olympics start next month.\", \"Either Wang Yaming or Adam is a possible choice.\"], \"answer\": \"Both are quite fast.\", \"explanation\": \"课本原句：Both are quite fast.\"}]"
     },
     {
       "id": "erjgr8a0301",
       "mode": "replace",
       "examples": [
-        { "en": "Shanghai is bigger than my hometown.", "zh": "上海比我的家乡大。" },
-        { "en": "This book is more interesting than that one.", "zh": "这本书比那本更有趣。" },
-        { "en": "He runs faster than his brother.", "zh": "他跑得比他哥哥快。" },
-        { "en": "My new school is larger and more beautiful than the old one.", "zh": "我的新学校比旧学校更大、更漂亮。" },
-        { "en": "The weather today is colder than yesterday.", "zh": "今天比昨天冷。" },
-        { "en": "English is easier for her than maths.", "zh": "对她来说英语比数学容易。" }
+        {
+          "en": "Shanghai is bigger than my hometown.",
+          "zh": "上海比我的家乡大。"
+        },
+        {
+          "en": "This book is more interesting than that one.",
+          "zh": "这本书比那本更有趣。"
+        },
+        {
+          "en": "He runs faster than his brother.",
+          "zh": "他跑得比他哥哥快。"
+        },
+        {
+          "en": "My new school is larger and more beautiful than the old one.",
+          "zh": "我的新学校比旧学校更大、更漂亮。"
+        },
+        {
+          "en": "The weather today is colder than yesterday.",
+          "zh": "今天比昨天冷。"
+        },
+        {
+          "en": "English is easier for her than maths.",
+          "zh": "对她来说英语比数学容易。"
+        }
       ],
       "samples": [
-        { "en": "Shanghai is bigger than my hometown.", "zh": "上海比我的家乡大。", "note": "" },
-        { "en": "This book is more interesting than that one.", "zh": "这本书比那本更有趣。", "note": "" },
-        { "en": "He runs faster than his brother.", "zh": "他跑得比他哥哥快。", "note": "" }
+        {
+          "en": "Shanghai is bigger than my hometown.",
+          "zh": "上海比我的家乡大。",
+          "note": ""
+        },
+        {
+          "en": "This book is more interesting than that one.",
+          "zh": "这本书比那本更有趣。",
+          "note": ""
+        },
+        {
+          "en": "He runs faster than his brother.",
+          "zh": "他跑得比他哥哥快。",
+          "note": ""
+        }
       ],
       "textbook": [
-        { "en": "Shanghai is bigger than my hometown.", "zh": "上海比我的家乡大。", "source": "人教版 八年级上册 Unit 3 Same or Different?" }
+        {
+          "en": "Shanghai is bigger than my hometown.",
+          "zh": "上海比我的家乡大。",
+          "source": "人教版 八年级上册 Unit 3 Same or Different?"
+        }
       ],
-      "exercises": [
-        { "type": "choice", "q": "This bag is ___ than that one.", "options": ["heavy", "heavier", "heaviest", "more heavy"], "answer": "heavier", "explanation": "heavy 的比较级是 heavier（变 y 为 i 加 -er）。" },
-        { "type": "choice", "q": "My sister is ___ than me.", "options": ["tall", "taller", "tallest", "more tall"], "answer": "taller", "explanation": "单音节词 tall 加 -er 构成比较级。" },
-        { "type": "choice", "q": "This book is ___ than that one.", "options": ["interesting", "more interesting", "most interesting", "interestinger"], "answer": "more interesting", "explanation": "多音节词用 more + 原级构成比较级。" },
-        { "type": "choice", "q": "He runs ___ than his brother.", "options": ["fast", "faster", "fastest", "more fast"], "answer": "faster", "explanation": "副词 fast 的比较级是 faster。" },
-        { "type": "choice", "q": "Today is ___ than yesterday.", "options": ["cold", "colder", "coldest", "more cold"], "answer": "colder", "explanation": "cold 加 -er 构成比较级。" },
-        { "type": "choice", "q": "This city is ___ than my hometown.", "options": ["big", "bigger", "biggest", "more big"], "answer": "bigger", "explanation": "重读闭音节双写末尾字母再加 -er。" },
-        { "type": "choice", "q": "English is ___ for me than maths.", "options": ["easy", "easier", "easiest", "more easy"], "answer": "easier", "explanation": "easy 变 y 为 i 加 -er。" },
-        { "type": "choice", "q": "Her hair is ___ than mine.", "options": ["long", "longer", "longest", "more long"], "answer": "longer", "explanation": "long 加 -er 构成比较级。" },
-        { "type": "choice", "q": "This film is ___ than the book.", "options": ["exciting", "more exciting", "most exciting", "excitinger"], "answer": "more exciting", "explanation": "多音节词用 more + 原级。" },
-        { "type": "choice", "q": "The weather in spring is ___ than in winter.", "options": ["warm", "warmer", "warmest", "more warm"], "answer": "warmer", "explanation": "warm 加 -er 构成比较级。" },
-        { "type": "choice", "q": "He is ___ than his friend.", "options": ["careful", "more careful", "most careful", "carefuller"], "answer": "more careful", "explanation": "多音节词用 more + 原级。" },
-        { "type": "choice", "q": "My school is ___ than the old one.", "options": ["large", "larger", "largest", "more large"], "answer": "larger", "explanation": "以 e 结尾直接加 -r。" }
-      ]
+      "exercises": "[{\"type\":\"choice\",\"q\":\"This bag is ___ than that one.\",\"options\":[\"heavy\",\"heavier\",\"heaviest\",\"more heavy\"],\"answer\":\"heavier\",\"explanation\":\"heavy 的比较级是 heavier（变 y 为 i 加 -er）。\"},{\"type\":\"choice\",\"q\":\"My sister is ___ than me.\",\"options\":[\"tall\",\"taller\",\"tallest\",\"more tall\"],\"answer\":\"taller\",\"explanation\":\"单音节词 tall 加 -er 构成比较级。\"},{\"type\":\"choice\",\"q\":\"This book is ___ than that one.\",\"options\":[\"interesting\",\"more interesting\",\"most interesting\",\"interestinger\"],\"answer\":\"more interesting\",\"explanation\":\"多音节词用 more + 原级构成比较级。\"},{\"type\":\"choice\",\"q\":\"He runs ___ than his brother.\",\"options\":[\"fast\",\"faster\",\"fastest\",\"more fast\"],\"answer\":\"faster\",\"explanation\":\"副词 fast 的比较级是 faster。\"},{\"type\":\"choice\",\"q\":\"Today is ___ than yesterday.\",\"options\":[\"cold\",\"colder\",\"coldest\",\"more cold\"],\"answer\":\"colder\",\"explanation\":\"cold 加 -er 构成比较级。\"},{\"type\":\"choice\",\"q\":\"This city is ___ than my hometown.\",\"options\":[\"big\",\"bigger\",\"biggest\",\"more big\"],\"answer\":\"bigger\",\"explanation\":\"重读闭音节双写末尾字母再加 -er。\"},{\"type\":\"choice\",\"q\":\"English is ___ for me than maths.\",\"options\":[\"easy\",\"easier\",\"easiest\",\"more easy\"],\"answer\":\"easier\",\"explanation\":\"easy 变 y 为 i 加 -er。\"},{\"type\":\"choice\",\"q\":\"Her hair is ___ than mine.\",\"options\":[\"long\",\"longer\",\"longest\",\"more long\"],\"answer\":\"longer\",\"explanation\":\"long 加 -er 构成比较级。\"},{\"type\":\"choice\",\"q\":\"This film is ___ than the book.\",\"options\":[\"exciting\",\"more exciting\",\"most exciting\",\"excitinger\"],\"answer\":\"more exciting\",\"explanation\":\"多音节词用 more + 原级。\"},{\"type\":\"choice\",\"q\":\"The weather in spring is ___ than in winter.\",\"options\":[\"warm\",\"warmer\",\"warmest\",\"more warm\"],\"answer\":\"warmer\",\"explanation\":\"warm 加 -er 构成比较级。\"},{\"type\":\"choice\",\"q\":\"He is ___ than his friend.\",\"options\":[\"careful\",\"more careful\",\"most careful\",\"carefuller\"],\"answer\":\"more careful\",\"explanation\":\"多音节词用 more + 原级。\"},{\"type\":\"choice\",\"q\":\"My school is ___ than the old one.\",\"options\":[\"large\",\"larger\",\"largest\",\"more large\"],\"answer\":\"larger\",\"explanation\":\"以 e 结尾直接加 -r。\"}]"
     },
     {
       "id": "erjgr8a0302",
       "mode": "replace",
       "examples": [
-        { "en": "My bag is as heavy as yours.", "zh": "我的包和你的一样重。" },
-        { "en": "She sings as well as her sister.", "zh": "她唱得和她姐姐一样好。" },
-        { "en": "This room is as big as that one.", "zh": "这个房间和那个一样大。" },
-        { "en": "Tom runs as fast as Jack.", "zh": "汤姆跑得和杰克一样快。" },
-        { "en": "The film is not as interesting as the book.", "zh": "这部电影不如书有趣。" },
-        { "en": "He is as tall as his father.", "zh": "他和他爸爸一样高。" }
+        {
+          "en": "My bag is as heavy as yours.",
+          "zh": "我的包和你的一样重。"
+        },
+        {
+          "en": "She sings as well as her sister.",
+          "zh": "她唱得和她姐姐一样好。"
+        },
+        {
+          "en": "This room is as big as that one.",
+          "zh": "这个房间和那个一样大。"
+        },
+        {
+          "en": "Tom runs as fast as Jack.",
+          "zh": "汤姆跑得和杰克一样快。"
+        },
+        {
+          "en": "The film is not as interesting as the book.",
+          "zh": "这部电影不如书有趣。"
+        },
+        {
+          "en": "He is as tall as his father.",
+          "zh": "他和他爸爸一样高。"
+        }
       ],
       "samples": [
-        { "en": "My bag is as heavy as yours.", "zh": "我的包和你的一样重。", "note": "" },
-        { "en": "She sings as well as her sister.", "zh": "她唱得和她姐姐一样好。", "note": "" },
-        { "en": "The film is not as interesting as the book.", "zh": "这部电影不如书有趣。", "note": "" }
+        {
+          "en": "My bag is as heavy as yours.",
+          "zh": "我的包和你的一样重。",
+          "note": ""
+        },
+        {
+          "en": "She sings as well as her sister.",
+          "zh": "她唱得和她姐姐一样好。",
+          "note": ""
+        },
+        {
+          "en": "The film is not as interesting as the book.",
+          "zh": "这部电影不如书有趣。",
+          "note": ""
+        }
       ],
       "textbook": [
-        { "en": "My bag is as heavy as yours.", "zh": "我的包和你的一样重。", "source": "人教版 八年级上册 Unit 3 Same or Different?" }
+        {
+          "en": "My bag is as heavy as yours.",
+          "zh": "我的包和你的一样重。",
+          "source": "人教版 八年级上册 Unit 3 Same or Different?"
+        }
       ],
-      "exercises": [
-        { "type": "choice", "q": "My bag is as ___ as yours.", "options": ["heavy", "heavier", "heaviest", "more heavy"], "answer": "heavy", "explanation": "as ... as 中间用形容词原级。" },
-        { "type": "choice", "q": "She sings as ___ as her sister.", "options": ["good", "well", "better", "best"], "answer": "well", "explanation": "修饰动词 sings 用副词原级 well。" },
-        { "type": "choice", "q": "This room is as ___ as that one.", "options": ["big", "bigger", "biggest", "more big"], "answer": "big", "explanation": "as ... as 之间用原级 big。" },
-        { "type": "choice", "q": "Tom runs as ___ as Jack.", "options": ["fast", "faster", "fastest", "more fast"], "answer": "fast", "explanation": "as ... as 中间用副词原级 fast。" },
-        { "type": "choice", "q": "The film is not as ___ as the book.", "options": ["interesting", "more interesting", "most interesting", "interestinger"], "answer": "interesting", "explanation": "as ... as 之间用原级 interesting。" },
-        { "type": "choice", "q": "He is as ___ as his father.", "options": ["tall", "taller", "tallest", "more tall"], "answer": "tall", "explanation": "as ... as 之间用原级 tall。" },
-        { "type": "choice", "q": "My bike is as ___ as yours.", "options": ["new", "newer", "newest", "more new"], "answer": "new", "explanation": "as ... as 之间用原级 new。" },
-        { "type": "choice", "q": "She is as ___ as her mother.", "options": ["beautiful", "more beautiful", "most beautiful", "beautifuler"], "answer": "beautiful", "explanation": "as ... as 之间用原级 beautiful。" },
-        { "type": "choice", "q": "This box is as ___ as that one.", "options": ["heavy", "heavier", "heaviest", "more heavy"], "answer": "heavy", "explanation": "as ... as 之间用原级 heavy。" },
-        { "type": "choice", "q": "He speaks English as ___ as a native speaker.", "options": ["fluent", "fluently", "more fluently", "most fluently"], "answer": "fluently", "explanation": "修饰动词 speaks 用副词原级 fluently。" },
-        { "type": "choice", "q": "The test was as ___ as we expected.", "options": ["difficult", "more difficult", "most difficult", "difficultly"], "answer": "difficult", "explanation": "as ... as 之间用原级 difficult。" },
-        { "type": "choice", "q": "My coat is as ___ as yours.", "options": ["warm", "warmer", "warmest", "more warm"], "answer": "warm", "explanation": "as ... as 之间用原级 warm。" }
-      ]
+      "exercises": "[{\"type\":\"choice\",\"q\":\"My bag is as ___ as yours.\",\"options\":[\"heavy\",\"heavier\",\"heaviest\",\"more heavy\"],\"answer\":\"heavy\",\"explanation\":\"as ... as 中间用形容词原级。\"},{\"type\":\"choice\",\"q\":\"She sings as ___ as her sister.\",\"options\":[\"good\",\"well\",\"better\",\"best\"],\"answer\":\"well\",\"explanation\":\"修饰动词 sings 用副词原级 well。\"},{\"type\":\"choice\",\"q\":\"This room is as ___ as that one.\",\"options\":[\"big\",\"bigger\",\"biggest\",\"more big\"],\"answer\":\"big\",\"explanation\":\"as ... as 之间用原级 big。\"},{\"type\":\"choice\",\"q\":\"Tom runs as ___ as Jack.\",\"options\":[\"fast\",\"faster\",\"fastest\",\"more fast\"],\"answer\":\"fast\",\"explanation\":\"as ... as 中间用副词原级 fast。\"},{\"type\":\"choice\",\"q\":\"The film is not as ___ as the book.\",\"options\":[\"interesting\",\"more interesting\",\"most interesting\",\"interestinger\"],\"answer\":\"interesting\",\"explanation\":\"as ... as 之间用原级 interesting。\"},{\"type\":\"choice\",\"q\":\"He is as ___ as his father.\",\"options\":[\"tall\",\"taller\",\"tallest\",\"more tall\"],\"answer\":\"tall\",\"explanation\":\"as ... as 之间用原级 tall。\"},{\"type\":\"choice\",\"q\":\"My bike is as ___ as yours.\",\"options\":[\"new\",\"newer\",\"newest\",\"more new\"],\"answer\":\"new\",\"explanation\":\"as ... as 之间用原级 new。\"},{\"type\":\"choice\",\"q\":\"She is as ___ as her mother.\",\"options\":[\"beautiful\",\"more beautiful\",\"most beautiful\",\"beautifuler\"],\"answer\":\"beautiful\",\"explanation\":\"as ... as 之间用原级 beautiful。\"},{\"type\":\"choice\",\"q\":\"This box is as ___ as that one.\",\"options\":[\"heavy\",\"heavier\",\"heaviest\",\"more heavy\"],\"answer\":\"heavy\",\"explanation\":\"as ... as 之间用原级 heavy。\"},{\"type\":\"choice\",\"q\":\"He speaks English as ___ as a native speaker.\",\"options\":[\"fluent\",\"fluently\",\"more fluently\",\"most fluently\"],\"answer\":\"fluently\",\"explanation\":\"修饰动词 speaks 用副词原级 fluently。\"},{\"type\":\"choice\",\"q\":\"The test was as ___ as we expected.\",\"options\":[\"difficult\",\"more difficult\",\"most difficult\",\"difficultly\"],\"answer\":\"difficult\",\"explanation\":\"as ... as 之间用原级 difficult。\"},{\"type\":\"choice\",\"q\":\"My coat is as ___ as yours.\",\"options\":[\"warm\",\"warmer\",\"warmest\",\"more warm\"],\"answer\":\"warm\",\"explanation\":\"as ... as 之间用原级 warm。\"}]"
     },
     {
       "id": "erjgr8a0401",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "Mount Qomolangma is the highest mountain in the world.", "zh": "珠穆朗玛峰是世界上最高的山。" },
-        { "en": "This is the most beautiful park in our city.", "zh": "这是我们城市里最美的公园。" },
-        { "en": "She is the youngest student in her class.", "zh": "她是班里最年轻的学生。" },
-        { "en": "The Yangtze is the longest river in China.", "zh": "长江是中国最长的河流。" },
-        { "en": "This is the most dangerous animal in the forest.", "zh": "这是森林里最危险的动物。" },
-        { "en": "He is the tallest boy in our class.", "zh": "他是我们班最高的男孩。" }
-      ]
+        {
+          "en": "The blue whale is the largest and heaviest animal in the world.",
+          "zh": "蓝鲸是世界上最大的动物，也是最重的动物。"
+        },
+        {
+          "en": "The biggest land animal in the world is the African elephant.",
+          "zh": "世界上最大的陆生动物是非洲象。"
+        },
+        {
+          "en": "The cheetah runs the fastest among all land animals.",
+          "zh": "猎豹是所有陆生动物中跑得最快的。"
+        },
+        {
+          "en": "I think the most useful plant in the world is bamboo.",
+          "zh": "我认为世界上最有用的植物是竹子。"
+        },
+        {
+          "en": "It is perhaps the most interesting plant in the world.",
+          "zh": "这也许是世界上最有意思的植物。"
+        },
+        {
+          "en": "Mount Qomolangma is the highest mountain in the world.",
+          "zh": "珠穆朗玛峰是世界上最高的山。"
+        },
+        {
+          "en": "This is the most beautiful park in our city.",
+          "zh": "这是我们城市里最美的公园。"
+        },
+        {
+          "en": "She is the youngest student in her class.",
+          "zh": "她是班里最年轻的学生。"
+        },
+        {
+          "en": "The Yangtze is the longest river in China.",
+          "zh": "长江是中国最长的河流。"
+        },
+        {
+          "en": "This is the most dangerous animal in the forest.",
+          "zh": "这是森林里最危险的动物。"
+        },
+        {
+          "en": "He is the tallest boy in our class.",
+          "zh": "他是我们班最高的男孩。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "The biggest land animal in the world is the African elephant.",
+          "zh": "世界上最大的陆生动物是非洲象。",
+          "note": ""
+        },
+        {
+          "en": "The cheetah runs the fastest among all land animals.",
+          "zh": "猎豹是所有陆生动物中跑得最快的。",
+          "note": ""
+        },
+        {
+          "en": "I think the most useful plant in the world is bamboo.",
+          "zh": "我认为世界上最有用的植物是竹子。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "The blue whale is the largest and heaviest animal in the world.",
+          "zh": "蓝鲸是世界上最大的动物，也是最重的动物。",
+          "source": "人教版 八年级上册 Unit 4 Amazing Plants and Animals"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“蓝鲸是世界上最大的动物，也是最重的动物”？\", \"options\": [\"The biggest land animal in the world is the African elephant.\", \"The cheetah runs the fastest among all land animals.\", \"The blue whale is the largest and heaviest animal in the world.\", \"I think the most useful plant in the world is bamboo.\"], \"answer\": \"The blue whale is the largest and heaviest animal in the world.\", \"explanation\": \"课本原句：The blue whale is the largest and heaviest animal in the world.\"}, {\"type\": \"build\", \"q\": \"连词成句： . / world / largest / and / The / is / whale / in / heaviest / blue / the / the / animal\", \"answer\": \"The blue whale is the largest and heaviest animal in the world.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“世界上最大的陆生动物是非洲象”？\", \"options\": [\"The blue whale is the largest and heaviest animal in the world.\", \"The biggest land animal in the world is the African elephant.\", \"I think the most useful plant in the world is bamboo.\", \"The cheetah runs the fastest among all land animals.\"], \"answer\": \"The biggest land animal in the world is the African elephant.\", \"explanation\": \"课本原句：The biggest land animal in the world is the African elephant.\"}]"
     },
     {
       "id": "erjgr8a0701",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "I will visit my grandma this weekend.", "zh": "这个周末我要去看奶奶。" },
-        { "en": "They will have a party tomorrow.", "zh": "他们明天要举办一个聚会。" }
-      ]
+        {
+          "en": "Shall we go to see the sci-fi film?",
+          "zh": "我们去看科幻电影吧？"
+        },
+        {
+          "en": "Oh, I'd love to.",
+          "zh": "哦，我很乐意。"
+        },
+        {
+          "en": "What will the future be like?",
+          "zh": "未来会是什么样子？"
+        },
+        {
+          "en": "There will be more people in cities, but there will be fewer traffic accidents.",
+          "zh": "城市人口将增加，但交通事故将减少。"
+        },
+        {
+          "en": "Will most people live in outer space?",
+          "zh": "大多数人会生活在外太空吗？"
+        },
+        {
+          "en": "Yes, they will. / No, they won't.",
+          "zh": "是的，他们会。/不，他们不会。"
+        },
+        {
+          "en": "How long will people live?",
+          "zh": "人们能活多久？"
+        },
+        {
+          "en": "Well, more people will live to be over 100 years old.",
+          "zh": "嗯，会有更多人活到100岁以上。"
+        },
+        {
+          "en": "I will visit my grandma this weekend.",
+          "zh": "这个周末我要去看奶奶。"
+        },
+        {
+          "en": "They will have a party tomorrow.",
+          "zh": "他们明天要举办一个聚会。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Oh, I'd love to.",
+          "zh": "哦，我很乐意。",
+          "note": ""
+        },
+        {
+          "en": "What will the future be like?",
+          "zh": "未来会是什么样子？",
+          "note": ""
+        },
+        {
+          "en": "There will be more people in cities, but there will be fewer traffic accidents.",
+          "zh": "城市人口将增加，但交通事故将减少。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Shall we go to see the sci-fi film?",
+          "zh": "我们去看科幻电影吧？",
+          "source": "人教版 八年级上册 Unit 7 When Tomorrow Comes"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我们去看科幻电影吧”？\", \"options\": [\"There will be more people in cities, but there will be fewer traffic accidents.\", \"Oh, I'd love to.\", \"What will the future be like?\", \"Shall we go to see the sci-fi film?\"], \"answer\": \"Shall we go to see the sci-fi film?\", \"explanation\": \"课本原句：Shall we go to see the sci-fi film?\"}, {\"type\": \"build\", \"q\": \"连词成句： ? / sci-fi / the / to / we / film / go / see / Shall\", \"answer\": \"Shall we go to see the sci-fi film?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“哦，我很乐意”？\", \"options\": [\"Shall we go to see the sci-fi film?\", \"Oh, I'd love to.\", \"What will the future be like?\", \"There will be more people in cities, but there will be fewer traffic accidents.\"], \"answer\": \"Oh, I'd love to.\", \"explanation\": \"课本原句：Oh, I'd love to.\"}]"
     },
     {
       "id": "erjgr8a0801",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "If it rains tomorrow, we will stay at home.", "zh": "如果明天下雨，我们就待在家里。" },
-        { "en": "You will feel better if you take this medicine.", "zh": "如果你吃了这药，你会好些。" },
-        { "en": "If you heat ice, it melts.", "zh": "如果你给冰加热，它会融化。" }
-      ]
+        {
+          "en": "If you want to solve the problem, a face-to-face talk usually works the best.",
+          "zh": "如果您想解决问题，面对面交谈通常效果最好。"
+        },
+        {
+          "en": "Texting can make things worse if you’re not careful with your words.",
+          "zh": "如果不注意措辞，发短信可能会让事情变得更糟。"
+        },
+        {
+          "en": "If the rehearsal ends at 7:00 p.m., I’ll pick you up at 7:15 p.m.",
+          "zh": "如果彩排在晚上7点结束，我会在晚上7点15分来接你。"
+        },
+        {
+          "en": "If you stay calm and say sorry, it will help.",
+          "zh": "如果你保持冷静并道歉，会有帮助。"
+        },
+        {
+          "en": "If I go there, I will try all the delicious local food.",
+          "zh": "如果我去那里，我会尝遍所有美味的当地美食。"
+        },
+        {
+          "en": "If it rains tomorrow, we will stay at home.",
+          "zh": "如果明天下雨，我们就待在家里。"
+        },
+        {
+          "en": "You will feel better if you take this medicine.",
+          "zh": "如果你吃了这药，你会好些。"
+        },
+        {
+          "en": "If you heat ice, it melts.",
+          "zh": "如果你给冰加热，它会融化。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Texting can make things worse if you’re not careful with your words.",
+          "zh": "如果不注意措辞，发短信可能会让事情变得更糟。",
+          "note": ""
+        },
+        {
+          "en": "If the rehearsal ends at 7:00 p.m., I’ll pick you up at 7:15 p.m.",
+          "zh": "如果彩排在晚上7点结束，我会在晚上7点15分来接你。",
+          "note": ""
+        },
+        {
+          "en": "If you stay calm and say sorry, it will help.",
+          "zh": "如果你保持冷静并道歉，会有帮助。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "If you want to solve the problem, a face-to-face talk usually works the best.",
+          "zh": "如果您想解决问题，面对面交谈通常效果最好。",
+          "source": "人教版 八年级上册 Unit 8 Let's Communicate!"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“如果您想解决问题，面对面交谈通常效果最好”？\", \"options\": [\"If the rehearsal ends at 7:00 p.m., I’ll pick you up at 7:15 p.m.\", \"If you stay calm and say sorry, it will help.\", \"Texting can make things worse if you’re not careful with your words.\", \"If you want to solve the problem, a face-to-face talk usually works the best.\"], \"answer\": \"If you want to solve the problem, a face-to-face talk usually works the best.\", \"explanation\": \"课本原句：If you want to solve the problem, a face-to-face talk usually works the best.\"}, {\"type\": \"build\", \"q\": \"连词成句： you / works / to / solve / , / . / talk / a / want / problem / face-to-face / If / usually / best / the / the\", \"answer\": \"If you want to solve the problem, a face-to-face talk usually works the best.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“如果不注意措辞，发短信可能会让事情变得更糟”？\", \"options\": [\"If you stay calm and say sorry, it will help.\", \"If the rehearsal ends at 7:00 p.m., I’ll pick you up at 7:15 p.m.\", \"Texting can make things worse if you’re not careful with your words.\", \"If you want to solve the problem, a face-to-face talk usually works the best.\"], \"answer\": \"Texting can make things worse if you’re not careful with your words.\", \"explanation\": \"课本原句：Texting can make things worse if you’re not careful with your words.\"}]"
     },
     {
       "id": "erjgr8b0301",
       "mode": "replace",
       "examples": [
-        { "en": "Although it was raining, we still went out.", "zh": "虽然在下雨，我们还是出去了。" },
-        { "en": "He kept working until midnight.", "zh": "他一直工作到半夜。" },
-        { "en": "She spoke slowly so that everyone could understand her.", "zh": "她说得很慢，以便每个人都能听懂。" },
-        { "en": "Although she was tired, she finished the work.", "zh": "虽然她很累，还是完成了工作。" },
-        { "en": "Wait here until I come back.", "zh": "在这儿等到我回来。" },
-        { "en": "I got up early so that I could catch the first bus.", "zh": "我起得很早，以便赶上第一班公交车。" }
+        {
+          "en": "Although it was raining, we still went out.",
+          "zh": "虽然在下雨，我们还是出去了。"
+        },
+        {
+          "en": "He kept working until midnight.",
+          "zh": "他一直工作到半夜。"
+        },
+        {
+          "en": "She spoke slowly so that everyone could understand her.",
+          "zh": "她说得很慢，以便每个人都能听懂。"
+        },
+        {
+          "en": "Although she was tired, she finished the work.",
+          "zh": "虽然她很累，还是完成了工作。"
+        },
+        {
+          "en": "Wait here until I come back.",
+          "zh": "在这儿等到我回来。"
+        },
+        {
+          "en": "I got up early so that I could catch the first bus.",
+          "zh": "我起得很早，以便赶上第一班公交车。"
+        }
       ],
       "samples": [
-        { "en": "Although it was raining, we still went out.", "zh": "虽然在下雨，我们还是出去了。", "note": "" },
-        { "en": "He kept working until midnight.", "zh": "他一直工作到半夜。", "note": "" },
-        { "en": "She spoke slowly so that everyone could understand her.", "zh": "她说得很慢，以便每个人都能听懂。", "note": "" }
+        {
+          "en": "Although it was raining, we still went out.",
+          "zh": "虽然在下雨，我们还是出去了。",
+          "note": ""
+        },
+        {
+          "en": "He kept working until midnight.",
+          "zh": "他一直工作到半夜。",
+          "note": ""
+        },
+        {
+          "en": "She spoke slowly so that everyone could understand her.",
+          "zh": "她说得很慢，以便每个人都能听懂。",
+          "note": ""
+        }
       ],
       "textbook": [
-        { "en": "Although it was raining, we still went out.", "zh": "虽然在下雨，我们还是出去了。", "source": "人教版 八年级下册 Unit 3 Growing Up" }
+        {
+          "en": "Although it was raining, we still went out.",
+          "zh": "虽然在下雨，我们还是出去了。",
+          "source": "人教版 八年级下册 Unit 3 Growing Up"
+        }
       ],
-      "exercises": [
-        { "type": "choice", "q": "___ it was raining, we still went out.", "options": ["Although", "Until", "So that", "Because"], "answer": "Although", "explanation": "although 引导让步状语从句，表示虽然。" },
-        { "type": "choice", "q": "He kept working ___ midnight.", "options": ["although", "until", "so that", "because"], "answer": "until", "explanation": "until 表示直到某个时间。" },
-        { "type": "choice", "q": "She spoke slowly ___ everyone could understand.", "options": ["although", "until", "so that", "because"], "answer": "so that", "explanation": "so that 引导目的状语从句。" },
-        { "type": "choice", "q": "___ she was tired, she finished the work.", "options": ["Although", "Until", "So that", "Because"], "answer": "Although", "explanation": "前后让步关系，用 Although。" },
-        { "type": "choice", "q": "Wait here ___ I come back.", "options": ["although", "until", "so that", "because"], "answer": "until", "explanation": "until 表示等到我回来。" },
-        { "type": "choice", "q": "I got up early ___ I could catch the bus.", "options": ["although", "until", "so that", "because"], "answer": "so that", "explanation": "so that 表示目的。" },
-        { "type": "choice", "q": "___ he is young, he knows a lot.", "options": ["Although", "Until", "So that", "Because"], "answer": "Although", "explanation": "让步关系用 Although。" },
-        { "type": "choice", "q": "Don't leave ___ the rain stops.", "options": ["although", "until", "so that", "because"], "answer": "until", "explanation": "until 表示直到雨停。" },
-        { "type": "choice", "q": "He studied hard ___ he could pass the exam.", "options": ["although", "until", "so that", "because"], "answer": "so that", "explanation": "so that 引导目的状语从句。" },
-        { "type": "choice", "q": "___ the weather was bad, they enjoyed the trip.", "options": ["Although", "Until", "So that", "Because"], "answer": "Although", "explanation": "让步关系用 Although。" },
-        { "type": "choice", "q": "She kept silent ___ he finished speaking.", "options": ["although", "until", "so that", "because"], "answer": "until", "explanation": "until 表示直到他把话说完。" },
-        { "type": "choice", "q": "I turned off the TV ___ we could talk.", "options": ["although", "until", "so that", "because"], "answer": "so that", "explanation": "so that 表示目的。" }
-      ]
+      "exercises": "[{\"type\":\"choice\",\"q\":\"___ it was raining, we still went out.\",\"options\":[\"Although\",\"Until\",\"So that\",\"Because\"],\"answer\":\"Although\",\"explanation\":\"although 引导让步状语从句，表示虽然。\"},{\"type\":\"choice\",\"q\":\"He kept working ___ midnight.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"until\",\"explanation\":\"until 表示直到某个时间。\"},{\"type\":\"choice\",\"q\":\"She spoke slowly ___ everyone could understand.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"so that\",\"explanation\":\"so that 引导目的状语从句。\"},{\"type\":\"choice\",\"q\":\"___ she was tired, she finished the work.\",\"options\":[\"Although\",\"Until\",\"So that\",\"Because\"],\"answer\":\"Although\",\"explanation\":\"前后让步关系，用 Although。\"},{\"type\":\"choice\",\"q\":\"Wait here ___ I come back.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"until\",\"explanation\":\"until 表示等到我回来。\"},{\"type\":\"choice\",\"q\":\"I got up early ___ I could catch the bus.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"so that\",\"explanation\":\"so that 表示目的。\"},{\"type\":\"choice\",\"q\":\"___ he is young, he knows a lot.\",\"options\":[\"Although\",\"Until\",\"So that\",\"Because\"],\"answer\":\"Although\",\"explanation\":\"让步关系用 Although。\"},{\"type\":\"choice\",\"q\":\"Don't leave ___ the rain stops.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"until\",\"explanation\":\"until 表示直到雨停。\"},{\"type\":\"choice\",\"q\":\"He studied hard ___ he could pass the exam.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"so that\",\"explanation\":\"so that 引导目的状语从句。\"},{\"type\":\"choice\",\"q\":\"___ the weather was bad, they enjoyed the trip.\",\"options\":[\"Although\",\"Until\",\"So that\",\"Because\"],\"answer\":\"Although\",\"explanation\":\"让步关系用 Although。\"},{\"type\":\"choice\",\"q\":\"She kept silent ___ he finished speaking.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"until\",\"explanation\":\"until 表示直到他把话说完。\"},{\"type\":\"choice\",\"q\":\"I turned off the TV ___ we could talk.\",\"options\":[\"although\",\"until\",\"so that\",\"because\"],\"answer\":\"so that\",\"explanation\":\"so that 表示目的。\"}]"
     },
     {
       "id": "erjgr8b0701",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "I have already finished my homework.", "zh": "我已经完成了作业。" },
-        { "en": "They have never been to Beijing.", "zh": "他们从没去过北京。" },
-        { "en": "She has just cleaned the room.", "zh": "她刚刚打扫了房间。" },
-        { "en": "Have you ever seen this film?", "zh": "你看过这部电影吗？" }
-      ]
+        {
+          "en": "Have you decided on a book for your report?",
+          "zh": "你选好报告要用哪本书了吗？"
+        },
+        {
+          "en": "Yes, I have. / No, I haven’t.",
+          "zh": "是的，我有。/不，我没有。"
+        },
+        {
+          "en": "Has Peter ever heard of this book?",
+          "zh": "Peter听说过这本书吗？"
+        },
+        {
+          "en": "No, he’s never heard of it.",
+          "zh": "不，他从来没听说过。"
+        },
+        {
+          "en": "Has Chen Jie read this book yet?",
+          "zh": "陈洁读过这本书了吗？"
+        },
+        {
+          "en": "No, but she’s already borrowed it from the library.",
+          "zh": "不，但她已经从图书馆借了这本书。"
+        },
+        {
+          "en": "What have you read recently?",
+          "zh": "你最近读了什么？"
+        },
+        {
+          "en": "I’ve just finished The Romance of the Three Kingdoms.",
+          "zh": "我刚读完《三国演义》。"
+        },
+        {
+          "en": "I’ve = I have she’s = she has haven’t = have not hasn’t = has not",
+          "zh": "I’ve = I have she’s = she has haven’t = have not hasn’t = has not"
+        },
+        {
+          "en": "I have already finished my homework.",
+          "zh": "我已经完成了作业。"
+        },
+        {
+          "en": "They have never been to Beijing.",
+          "zh": "他们从没去过北京。"
+        },
+        {
+          "en": "She has just cleaned the room.",
+          "zh": "她刚刚打扫了房间。"
+        },
+        {
+          "en": "Have you ever seen this film?",
+          "zh": "你看过这部电影吗？"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Yes, I have. / No, I haven’t.",
+          "zh": "是的，我有。/不，我没有。",
+          "note": ""
+        },
+        {
+          "en": "Has Peter ever heard of this book?",
+          "zh": "Peter听说过这本书吗？",
+          "note": ""
+        },
+        {
+          "en": "No, he’s never heard of it.",
+          "zh": "不，他从来没听说过。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Have you decided on a book for your report?",
+          "zh": "你选好报告要用哪本书了吗？",
+          "source": "人教版 八年级下册 Unit 7 A Good Read"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你选好报告要用哪本书了吗”？\", \"options\": [\"No, he’s never heard of it.\", \"Has Peter ever heard of this book?\", \"Have you decided on a book for your report?\", \"Yes, I have. / No, I haven’t.\"], \"answer\": \"Have you decided on a book for your report?\", \"explanation\": \"课本原句：Have you decided on a book for your report?\"}, {\"type\": \"build\", \"q\": \"连词成句： for / book / on / decided / Have / report / you / a / your / ?\", \"answer\": \"Have you decided on a book for your report?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，我有。/不，我没有”？\", \"options\": [\"Has Peter ever heard of this book?\", \"No, he’s never heard of it.\", \"Yes, I have. / No, I haven’t.\", \"Have you decided on a book for your report?\"], \"answer\": \"Yes, I have. / No, I haven’t.\", \"explanation\": \"课本原句：Yes, I have. / No, I haven’t.\"}]"
     },
     {
       "id": "erjgr7a1002",
       "mode": "append",
       "examples": [
-        { "en": "Who is coming to your birthday party?", "zh": "谁会来参加你的生日聚会？" },
-        { "en": "Where will you have the birthday party?", "zh": "你将在哪里举办生日聚会？" },
-        { "en": "Why are you so happy today?", "zh": "你今天为什么这么开心？" },
-        { "en": "What time does the party start?", "zh": "聚会几点开始？" },
-        { "en": "Whose birthday is it today?", "zh": "今天是谁的生日？" },
-        { "en": "How do you celebrate your birthday?", "zh": "你怎样庆祝你的生日？" },
-        { "en": "When does the birthday party begin?", "zh": "生日聚会什么时候开始？" },
-        { "en": "What present do you want for your birthday?", "zh": "你生日想要什么礼物？" }
+        {
+          "en": "Who is coming to your birthday party?",
+          "zh": "谁会来参加你的生日聚会？"
+        },
+        {
+          "en": "Where will you have the birthday party?",
+          "zh": "你将在哪里举办生日聚会？"
+        },
+        {
+          "en": "Why are you so happy today?",
+          "zh": "你今天为什么这么开心？"
+        },
+        {
+          "en": "What time does the party start?",
+          "zh": "聚会几点开始？"
+        },
+        {
+          "en": "Whose birthday is it today?",
+          "zh": "今天是谁的生日？"
+        },
+        {
+          "en": "How do you celebrate your birthday?",
+          "zh": "你怎样庆祝你的生日？"
+        },
+        {
+          "en": "When does the birthday party begin?",
+          "zh": "生日聚会什么时候开始？"
+        },
+        {
+          "en": "What present do you want for your birthday?",
+          "zh": "你生日想要什么礼物？"
+        }
       ]
     },
     {
       "id": "erjgr7b0601",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "The children are playing in the rain.", "zh": "孩子们正在雨中玩耍。" },
-        { "en": "She is reading a book by the window.", "zh": "她正在窗边读书。" },
-        { "en": "We are having a picnic in the park.", "zh": "我们正在公园里野餐。" },
-        { "en": "My father is washing the car outside.", "zh": "我爸爸正在外面洗车。" },
-        { "en": "They are making a snowman in the garden.", "zh": "他们正在花园里堆雪人。" },
-        { "en": "I am writing a letter to my friend.", "zh": "我正在给朋友写信。" },
-        { "en": "The sun is shining again.", "zh": "太阳又出来了。" },
-        { "en": "The students are cleaning the classroom now.", "zh": "学生们现在正在打扫教室。" }
+        {
+          "en": "What's the weather like?",
+          "zh": "天气怎么样？"
+        },
+        {
+          "en": "It's raining heavily.",
+          "zh": "雨下的很大。"
+        },
+        {
+          "en": "How's the weather?",
+          "zh": "天气怎么样？"
+        },
+        {
+          "en": "It's cold and snowy.",
+          "zh": "天气寒冷，下着雪。"
+        },
+        {
+          "en": "What are you doing at the beach?",
+          "zh": "你在海滩上做什么？"
+        },
+        {
+          "en": "I'm sunbathing.",
+          "zh": "我在晒太阳。"
+        },
+        {
+          "en": "What's your brother doing?",
+          "zh": "你哥哥在做什么？"
+        },
+        {
+          "en": "He's playing beach volleyball right now.",
+          "zh": "他现在正在打沙滩排球。"
+        },
+        {
+          "en": "It's really cold! What's your family doing?",
+          "zh": "真冷啊！你家人在做什么？"
+        },
+        {
+          "en": "We usually stay in when it snows, but now we're building a snowman outside.",
+          "zh": "下雪的时候我们通常都待在家里，但现在我们在外面堆雪人。"
+        },
+        {
+          "en": "The children are playing in the rain.",
+          "zh": "孩子们正在雨中玩耍。"
+        },
+        {
+          "en": "She is reading a book by the window.",
+          "zh": "她正在窗边读书。"
+        },
+        {
+          "en": "We are having a picnic in the park.",
+          "zh": "我们正在公园里野餐。"
+        },
+        {
+          "en": "My father is washing the car outside.",
+          "zh": "我爸爸正在外面洗车。"
+        },
+        {
+          "en": "They are making a snowman in the garden.",
+          "zh": "他们正在花园里堆雪人。"
+        },
+        {
+          "en": "I am writing a letter to my friend.",
+          "zh": "我正在给朋友写信。"
+        },
+        {
+          "en": "The sun is shining again.",
+          "zh": "太阳又出来了。"
+        },
+        {
+          "en": "The students are cleaning the classroom now.",
+          "zh": "学生们现在正在打扫教室。"
+        }
       ],
-      "exercises": [
-        { "type": "choice", "q": "Look! It ___ now.", "options": ["is raining", "rains", "rained", "rain"], "answer": "is raining", "explanation": "Look! 提示动作正在进行，用现在进行时 be + doing，主语 It 用 is。" },
-        { "type": "choice", "q": "Listen! Someone ___ at the door.", "options": ["is knocking", "knocks", "knocked", "knock"], "answer": "is knocking", "explanation": "Listen! 提示动作正在进行，用现在进行时 be + doing，someone 视为单数用 is。" },
-        { "type": "choice", "q": "The boys ___ football in the playground now.", "options": ["are playing", "is playing", "plays", "played"], "answer": "are playing", "explanation": "now 提示现在进行时，主语 The boys 为复数，用 are + doing。" },
-        { "type": "choice", "q": "My mother ___ dinner in the kitchen at the moment.", "options": ["is cooking", "cooks", "cooked", "cook"], "answer": "is cooking", "explanation": "at the moment 提示现在进行时，主语 My mother 为单数，用 is + doing。" },
-        { "type": "choice", "q": "We ___ for the bus now.", "options": ["are waiting", "is waiting", "waits", "waited"], "answer": "are waiting", "explanation": "now 提示现在进行时，主语 We 用 are + doing。" },
-        { "type": "choice", "q": "What ___ your brother doing right now?", "options": ["is", "are", "am", "was"], "answer": "is", "explanation": "now 提示现在进行时，主语 your brother 为单数，be 动词用 is。" },
-        { "type": "choice", "q": "They ___ a snowman in the yard at the moment.", "options": ["are making", "is making", "makes", "made"], "answer": "are making", "explanation": "at the moment 提示现在进行时，主语 They 用 are + doing。" },
-        { "type": "choice", "q": "Don't make any noise. The baby ___.", "options": ["is sleeping", "sleeps", "slept", "sleep"], "answer": "is sleeping", "explanation": "表示此刻正在进行的动作，用现在进行时 is + doing。" },
-        { "type": "choice", "q": "Listen! The birds ___ in the tree.", "options": ["are singing", "is singing", "sings", "sang"], "answer": "are singing", "explanation": "Listen! 提示现在进行时，主语 The birds 为复数，用 are + doing。" },
-        { "type": "choice", "q": "Look! The girls ___ under the big tree.", "options": ["are dancing", "is dancing", "dances", "danced"], "answer": "are dancing", "explanation": "Look! 提示现在进行时，主语 The girls 为复数，用 are + doing。" }
-      ]
+      "samples": [
+        {
+          "en": "It's raining heavily.",
+          "zh": "雨下的很大。",
+          "note": ""
+        },
+        {
+          "en": "How's the weather?",
+          "zh": "天气怎么样？",
+          "note": ""
+        },
+        {
+          "en": "It's cold and snowy.",
+          "zh": "天气寒冷，下着雪。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What's the weather like?",
+          "zh": "天气怎么样？",
+          "source": "人教版 七年级下册 Unit 6 Rain or Shine"
+        }
+      ],
+      "exercises": "[{\"type\":\"choice\",\"q\":\"Look! It ___ now.\",\"options\":[\"is raining\",\"rains\",\"rained\",\"rain\"],\"answer\":\"is raining\",\"explanation\":\"Look! 提示动作正在进行，用现在进行时 be + doing，主语 It 用 is。\"},{\"type\":\"choice\",\"q\":\"Listen! Someone ___ at the door.\",\"options\":[\"is knocking\",\"knocks\",\"knocked\",\"knock\"],\"answer\":\"is knocking\",\"explanation\":\"Listen! 提示动作正在进行，用现在进行时 be + doing，someone 视为单数用 is。\"},{\"type\":\"choice\",\"q\":\"The boys ___ football in the playground now.\",\"options\":[\"are playing\",\"is playing\",\"plays\",\"played\"],\"answer\":\"are playing\",\"explanation\":\"now 提示现在进行时，主语 The boys 为复数，用 are + doing。\"},{\"type\":\"choice\",\"q\":\"My mother ___ dinner in the kitchen at the moment.\",\"options\":[\"is cooking\",\"cooks\",\"cooked\",\"cook\"],\"answer\":\"is cooking\",\"explanation\":\"at the moment 提示现在进行时，主语 My mother 为单数，用 is + doing。\"},{\"type\":\"choice\",\"q\":\"We ___ for the bus now.\",\"options\":[\"are waiting\",\"is waiting\",\"waits\",\"waited\"],\"answer\":\"are waiting\",\"explanation\":\"now 提示现在进行时，主语 We 用 are + doing。\"},{\"type\":\"choice\",\"q\":\"What ___ your brother doing right now?\",\"options\":[\"is\",\"are\",\"am\",\"was\"],\"answer\":\"is\",\"explanation\":\"now 提示现在进行时，主语 your brother 为单数，be 动词用 is。\"},{\"type\":\"choice\",\"q\":\"They ___ a snowman in the yard at the moment.\",\"options\":[\"are making\",\"is making\",\"makes\",\"made\"],\"answer\":\"are making\",\"explanation\":\"at the moment 提示现在进行时，主语 They 用 are + doing。\"},{\"type\":\"choice\",\"q\":\"Don't make any noise. The baby ___.\",\"options\":[\"is sleeping\",\"sleeps\",\"slept\",\"sleep\"],\"answer\":\"is sleeping\",\"explanation\":\"表示此刻正在进行的动作，用现在进行时 is + doing。\"},{\"type\":\"choice\",\"q\":\"Listen! The birds ___ in the tree.\",\"options\":[\"are singing\",\"is singing\",\"sings\",\"sang\"],\"answer\":\"are singing\",\"explanation\":\"Listen! 提示现在进行时，主语 The birds 为复数，用 are + doing。\"},{\"type\":\"choice\",\"q\":\"Look! The girls ___ under the big tree.\",\"options\":[\"are dancing\",\"is dancing\",\"dances\",\"danced\"],\"answer\":\"are dancing\",\"explanation\":\"Look! 提示现在进行时，主语 The girls 为复数，用 are + doing。\"}]"
     },
     {
       "id": "erjgr8a0201",
-      "mode": "append",
-      "exercises": [
-        { "type": "choice", "q": "Could you please ___ the floor?", "options": ["sweep", "sweeps", "sweeping", "to sweep"], "answer": "sweep", "explanation": "情态动词 could 后接动词原形。" },
-        { "type": "choice", "q": "Can I ___ some flowers on the table?", "options": ["put", "puts", "putting", "to put"], "answer": "put", "explanation": "情态动词 can 后接动词原形。" },
-        { "type": "choice", "q": "Could you please ___ me with the housework?", "options": ["help", "helps", "helping", "to help"], "answer": "help", "explanation": "情态动词 could 后接动词原形。" },
-        { "type": "choice", "q": "Can we ___ TV after dinner?", "options": ["watch", "watches", "watching", "to watch"], "answer": "watch", "explanation": "情态动词 can 后接动词原形。" },
-        { "type": "choice", "q": "Could I ___ your bike this afternoon?", "options": ["borrow", "borrows", "borrowing", "to borrow"], "answer": "borrow", "explanation": "情态动词 could 后接动词原形。" },
-        { "type": "choice", "q": "Can you ___ down the music, please?", "options": ["turn", "turns", "turning", "to turn"], "answer": "turn", "explanation": "情态动词 can 后接动词原形。" },
-        { "type": "choice", "q": "Could you please ___ the window?", "options": ["open", "opens", "opening", "to open"], "answer": "open", "explanation": "情态动词 could 后接动词原形。" },
-        { "type": "choice", "q": "Can I ___ you a question?", "options": ["ask", "asks", "asking", "to ask"], "answer": "ask", "explanation": "情态动词 can 后接动词原形。" },
-        { "type": "choice", "q": "Could you ___ me the salt?", "options": ["pass", "passes", "passing", "to pass"], "answer": "pass", "explanation": "情态动词 could 后接动词原形。" },
-        { "type": "choice", "q": "Can we ___ a break now?", "options": ["take", "takes", "taking", "to take"], "answer": "take", "explanation": "情态动词 can 后接动词原形。" }
-      ]
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Could you please sweep the floor?",
+          "zh": "你能扫一下地吗？"
+        },
+        {
+          "en": "OK, Mum. I'll do it at once.",
+          "zh": "好的，妈妈。我马上做。"
+        },
+        {
+          "en": "Could I hang out with my friends after lunch?",
+          "zh": "午饭后我可以和朋友出去玩吗？"
+        },
+        {
+          "en": "Sorry, Jim, but you have to pack up your things first.",
+          "zh": "抱歉，吉姆，但你得先收拾好你的东西。"
+        },
+        {
+          "en": "Can I put some flowers on the table?",
+          "zh": "我可以在桌子上放些花吗？"
+        },
+        {
+          "en": "Yes, good idea!",
+          "zh": "是的，好主意！"
+        },
+        {
+          "en": "Can you help me hang up the photos?",
+          "zh": "你能帮我挂照片吗？"
+        },
+        {
+          "en": "Sure. / No problem!",
+          "zh": "<x id=\"1\"/>没问题。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "OK, Mum. I'll do it at once.",
+          "zh": "好的，妈妈。我马上做。",
+          "note": ""
+        },
+        {
+          "en": "Could I hang out with my friends after lunch?",
+          "zh": "午饭后我可以和朋友出去玩吗？",
+          "note": ""
+        },
+        {
+          "en": "Sorry, Jim, but you have to pack up your things first.",
+          "zh": "抱歉，吉姆，但你得先收拾好你的东西。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Could you please sweep the floor?",
+          "zh": "你能扫一下地吗？",
+          "source": "人教版 八年级上册 Unit 2 Home Sweet Home"
+        }
+      ],
+      "exercises": "[{\"type\":\"choice\",\"q\":\"Could you please ___ the floor?\",\"options\":[\"sweep\",\"sweeps\",\"sweeping\",\"to sweep\"],\"answer\":\"sweep\",\"explanation\":\"情态动词 could 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Can I ___ some flowers on the table?\",\"options\":[\"put\",\"puts\",\"putting\",\"to put\"],\"answer\":\"put\",\"explanation\":\"情态动词 can 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Could you please ___ me with the housework?\",\"options\":[\"help\",\"helps\",\"helping\",\"to help\"],\"answer\":\"help\",\"explanation\":\"情态动词 could 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Can we ___ TV after dinner?\",\"options\":[\"watch\",\"watches\",\"watching\",\"to watch\"],\"answer\":\"watch\",\"explanation\":\"情态动词 can 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Could I ___ your bike this afternoon?\",\"options\":[\"borrow\",\"borrows\",\"borrowing\",\"to borrow\"],\"answer\":\"borrow\",\"explanation\":\"情态动词 could 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Can you ___ down the music, please?\",\"options\":[\"turn\",\"turns\",\"turning\",\"to turn\"],\"answer\":\"turn\",\"explanation\":\"情态动词 can 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Could you please ___ the window?\",\"options\":[\"open\",\"opens\",\"opening\",\"to open\"],\"answer\":\"open\",\"explanation\":\"情态动词 could 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Can I ___ you a question?\",\"options\":[\"ask\",\"asks\",\"asking\",\"to ask\"],\"answer\":\"ask\",\"explanation\":\"情态动词 can 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Could you ___ me the salt?\",\"options\":[\"pass\",\"passes\",\"passing\",\"to pass\"],\"answer\":\"pass\",\"explanation\":\"情态动词 could 后接动词原形。\"},{\"type\":\"choice\",\"q\":\"Can we ___ a break now?\",\"options\":[\"take\",\"takes\",\"taking\",\"to take\"],\"answer\":\"take\",\"explanation\":\"情态动词 can 后接动词原形。\"}]"
     },
     {
       "id": "erjgr8b0501",
-      "mode": "append",
+      "mode": "replace",
       "examples": [
-        { "en": "I was reading a book at eight last night.", "zh": "昨晚八点我正在读书。" },
-        { "en": "They were playing football when it began to rain.", "zh": "开始下雨时他们正在踢足球。" },
-        { "en": "She was cooking dinner when the phone rang.", "zh": "电话响时她正在做晚饭。" },
-        { "en": "We were watching TV at that time.", "zh": "那时我们正在看电视。" },
-        { "en": "The baby was sleeping when I got home.", "zh": "我到家时宝宝正在睡觉。" },
-        { "en": "My parents were working in the garden then.", "zh": "那时我父母正在花园里干活。" },
-        { "en": "He was doing his homework at nine last night.", "zh": "昨晚九点他正在做作业。" },
-        { "en": "The students were talking when the teacher came in.", "zh": "老师进来时学生们正在说话。" }
-      ]
+        {
+          "en": "What were you doing while it was snowing heavily?",
+          "zh": "大雪纷飞时你在做什么？"
+        },
+        {
+          "en": "I was travelling on the train then.",
+          "zh": "我当时正在坐火车。"
+        },
+        {
+          "en": "What were your family doing when the typhoon hit?",
+          "zh": "台风来袭时，您的家人在做什么？"
+        },
+        {
+          "en": "My children and I were reading together.",
+          "zh": "我和孩子们一起读书。"
+        },
+        {
+          "en": "When my neighbour called, my family were having dinner.",
+          "zh": "我邻居打电话来的时候，我家正在吃晚饭。"
+        },
+        {
+          "en": "We were driving home when the strong winds started.",
+          "zh": "我们正开车回家，这时刮起了大风。"
+        },
+        {
+          "en": "While we were driving home, the strong winds started.",
+          "zh": "我们开车回家时，大风刮起来了。"
+        },
+        {
+          "en": "It was raining hard while we were driving back.",
+          "zh": "我们开车回来时，正下着大雨。"
+        },
+        {
+          "en": "I was reading a book at eight last night.",
+          "zh": "昨晚八点我正在读书。"
+        },
+        {
+          "en": "They were playing football when it began to rain.",
+          "zh": "开始下雨时他们正在踢足球。"
+        },
+        {
+          "en": "She was cooking dinner when the phone rang.",
+          "zh": "电话响时她正在做晚饭。"
+        },
+        {
+          "en": "We were watching TV at that time.",
+          "zh": "那时我们正在看电视。"
+        },
+        {
+          "en": "The baby was sleeping when I got home.",
+          "zh": "我到家时宝宝正在睡觉。"
+        },
+        {
+          "en": "My parents were working in the garden then.",
+          "zh": "那时我父母正在花园里干活。"
+        },
+        {
+          "en": "He was doing his homework at nine last night.",
+          "zh": "昨晚九点他正在做作业。"
+        },
+        {
+          "en": "The students were talking when the teacher came in.",
+          "zh": "老师进来时学生们正在说话。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I was travelling on the train then.",
+          "zh": "我当时正在坐火车。",
+          "note": ""
+        },
+        {
+          "en": "What were your family doing when the typhoon hit?",
+          "zh": "台风来袭时，您的家人在做什么？",
+          "note": ""
+        },
+        {
+          "en": "My children and I were reading together.",
+          "zh": "我和孩子们一起读书。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What were you doing while it was snowing heavily?",
+          "zh": "大雪纷飞时你在做什么？",
+          "source": "人教版 八年级下册 Unit 5 Nature's Temper"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“大雪纷飞时你在做什么”？\", \"options\": [\"What were your family doing when the typhoon hit?\", \"I was travelling on the train then.\", \"What were you doing while it was snowing heavily?\", \"My children and I were reading together.\"], \"answer\": \"What were you doing while it was snowing heavily?\", \"explanation\": \"课本原句：What were you doing while it was snowing heavily?\"}, {\"type\": \"build\", \"q\": \"连词成句： it / was / What / doing / snowing / while / ? / heavily / were / you\", \"answer\": \"What were you doing while it was snowing heavily?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我当时正在坐火车”？\", \"options\": [\"My children and I were reading together.\", \"I was travelling on the train then.\", \"What were you doing while it was snowing heavily?\", \"What were your family doing when the typhoon hit?\"], \"answer\": \"I was travelling on the train then.\", \"explanation\": \"课本原句：I was travelling on the train then.\"}]"
     },
     {
       "id": "erjgr8b0601",
-      "mode": "append",
-      "exercises": [
-        { "type": "choice", "q": "He was ___ tired that he fell asleep at once.", "options": ["so", "such", "very", "too"], "answer": "so", "explanation": "so + 形容词 + that 引导结果状语从句。" },
-        { "type": "choice", "q": "You will fail the exam ___ you work harder.", "options": ["unless", "if", "because", "so"], "answer": "unless", "explanation": "unless 表示除非，引导条件状语从句。" },
-        { "type": "choice", "q": "___ I got home, it started to rain.", "options": ["As soon as", "Unless", "So that", "Although"], "answer": "As soon as", "explanation": "as soon as 表示一……就……。" },
-        { "type": "choice", "q": "She spoke ___ quietly that nobody could hear her.", "options": ["so", "such", "too", "very"], "answer": "so", "explanation": "so + 副词 + that 引导结果状语从句。" },
-        { "type": "choice", "q": "We will start the meeting ___ everyone arrives.", "options": ["as soon as", "unless", "so that", "although"], "answer": "as soon as", "explanation": "as soon as 表示一……就……。" },
-        { "type": "choice", "q": "___ you hurry, you will miss the train.", "options": ["Unless", "If", "So", "Although"], "answer": "Unless", "explanation": "unless 表示除非，相当于 if not。" }
-      ]
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Do you ever bow?",
+          "zh": "您会鞠躬吗？"
+        },
+        {
+          "en": "No, that's so formal that we don't do it these days.",
+          "zh": "不，那太正式了，我们现在不这么做了。"
+        },
+        {
+          "en": "Should I bring something?",
+          "zh": "我需要带点什么吗？"
+        },
+        {
+          "en": "Sure. Bring a small gift, but don't bring food unless the host asks you to.",
+          "zh": "当然可以。可以带一份小礼物，但除非房东要求，否则不要带食物。"
+        },
+        {
+          "en": "I was surprised by your bow. We usually just say \"hello\" or shake hands in the US.",
+          "zh": "你鞠躬的样子让我很惊讶。在美国，我们通常只是说“你好”或者握手。"
+        },
+        {
+          "en": "That's surprising! In Japan, we bow as soon as we meet a teacher.",
+          "zh": "这真令人惊讶！在日本，我们一见到老师就会鞠躬。"
+        },
+        {
+          "en": "Don't look so embarrassed!",
+          "zh": "别看起来那么尴尬！"
+        },
+        {
+          "en": "But it is embarrassing!",
+          "zh": "但这太尴尬了！"
+        }
+      ],
+      "samples": [
+        {
+          "en": "No, that's so formal that we don't do it these days.",
+          "zh": "不，那太正式了，我们现在不这么做了。",
+          "note": ""
+        },
+        {
+          "en": "Should I bring something?",
+          "zh": "我需要带点什么吗？",
+          "note": ""
+        },
+        {
+          "en": "Sure. Bring a small gift, but don't bring food unless the host asks you to.",
+          "zh": "当然可以。可以带一份小礼物，但除非房东要求，否则不要带食物。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Do you ever bow?",
+          "zh": "您会鞠躬吗？",
+          "source": "人教版 八年级下册 Unit 6 Crossing Cultures"
+        }
+      ],
+      "exercises": "[{\"type\":\"choice\",\"q\":\"He was ___ tired that he fell asleep at once.\",\"options\":[\"so\",\"such\",\"very\",\"too\"],\"answer\":\"so\",\"explanation\":\"so + 形容词 + that 引导结果状语从句。\"},{\"type\":\"choice\",\"q\":\"You will fail the exam ___ you work harder.\",\"options\":[\"unless\",\"if\",\"because\",\"so\"],\"answer\":\"unless\",\"explanation\":\"unless 表示除非，引导条件状语从句。\"},{\"type\":\"choice\",\"q\":\"___ I got home, it started to rain.\",\"options\":[\"As soon as\",\"Unless\",\"So that\",\"Although\"],\"answer\":\"As soon as\",\"explanation\":\"as soon as 表示一……就……。\"},{\"type\":\"choice\",\"q\":\"She spoke ___ quietly that nobody could hear her.\",\"options\":[\"so\",\"such\",\"too\",\"very\"],\"answer\":\"so\",\"explanation\":\"so + 副词 + that 引导结果状语从句。\"},{\"type\":\"choice\",\"q\":\"We will start the meeting ___ everyone arrives.\",\"options\":[\"as soon as\",\"unless\",\"so that\",\"although\"],\"answer\":\"as soon as\",\"explanation\":\"as soon as 表示一……就……。\"},{\"type\":\"choice\",\"q\":\"___ you hurry, you will miss the train.\",\"options\":[\"Unless\",\"If\",\"So\",\"Although\"],\"answer\":\"Unless\",\"explanation\":\"unless 表示除非，相当于 if not。\"}]"
+    },
+    {
+      "id": "erjgr7a0401",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Are you Peter?",
+          "zh": "你是彼得吗？"
+        },
+        {
+          "en": "Yes, I am. / No, I’m not.",
+          "zh": "是的，我是。/不，我不是。"
+        },
+        {
+          "en": "Are Meimei and Peter in the same class?",
+          "zh": "Meimei和Peter在同一个班吗？"
+        },
+        {
+          "en": "Yes, they are. / No, they aren’t.",
+          "zh": "是的，他们是。/不，他们不是。"
+        },
+        {
+          "en": "Where is Mr Smith from?",
+          "zh": "Smith先生是哪里人？"
+        },
+        {
+          "en": "He’s from the US.",
+          "zh": "他来自美国。"
+        },
+        {
+          "en": "What class are you in?",
+          "zh": "你上几年级？"
+        },
+        {
+          "en": "I’m in Class 1, Grade 7.",
+          "zh": "我在七年级一班。"
+        },
+        {
+          "en": "Who’s your class teacher?",
+          "zh": "你的班主任是谁？"
+        },
+        {
+          "en": "It’s Ms Gao.",
+          "zh": "我是高女士。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Yes, I am. / No, I’m not.",
+          "zh": "是的，我是。/不，我不是。",
+          "note": ""
+        },
+        {
+          "en": "Are Meimei and Peter in the same class?",
+          "zh": "Meimei和Peter在同一个班吗？",
+          "note": ""
+        },
+        {
+          "en": "Yes, they are. / No, they aren’t.",
+          "zh": "是的，他们是。/不，他们不是。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Are you Peter?",
+          "zh": "你是彼得吗？",
+          "source": "人教版 七年级上册 Unit 1 You and Me"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你是彼得吗”？\", \"options\": [\"Are Meimei and Peter in the same class?\", \"Yes, they are. / No, they aren’t.\", \"Are you Peter?\", \"Yes, I am. / No, I’m not.\"], \"answer\": \"Are you Peter?\", \"explanation\": \"课本原句：Are you Peter?\"}, {\"type\": \"build\", \"q\": \"连词成句： ? / Peter / Are / you\", \"answer\": \"Are you Peter?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，我是。/不，我不是”？\", \"options\": [\"Are Meimei and Peter in the same class?\", \"Yes, I am. / No, I’m not.\", \"Are you Peter?\", \"Yes, they are. / No, they aren’t.\"], \"answer\": \"Yes, I am. / No, I’m not.\", \"explanation\": \"课本原句：Yes, I am. / No, I’m not.\"}]"
+    },
+    {
+      "id": "erjgr7a0402",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Are you Peter?",
+          "zh": "你是彼得吗？"
+        },
+        {
+          "en": "Yes, I am. / No, I’m not.",
+          "zh": "是的，我是。/不，我不是。"
+        },
+        {
+          "en": "Are Meimei and Peter in the same class?",
+          "zh": "Meimei和Peter在同一个班吗？"
+        },
+        {
+          "en": "Yes, they are. / No, they aren’t.",
+          "zh": "是的，他们是。/不，他们不是。"
+        },
+        {
+          "en": "Where is Mr Smith from?",
+          "zh": "Smith先生是哪里人？"
+        },
+        {
+          "en": "He’s from the US.",
+          "zh": "他来自美国。"
+        },
+        {
+          "en": "What class are you in?",
+          "zh": "你上几年级？"
+        },
+        {
+          "en": "I’m in Class 1, Grade 7.",
+          "zh": "我在七年级一班。"
+        },
+        {
+          "en": "Who’s your class teacher?",
+          "zh": "你的班主任是谁？"
+        },
+        {
+          "en": "It’s Ms Gao.",
+          "zh": "我是高女士。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Are Meimei and Peter in the same class?",
+          "zh": "Meimei和Peter在同一个班吗？",
+          "note": ""
+        },
+        {
+          "en": "Yes, they are. / No, they aren’t.",
+          "zh": "是的，他们是。/不，他们不是。",
+          "note": ""
+        },
+        {
+          "en": "Where is Mr Smith from?",
+          "zh": "Smith先生是哪里人？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Yes, I am. / No, I’m not.",
+          "zh": "是的，我是。/不，我不是。",
+          "source": "人教版 七年级上册 Unit 1 You and Me"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，我是。/不，我不是”？\", \"options\": [\"Are Meimei and Peter in the same class?\", \"Yes, I am. / No, I’m not.\", \"Are you Peter?\", \"Yes, they are. / No, they aren’t.\"], \"answer\": \"Yes, I am. / No, I’m not.\", \"explanation\": \"课本原句：Yes, I am. / No, I’m not.\"}, {\"type\": \"build\", \"q\": \"连词成句： not / I’m / No / . / . / I / am / Yes / / / , / ,\", \"answer\": \"Yes, I am. / No, I’m not.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“Meimei和Peter在同一个班吗”？\", \"options\": [\"Are Meimei and Peter in the same class?\", \"Are you Peter?\", \"Yes, they are. / No, they aren’t.\", \"Yes, I am. / No, I’m not.\"], \"answer\": \"Are Meimei and Peter in the same class?\", \"explanation\": \"课本原句：Are Meimei and Peter in the same class?\"}]"
+    },
+    {
+      "id": "erjgr7a0501",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Teng Fei and his grandpa play ping-pong every week.",
+          "zh": "腾飞和爷爷每周都打乒乓球。"
+        },
+        {
+          "en": "Teng Fei's grandpa loves sport.",
+          "zh": "腾飞的爷爷喜欢运动。"
+        },
+        {
+          "en": "They have some nice ping-pong bats.",
+          "zh": "他们有一些很不错的乒乓球拍。"
+        },
+        {
+          "en": "Teng Fei's father has many books.",
+          "zh": "腾飞的父亲有很多书。"
+        },
+        {
+          "en": "Do you play the piano?",
+          "zh": "你会弹钢琴吗？"
+        },
+        {
+          "en": "Yes, I do. / No, I don't.",
+          "zh": "是的，我有。/不，我没有。"
+        },
+        {
+          "en": "Does your father spend a lot of time reading?",
+          "zh": "你父亲花很多时间读书吗？"
+        },
+        {
+          "en": "Yes, he does. / No, he doesn't.",
+          "zh": "是的，他喜欢。/不，他不喜欢。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Teng Fei's grandpa loves sport.",
+          "zh": "腾飞的爷爷喜欢运动。",
+          "note": ""
+        },
+        {
+          "en": "They have some nice ping-pong bats.",
+          "zh": "他们有一些很不错的乒乓球拍。",
+          "note": ""
+        },
+        {
+          "en": "Teng Fei's father has many books.",
+          "zh": "腾飞的父亲有很多书。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Teng Fei and his grandpa play ping-pong every week.",
+          "zh": "腾飞和爷爷每周都打乒乓球。",
+          "source": "人教版 七年级上册 Unit 2 We're Family!"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“腾飞和爷爷每周都打乒乓球”？\", \"options\": [\"Teng Fei and his grandpa play ping-pong every week.\", \"Teng Fei's grandpa loves sport.\", \"Teng Fei's father has many books.\", \"They have some nice ping-pong bats.\"], \"answer\": \"Teng Fei and his grandpa play ping-pong every week.\", \"explanation\": \"课本原句：Teng Fei and his grandpa play ping-pong every week.\"}, {\"type\": \"build\", \"q\": \"连词成句： ping-pong / Fei / week / . / Teng / his / play / and / grandpa / every\", \"answer\": \"Teng Fei and his grandpa play ping-pong every week.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“腾飞的爷爷喜欢运动”？\", \"options\": [\"They have some nice ping-pong bats.\", \"Teng Fei's grandpa loves sport.\", \"Teng Fei's father has many books.\", \"Teng Fei and his grandpa play ping-pong every week.\"], \"answer\": \"Teng Fei's grandpa loves sport.\", \"explanation\": \"课本原句：Teng Fei's grandpa loves sport.\"}]"
+    },
+    {
+      "id": "erjgr7a0502",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Teng Fei and his grandpa play ping-pong every week.",
+          "zh": "腾飞和爷爷每周都打乒乓球。"
+        },
+        {
+          "en": "Teng Fei's grandpa loves sport.",
+          "zh": "腾飞的爷爷喜欢运动。"
+        },
+        {
+          "en": "They have some nice ping-pong bats.",
+          "zh": "他们有一些很不错的乒乓球拍。"
+        },
+        {
+          "en": "Teng Fei's father has many books.",
+          "zh": "腾飞的父亲有很多书。"
+        },
+        {
+          "en": "Do you play the piano?",
+          "zh": "你会弹钢琴吗？"
+        },
+        {
+          "en": "Yes, I do. / No, I don't.",
+          "zh": "是的，我有。/不，我没有。"
+        },
+        {
+          "en": "Does your father spend a lot of time reading?",
+          "zh": "你父亲花很多时间读书吗？"
+        },
+        {
+          "en": "Yes, he does. / No, he doesn't.",
+          "zh": "是的，他喜欢。/不，他不喜欢。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "They have some nice ping-pong bats.",
+          "zh": "他们有一些很不错的乒乓球拍。",
+          "note": ""
+        },
+        {
+          "en": "Teng Fei's father has many books.",
+          "zh": "腾飞的父亲有很多书。",
+          "note": ""
+        },
+        {
+          "en": "Do you play the piano?",
+          "zh": "你会弹钢琴吗？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Teng Fei's grandpa loves sport.",
+          "zh": "腾飞的爷爷喜欢运动。",
+          "source": "人教版 七年级上册 Unit 2 We're Family!"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“腾飞的爷爷喜欢运动”？\", \"options\": [\"They have some nice ping-pong bats.\", \"Teng Fei's grandpa loves sport.\", \"Teng Fei's father has many books.\", \"Teng Fei and his grandpa play ping-pong every week.\"], \"answer\": \"Teng Fei's grandpa loves sport.\", \"explanation\": \"课本原句：Teng Fei's grandpa loves sport.\"}, {\"type\": \"build\", \"q\": \"连词成句： Teng / grandpa / loves / sport / Fei's / .\", \"answer\": \"Teng Fei's grandpa loves sport.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“他们有一些很不错的乒乓球拍”？\", \"options\": [\"Teng Fei and his grandpa play ping-pong every week.\", \"Teng Fei's grandpa loves sport.\", \"They have some nice ping-pong bats.\", \"Teng Fei's father has many books.\"], \"answer\": \"They have some nice ping-pong bats.\", \"explanation\": \"课本原句：They have some nice ping-pong bats.\"}]"
+    },
+    {
+      "id": "erjgr7a0601",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Where is the library?Where are the bookcases?",
+          "zh": "图书馆在哪里？书柜在哪里？"
+        },
+        {
+          "en": "It is behind the classroom building.They are next to the window.",
+          "zh": "它在教学楼后面。它们在窗户旁边。"
+        },
+        {
+          "en": "Is there a whiteboard in your classroom?Are there any lockers?",
+          "zh": "你们的教室里有白板吗？有没有储物柜？"
+        },
+        {
+          "en": "Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.",
+          "zh": "是的，有。/ 不，没有。是的，有。/ 不，没有。"
+        },
+        {
+          "en": "There is a teachers' building across from the school hall.There is a student centre between the library and the gym.There are some trees in front of the sports field.",
+          "zh": "教学楼对面有一栋教师楼。图书馆和体育馆之间有一个学生中心。运动场前面有几棵树。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "It is behind the classroom building.They are next to the window.",
+          "zh": "它在教学楼后面。它们在窗户旁边。",
+          "note": ""
+        },
+        {
+          "en": "Is there a whiteboard in your classroom?Are there any lockers?",
+          "zh": "你们的教室里有白板吗？有没有储物柜？",
+          "note": ""
+        },
+        {
+          "en": "Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.",
+          "zh": "是的，有。/ 不，没有。是的，有。/ 不，没有。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Where is the library?Where are the bookcases?",
+          "zh": "图书馆在哪里？书柜在哪里？",
+          "source": "人教版 七年级上册 Unit 3 My School"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“图书馆在哪里？书柜在哪里”？\", \"options\": [\"Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.\", \"It is behind the classroom building.They are next to the window.\", \"Is there a whiteboard in your classroom?Are there any lockers?\", \"Where is the library?Where are the bookcases?\"], \"answer\": \"Where is the library?Where are the bookcases?\", \"explanation\": \"课本原句：Where is the library?Where are the bookcases?\"}, {\"type\": \"build\", \"q\": \"连词成句： bookcases / library / ? / ? / Where / Where / are / is / the / the\", \"answer\": \"Where is the library?Where are the bookcases?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“它在教学楼后面。它们在窗户旁边”？\", \"options\": [\"Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.\", \"Where is the library?Where are the bookcases?\", \"It is behind the classroom building.They are next to the window.\", \"Is there a whiteboard in your classroom?Are there any lockers?\"], \"answer\": \"It is behind the classroom building.They are next to the window.\", \"explanation\": \"课本原句：It is behind the classroom building.They are next to the window.\"}]"
+    },
+    {
+      "id": "erjgr7a0602",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Where is the library?Where are the bookcases?",
+          "zh": "图书馆在哪里？书柜在哪里？"
+        },
+        {
+          "en": "It is behind the classroom building.They are next to the window.",
+          "zh": "它在教学楼后面。它们在窗户旁边。"
+        },
+        {
+          "en": "Is there a whiteboard in your classroom?Are there any lockers?",
+          "zh": "你们的教室里有白板吗？有没有储物柜？"
+        },
+        {
+          "en": "Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.",
+          "zh": "是的，有。/ 不，没有。是的，有。/ 不，没有。"
+        },
+        {
+          "en": "There is a teachers' building across from the school hall.There is a student centre between the library and the gym.There are some trees in front of the sports field.",
+          "zh": "教学楼对面有一栋教师楼。图书馆和体育馆之间有一个学生中心。运动场前面有几棵树。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Is there a whiteboard in your classroom?Are there any lockers?",
+          "zh": "你们的教室里有白板吗？有没有储物柜？",
+          "note": ""
+        },
+        {
+          "en": "Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.",
+          "zh": "是的，有。/ 不，没有。是的，有。/ 不，没有。",
+          "note": ""
+        },
+        {
+          "en": "There is a teachers' building across from the school hall.There is a student centre between the library and the gym.There are some trees in front of the sports field.",
+          "zh": "教学楼对面有一栋教师楼。图书馆和体育馆之间有一个学生中心。运动场前面有几棵树。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "It is behind the classroom building.They are next to the window.",
+          "zh": "它在教学楼后面。它们在窗户旁边。",
+          "source": "人教版 七年级上册 Unit 3 My School"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“它在教学楼后面。它们在窗户旁边”？\", \"options\": [\"Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.\", \"Where is the library?Where are the bookcases?\", \"It is behind the classroom building.They are next to the window.\", \"Is there a whiteboard in your classroom?Are there any lockers?\"], \"answer\": \"It is behind the classroom building.They are next to the window.\", \"explanation\": \"课本原句：It is behind the classroom building.They are next to the window.\"}, {\"type\": \"build\", \"q\": \"连词成句： window / behind / the / the / classroom / building / . / . / They / to / It / are / is / next\", \"answer\": \"It is behind the classroom building.They are next to the window.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“你们的教室里有白板吗？有没有储物柜”？\", \"options\": [\"Yes, there is. / No, there isn't.Yes, there are. / No, there aren't.\", \"Where is the library?Where are the bookcases?\", \"Is there a whiteboard in your classroom?Are there any lockers?\", \"It is behind the classroom building.They are next to the window.\"], \"answer\": \"Is there a whiteboard in your classroom?Are there any lockers?\", \"explanation\": \"课本原句：Is there a whiteboard in your classroom?Are there any lockers?\"}]"
+    },
+    {
+      "id": "erjgr7a0801",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Can you play ping-pong?",
+          "zh": "你会打乒乓球吗？"
+        },
+        {
+          "en": "Yes, I can. / No, I can't.",
+          "zh": "是的，我可以。/不，我不能。"
+        },
+        {
+          "en": "Can he play the violin?",
+          "zh": "他会拉小提琴吗？"
+        },
+        {
+          "en": "Yes, he can. / No, he can't.",
+          "zh": "是的，他可以。/不，他不可以。"
+        },
+        {
+          "en": "Can they play chess?",
+          "zh": "他们会下棋吗？"
+        },
+        {
+          "en": "Yes, they can. / No, they can't.",
+          "zh": "是的，他们可以。/不，他们不可以。"
+        },
+        {
+          "en": "I can run fast, but I can't swim.",
+          "zh": "我会跑得很快，但我不会游泳。"
+        },
+        {
+          "en": "Emma can sing well, but she can't play any musical instruments.",
+          "zh": "Emma 唱得很好，但她不会演奏任何乐器。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Yes, I can. / No, I can't.",
+          "zh": "是的，我可以。/不，我不能。",
+          "note": ""
+        },
+        {
+          "en": "Can he play the violin?",
+          "zh": "他会拉小提琴吗？",
+          "note": ""
+        },
+        {
+          "en": "Yes, he can. / No, he can't.",
+          "zh": "是的，他可以。/不，他不可以。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Can you play ping-pong?",
+          "zh": "你会打乒乓球吗？",
+          "source": "人教版 七年级上册 Unit 5 Fun Clubs"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你会打乒乓球吗”？\", \"options\": [\"Can he play the violin?\", \"Yes, he can. / No, he can't.\", \"Yes, I can. / No, I can't.\", \"Can you play ping-pong?\"], \"answer\": \"Can you play ping-pong?\", \"explanation\": \"课本原句：Can you play ping-pong?\"}, {\"type\": \"build\", \"q\": \"连词成句： you / ping-pong / ? / Can / play\", \"answer\": \"Can you play ping-pong?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，我可以。/不，我不能”？\", \"options\": [\"Can you play ping-pong?\", \"Can he play the violin?\", \"Yes, I can. / No, I can't.\", \"Yes, he can. / No, he can't.\"], \"answer\": \"Yes, I can. / No, I can't.\", \"explanation\": \"课本原句：Yes, I can. / No, I can't.\"}]"
+    },
+    {
+      "id": "erjgr7a0901",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "do you usually get up?",
+          "zh": "你通常几点起床？"
+        },
+        {
+          "en": "I usually get up at 6:30 a.m.",
+          "zh": "我通常在早上6:30起床。"
+        },
+        {
+          "en": "does Tom usually go to bed?",
+          "zh": "汤姆通常几点上床睡觉？"
+        },
+        {
+          "en": "He usually goes to bed at 9:30 p.m.",
+          "zh": "他通常晚上9:30睡觉。"
+        },
+        {
+          "en": "do they go to the music club?",
+          "zh": "他们去音乐俱乐部吗？"
+        },
+        {
+          "en": "They go on Monday afternoons.",
+          "zh": "他们周一下午去。"
+        },
+        {
+          "en": "do you do after dinner?",
+          "zh": "你晚饭后做什么？"
+        },
+        {
+          "en": "Sometimes I read books or do my homework.",
+          "zh": "有时候我会看书或做作业。"
+        },
+        {
+          "en": "does Peter do before breakfast?",
+          "zh": "Peter在早餐前做什么？"
+        },
+        {
+          "en": "He brushes his teeth and takes a shower.",
+          "zh": "他刷牙并洗澡。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I usually get up at 6:30 a.m.",
+          "zh": "我通常在早上6:30起床。",
+          "note": ""
+        },
+        {
+          "en": "does Tom usually go to bed?",
+          "zh": "汤姆通常几点上床睡觉？",
+          "note": ""
+        },
+        {
+          "en": "He usually goes to bed at 9:30 p.m.",
+          "zh": "他通常晚上9:30睡觉。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "do you usually get up?",
+          "zh": "你通常几点起床？",
+          "source": "人教版 七年级上册 Unit 6 A Day in the Life"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你通常几点起床”？\", \"options\": [\"do you usually get up?\", \"I usually get up at 6:30 a.m.\", \"He usually goes to bed at 9:30 p.m.\", \"does Tom usually go to bed?\"], \"answer\": \"do you usually get up?\", \"explanation\": \"课本原句：do you usually get up?\"}, {\"type\": \"build\", \"q\": \"连词成句： get / do / you / up / ? / usually\", \"answer\": \"do you usually get up?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我通常在早上6:30起床”？\", \"options\": [\"I usually get up at 6:30 a.m.\", \"does Tom usually go to bed?\", \"do you usually get up?\", \"He usually goes to bed at 9:30 p.m.\"], \"answer\": \"I usually get up at 6:30 a.m.\", \"explanation\": \"课本原句：I usually get up at 6:30 a.m.\"}]"
+    },
+    {
+      "id": "erjgr7a1001",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "When is your birthday?",
+          "zh": "你的生日是什么时候？"
+        },
+        {
+          "en": "It's on 2nd August.",
+          "zh": "是在8月2日。"
+        },
+        {
+          "en": "How old are you?",
+          "zh": "请问您高寿？"
+        },
+        {
+          "en": "What do you want to do on her birthday?",
+          "zh": "你想在她生日那天做什么？"
+        },
+        {
+          "en": "I want to sing a song for her.",
+          "zh": "我想为她唱首歌。"
+        },
+        {
+          "en": "How much are those oranges?",
+          "zh": "那些橙子多少钱？"
+        },
+        {
+          "en": "Six yuan a kilo.",
+          "zh": "六元一斤。"
+        },
+        {
+          "en": "How many kilos do you want?",
+          "zh": "您想要多少公斤？"
+        },
+        {
+          "en": "I want five kilos.",
+          "zh": "我要五公斤。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "It's on 2nd August.",
+          "zh": "是在8月2日。",
+          "note": ""
+        },
+        {
+          "en": "How old are you?",
+          "zh": "请问您高寿？",
+          "note": ""
+        },
+        {
+          "en": "What do you want to do on her birthday?",
+          "zh": "你想在她生日那天做什么？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "When is your birthday?",
+          "zh": "你的生日是什么时候？",
+          "source": "人教版 七年级上册 Unit 7 Happy Birthday!"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你的生日是什么时候”？\", \"options\": [\"How old are you?\", \"It's on 2nd August.\", \"When is your birthday?\", \"What do you want to do on her birthday?\"], \"answer\": \"When is your birthday?\", \"explanation\": \"课本原句：When is your birthday?\"}, {\"type\": \"build\", \"q\": \"连词成句： is / your / ? / birthday / When\", \"answer\": \"When is your birthday?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是在8月2日”？\", \"options\": [\"What do you want to do on her birthday?\", \"How old are you?\", \"When is your birthday?\", \"It's on 2nd August.\"], \"answer\": \"It's on 2nd August.\", \"explanation\": \"课本原句：It's on 2nd August.\"}]"
+    },
+    {
+      "id": "erjgr7b0101",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What's your favourite animal?",
+          "zh": "你最喜欢的动物是什么？"
+        },
+        {
+          "en": "It's the monkey.",
+          "zh": "是猴子。"
+        },
+        {
+          "en": "Where are penguins from?",
+          "zh": "企鹅来自哪里？"
+        },
+        {
+          "en": "They're from Antarctica.",
+          "zh": "它们来自南极洲。"
+        },
+        {
+          "en": "Why do you like penguins so much?",
+          "zh": "你为什么这么喜欢企鹅？"
+        },
+        {
+          "en": "Because they're very cute!",
+          "zh": "因为它们非常可爱！"
+        },
+        {
+          "en": "Why don't you like snakes?",
+          "zh": "你为什么不喜欢蛇？"
+        },
+        {
+          "en": "Because they're really scary.",
+          "zh": "因为它们真的好吓人。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "It's the monkey.",
+          "zh": "是猴子。",
+          "note": ""
+        },
+        {
+          "en": "Where are penguins from?",
+          "zh": "企鹅来自哪里？",
+          "note": ""
+        },
+        {
+          "en": "They're from Antarctica.",
+          "zh": "它们来自南极洲。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What's your favourite animal?",
+          "zh": "你最喜欢的动物是什么？",
+          "source": "人教版 七年级下册 Unit 1 Animal Friends"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你最喜欢的动物是什么”？\", \"options\": [\"They're from Antarctica.\", \"Where are penguins from?\", \"It's the monkey.\", \"What's your favourite animal?\"], \"answer\": \"What's your favourite animal?\", \"explanation\": \"课本原句：What's your favourite animal?\"}, {\"type\": \"build\", \"q\": \"连词成句： What's / ? / animal / favourite / your\", \"answer\": \"What's your favourite animal?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是猴子”？\", \"options\": [\"They're from Antarctica.\", \"It's the monkey.\", \"Where are penguins from?\", \"What's your favourite animal?\"], \"answer\": \"It's the monkey.\", \"explanation\": \"课本原句：It's the monkey.\"}]"
+    },
+    {
+      "id": "erjgr7b0102",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What's your favourite animal?",
+          "zh": "你最喜欢的动物是什么？"
+        },
+        {
+          "en": "It's the monkey.",
+          "zh": "是猴子。"
+        },
+        {
+          "en": "Where are penguins from?",
+          "zh": "企鹅来自哪里？"
+        },
+        {
+          "en": "They're from Antarctica.",
+          "zh": "它们来自南极洲。"
+        },
+        {
+          "en": "Why do you like penguins so much?",
+          "zh": "你为什么这么喜欢企鹅？"
+        },
+        {
+          "en": "Because they're very cute!",
+          "zh": "因为它们非常可爱！"
+        },
+        {
+          "en": "Why don't you like snakes?",
+          "zh": "你为什么不喜欢蛇？"
+        },
+        {
+          "en": "Because they're really scary.",
+          "zh": "因为它们真的好吓人。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Where are penguins from?",
+          "zh": "企鹅来自哪里？",
+          "note": ""
+        },
+        {
+          "en": "They're from Antarctica.",
+          "zh": "它们来自南极洲。",
+          "note": ""
+        },
+        {
+          "en": "Why do you like penguins so much?",
+          "zh": "你为什么这么喜欢企鹅？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "It's the monkey.",
+          "zh": "是猴子。",
+          "source": "人教版 七年级下册 Unit 1 Animal Friends"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“是猴子”？\", \"options\": [\"They're from Antarctica.\", \"It's the monkey.\", \"Where are penguins from?\", \"What's your favourite animal?\"], \"answer\": \"It's the monkey.\", \"explanation\": \"课本原句：It's the monkey.\"}, {\"type\": \"build\", \"q\": \"连词成句： . / It's / the / monkey\", \"answer\": \"It's the monkey.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“企鹅来自哪里”？\", \"options\": [\"They're from Antarctica.\", \"Where are penguins from?\", \"What's your favourite animal?\", \"It's the monkey.\"], \"answer\": \"Where are penguins from?\", \"explanation\": \"课本原句：Where are penguins from?\"}]"
+    },
+    {
+      "id": "erjgr7b0103",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What's your favourite animal?",
+          "zh": "你最喜欢的动物是什么？"
+        },
+        {
+          "en": "It's the monkey.",
+          "zh": "是猴子。"
+        },
+        {
+          "en": "Where are penguins from?",
+          "zh": "企鹅来自哪里？"
+        },
+        {
+          "en": "They're from Antarctica.",
+          "zh": "它们来自南极洲。"
+        },
+        {
+          "en": "Why do you like penguins so much?",
+          "zh": "你为什么这么喜欢企鹅？"
+        },
+        {
+          "en": "Because they're very cute!",
+          "zh": "因为它们非常可爱！"
+        },
+        {
+          "en": "Why don't you like snakes?",
+          "zh": "你为什么不喜欢蛇？"
+        },
+        {
+          "en": "Because they're really scary.",
+          "zh": "因为它们真的好吓人。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "They're from Antarctica.",
+          "zh": "它们来自南极洲。",
+          "note": ""
+        },
+        {
+          "en": "Why do you like penguins so much?",
+          "zh": "你为什么这么喜欢企鹅？",
+          "note": ""
+        },
+        {
+          "en": "Because they're very cute!",
+          "zh": "因为它们非常可爱！",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Where are penguins from?",
+          "zh": "企鹅来自哪里？",
+          "source": "人教版 七年级下册 Unit 1 Animal Friends"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“企鹅来自哪里”？\", \"options\": [\"They're from Antarctica.\", \"Where are penguins from?\", \"What's your favourite animal?\", \"It's the monkey.\"], \"answer\": \"Where are penguins from?\", \"explanation\": \"课本原句：Where are penguins from?\"}, {\"type\": \"build\", \"q\": \"连词成句： penguins / ? / from / are / Where\", \"answer\": \"Where are penguins from?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“它们来自南极洲”？\", \"options\": [\"What's your favourite animal?\", \"Where are penguins from?\", \"They're from Antarctica.\", \"It's the monkey.\"], \"answer\": \"They're from Antarctica.\", \"explanation\": \"课本原句：They're from Antarctica.\"}]"
+    },
+    {
+      "id": "erjgr7b0201",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Walk in the hallway.",
+          "zh": "在走廊里走动。"
+        },
+        {
+          "en": "Don’t run!",
+          "zh": "哪里走！”"
+        },
+        {
+          "en": "Be polite and treat one another with respect.",
+          "zh": "礼貌待人，相互尊重。"
+        },
+        {
+          "en": "Don’t litter./You mustn’t litter./You can’t litter.",
+          "zh": "不要乱扔垃圾。/不准乱扔垃圾。/不可以乱扔垃圾。"
+        },
+        {
+          "en": "Can we bring our phones to class?",
+          "zh": "我们可以把手机带到课堂上吗？"
+        },
+        {
+          "en": "No, we can’t. We must keep them in our lockers.",
+          "zh": "不，我们不能。我们必须把它们放在储物柜里。"
+        },
+        {
+          "en": "Can we eat snacks in class?",
+          "zh": "我们可以在课堂上吃零食吗？"
+        },
+        {
+          "en": "No, we can’t eat in class. We have to eat in the dining hall.",
+          "zh": "不，我们不能在课堂上吃饭。我们必须在餐厅用餐。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Don’t run!",
+          "zh": "哪里走！”",
+          "note": ""
+        },
+        {
+          "en": "Be polite and treat one another with respect.",
+          "zh": "礼貌待人，相互尊重。",
+          "note": ""
+        },
+        {
+          "en": "Don’t litter./You mustn’t litter./You can’t litter.",
+          "zh": "不要乱扔垃圾。/不准乱扔垃圾。/不可以乱扔垃圾。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Walk in the hallway.",
+          "zh": "在走廊里走动。",
+          "source": "人教版 七年级下册 Unit 2 No Rules, No Order"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“在走廊里走动”？\", \"options\": [\"Walk in the hallway.\", \"Don’t run!\", \"Be polite and treat one another with respect.\", \"Don’t litter./You mustn’t litter./You can’t litter.\"], \"answer\": \"Walk in the hallway.\", \"explanation\": \"课本原句：Walk in the hallway.\"}, {\"type\": \"build\", \"q\": \"连词成句： in / hallway / Walk / the / .\", \"answer\": \"Walk in the hallway.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“哪里走！””？\", \"options\": [\"Don’t run!\", \"Don’t litter./You mustn’t litter./You can’t litter.\", \"Be polite and treat one another with respect.\", \"Walk in the hallway.\"], \"answer\": \"Don’t run!\", \"explanation\": \"课本原句：Don’t run!\"}]"
+    },
+    {
+      "id": "erjgr7b0202",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Walk in the hallway.",
+          "zh": "在走廊里走动。"
+        },
+        {
+          "en": "Don’t run!",
+          "zh": "哪里走！”"
+        },
+        {
+          "en": "Be polite and treat one another with respect.",
+          "zh": "礼貌待人，相互尊重。"
+        },
+        {
+          "en": "Don’t litter./You mustn’t litter./You can’t litter.",
+          "zh": "不要乱扔垃圾。/不准乱扔垃圾。/不可以乱扔垃圾。"
+        },
+        {
+          "en": "Can we bring our phones to class?",
+          "zh": "我们可以把手机带到课堂上吗？"
+        },
+        {
+          "en": "No, we can’t. We must keep them in our lockers.",
+          "zh": "不，我们不能。我们必须把它们放在储物柜里。"
+        },
+        {
+          "en": "Can we eat snacks in class?",
+          "zh": "我们可以在课堂上吃零食吗？"
+        },
+        {
+          "en": "No, we can’t eat in class. We have to eat in the dining hall.",
+          "zh": "不，我们不能在课堂上吃饭。我们必须在餐厅用餐。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Be polite and treat one another with respect.",
+          "zh": "礼貌待人，相互尊重。",
+          "note": ""
+        },
+        {
+          "en": "Don’t litter./You mustn’t litter./You can’t litter.",
+          "zh": "不要乱扔垃圾。/不准乱扔垃圾。/不可以乱扔垃圾。",
+          "note": ""
+        },
+        {
+          "en": "Can we bring our phones to class?",
+          "zh": "我们可以把手机带到课堂上吗？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Don’t run!",
+          "zh": "哪里走！”",
+          "source": "人教版 七年级下册 Unit 2 No Rules, No Order"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“哪里走！””？\", \"options\": [\"Don’t run!\", \"Don’t litter./You mustn’t litter./You can’t litter.\", \"Be polite and treat one another with respect.\", \"Walk in the hallway.\"], \"answer\": \"Don’t run!\", \"explanation\": \"课本原句：Don’t run!\"}, {\"type\": \"build\", \"q\": \"连词成句： run / ! / Don’t\", \"answer\": \"Don’t run!\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“礼貌待人，相互尊重”？\", \"options\": [\"Walk in the hallway.\", \"Don’t litter./You mustn’t litter./You can’t litter.\", \"Be polite and treat one another with respect.\", \"Don’t run!\"], \"answer\": \"Be polite and treat one another with respect.\", \"explanation\": \"课本原句：Be polite and treat one another with respect.\"}]"
+    },
+    {
+      "id": "erjgr7b0301",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Is this baseball glove yours?",
+          "zh": "这个棒球手套是你的吗？"
+        },
+        {
+          "en": "Yes, that's mine. Thank you.",
+          "zh": "是的，那是我的。谢谢。"
+        },
+        {
+          "en": "Whose badminton racket is this?",
+          "zh": "这是谁的羽毛球拍？"
+        },
+        {
+          "en": "I think it's Han Lin's. His has \"HL\" on it.",
+          "zh": "我想这是韩林的。他的上面有“HL”字样。"
+        },
+        {
+          "en": "Do you often play ping-pong?",
+          "zh": "你经常打乒乓球吗？"
+        },
+        {
+          "en": "Yes, I play once / twice / three times a week.",
+          "zh": "是的，我每周打一次/两次/三次。"
+        },
+        {
+          "en": "How often do you play football?",
+          "zh": "您多久踢一次足球？"
+        },
+        {
+          "en": "I play it twice a week, usually at weekends. I seldom / hardly ever play it. I never do.",
+          "zh": "我一周玩两次，通常在周末。我很少/几乎不玩。我从来不玩。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Yes, that's mine. Thank you.",
+          "zh": "是的，那是我的。谢谢。",
+          "note": ""
+        },
+        {
+          "en": "Whose badminton racket is this?",
+          "zh": "这是谁的羽毛球拍？",
+          "note": ""
+        },
+        {
+          "en": "I think it's Han Lin's. His has \"HL\" on it.",
+          "zh": "我想这是韩林的。他的上面有“HL”字样。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Is this baseball glove yours?",
+          "zh": "这个棒球手套是你的吗？",
+          "source": "人教版 七年级下册 Unit 3 Keep Fit"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“这个棒球手套是你的吗”？\", \"options\": [\"I think it's Han Lin's. His has \\\"HL\\\" on it.\", \"Yes, that's mine. Thank you.\", \"Whose badminton racket is this?\", \"Is this baseball glove yours?\"], \"answer\": \"Is this baseball glove yours?\", \"explanation\": \"课本原句：Is this baseball glove yours?\"}, {\"type\": \"build\", \"q\": \"连词成句： glove / baseball / ? / Is / yours / this\", \"answer\": \"Is this baseball glove yours?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，那是我的。谢谢”？\", \"options\": [\"Is this baseball glove yours?\", \"I think it's Han Lin's. His has \\\"HL\\\" on it.\", \"Yes, that's mine. Thank you.\", \"Whose badminton racket is this?\"], \"answer\": \"Yes, that's mine. Thank you.\", \"explanation\": \"课本原句：Yes, that's mine. Thank you.\"}]"
+    },
+    {
+      "id": "erjgr7b0302",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Is this baseball glove yours?",
+          "zh": "这个棒球手套是你的吗？"
+        },
+        {
+          "en": "Yes, that's mine. Thank you.",
+          "zh": "是的，那是我的。谢谢。"
+        },
+        {
+          "en": "Whose badminton racket is this?",
+          "zh": "这是谁的羽毛球拍？"
+        },
+        {
+          "en": "I think it's Han Lin's. His has \"HL\" on it.",
+          "zh": "我想这是韩林的。他的上面有“HL”字样。"
+        },
+        {
+          "en": "Do you often play ping-pong?",
+          "zh": "你经常打乒乓球吗？"
+        },
+        {
+          "en": "Yes, I play once / twice / three times a week.",
+          "zh": "是的，我每周打一次/两次/三次。"
+        },
+        {
+          "en": "How often do you play football?",
+          "zh": "您多久踢一次足球？"
+        },
+        {
+          "en": "I play it twice a week, usually at weekends. I seldom / hardly ever play it. I never do.",
+          "zh": "我一周玩两次，通常在周末。我很少/几乎不玩。我从来不玩。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Whose badminton racket is this?",
+          "zh": "这是谁的羽毛球拍？",
+          "note": ""
+        },
+        {
+          "en": "I think it's Han Lin's. His has \"HL\" on it.",
+          "zh": "我想这是韩林的。他的上面有“HL”字样。",
+          "note": ""
+        },
+        {
+          "en": "Do you often play ping-pong?",
+          "zh": "你经常打乒乓球吗？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Yes, that's mine. Thank you.",
+          "zh": "是的，那是我的。谢谢。",
+          "source": "人教版 七年级下册 Unit 3 Keep Fit"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，那是我的。谢谢”？\", \"options\": [\"Is this baseball glove yours?\", \"I think it's Han Lin's. His has \\\"HL\\\" on it.\", \"Yes, that's mine. Thank you.\", \"Whose badminton racket is this?\"], \"answer\": \"Yes, that's mine. Thank you.\", \"explanation\": \"课本原句：Yes, that's mine. Thank you.\"}, {\"type\": \"build\", \"q\": \"连词成句： . / . / mine / that's / Thank / Yes / you / ,\", \"answer\": \"Yes, that's mine. Thank you.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“这是谁的羽毛球拍”？\", \"options\": [\"Is this baseball glove yours?\", \"I think it's Han Lin's. His has \\\"HL\\\" on it.\", \"Whose badminton racket is this?\", \"Yes, that's mine. Thank you.\"], \"answer\": \"Whose badminton racket is this?\", \"explanation\": \"课本原句：Whose badminton racket is this?\"}]"
+    },
+    {
+      "id": "erjgr7b0401",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What do you usually have for breakfast?",
+          "zh": "你通常早餐吃什么？"
+        },
+        {
+          "en": "I usually have some bread and milk. Sometimes I have eggs and beans.",
+          "zh": "我通常会吃点面包，喝点牛奶。有时我会吃鸡蛋和豆子。"
+        },
+        {
+          "en": "Which would you like with your meal, rice or noodles?",
+          "zh": "您想在餐中搭配米饭还是面条？"
+        },
+        {
+          "en": "Noodles, please!",
+          "zh": "来碗面吧！"
+        },
+        {
+          "en": "Would you like juice or coffee?",
+          "zh": "您想喝果汁还是咖啡？"
+        },
+        {
+          "en": "No, thanks. I'd like a cup of tea.",
+          "zh": "不用了，谢谢。我想喝杯茶。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I usually have some bread and milk. Sometimes I have eggs and beans.",
+          "zh": "我通常会吃点面包，喝点牛奶。有时我会吃鸡蛋和豆子。",
+          "note": ""
+        },
+        {
+          "en": "Which would you like with your meal, rice or noodles?",
+          "zh": "您想在餐中搭配米饭还是面条？",
+          "note": ""
+        },
+        {
+          "en": "Noodles, please!",
+          "zh": "来碗面吧！",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What do you usually have for breakfast?",
+          "zh": "你通常早餐吃什么？",
+          "source": "人教版 七年级下册 Unit 4 Eat Well"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你通常早餐吃什么”？\", \"options\": [\"Which would you like with your meal, rice or noodles?\", \"What do you usually have for breakfast?\", \"Noodles, please!\", \"I usually have some bread and milk. Sometimes I have eggs and beans.\"], \"answer\": \"What do you usually have for breakfast?\", \"explanation\": \"课本原句：What do you usually have for breakfast?\"}, {\"type\": \"build\", \"q\": \"连词成句： have / ? / breakfast / you / do / for / What / usually\", \"answer\": \"What do you usually have for breakfast?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我通常会吃点面包，喝点牛奶。有时我会吃鸡蛋和豆子”？\", \"options\": [\"Noodles, please!\", \"I usually have some bread and milk. Sometimes I have eggs and beans.\", \"What do you usually have for breakfast?\", \"Which would you like with your meal, rice or noodles?\"], \"answer\": \"I usually have some bread and milk. Sometimes I have eggs and beans.\", \"explanation\": \"课本原句：I usually have some bread and milk. Sometimes I have eggs and beans.\"}]"
+    },
+    {
+      "id": "erjgr7b0402",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What do you usually have for breakfast?",
+          "zh": "你通常早餐吃什么？"
+        },
+        {
+          "en": "I usually have some bread and milk. Sometimes I have eggs and beans.",
+          "zh": "我通常会吃点面包，喝点牛奶。有时我会吃鸡蛋和豆子。"
+        },
+        {
+          "en": "Which would you like with your meal, rice or noodles?",
+          "zh": "您想在餐中搭配米饭还是面条？"
+        },
+        {
+          "en": "Noodles, please!",
+          "zh": "来碗面吧！"
+        },
+        {
+          "en": "Would you like juice or coffee?",
+          "zh": "您想喝果汁还是咖啡？"
+        },
+        {
+          "en": "No, thanks. I'd like a cup of tea.",
+          "zh": "不用了，谢谢。我想喝杯茶。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Which would you like with your meal, rice or noodles?",
+          "zh": "您想在餐中搭配米饭还是面条？",
+          "note": ""
+        },
+        {
+          "en": "Noodles, please!",
+          "zh": "来碗面吧！",
+          "note": ""
+        },
+        {
+          "en": "Would you like juice or coffee?",
+          "zh": "您想喝果汁还是咖啡？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I usually have some bread and milk. Sometimes I have eggs and beans.",
+          "zh": "我通常会吃点面包，喝点牛奶。有时我会吃鸡蛋和豆子。",
+          "source": "人教版 七年级下册 Unit 4 Eat Well"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我通常会吃点面包，喝点牛奶。有时我会吃鸡蛋和豆子”？\", \"options\": [\"Noodles, please!\", \"I usually have some bread and milk. Sometimes I have eggs and beans.\", \"What do you usually have for breakfast?\", \"Which would you like with your meal, rice or noodles?\"], \"answer\": \"I usually have some bread and milk. Sometimes I have eggs and beans.\", \"explanation\": \"课本原句：I usually have some bread and milk. Sometimes I have eggs and beans.\"}, {\"type\": \"build\", \"q\": \"连词成句： and / and / usually / eggs / some / milk / beans / I / I / have / have / . / . / Sometimes / bread\", \"answer\": \"I usually have some bread and milk. Sometimes I have eggs and beans.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“您想在餐中搭配米饭还是面条”？\", \"options\": [\"I usually have some bread and milk. Sometimes I have eggs and beans.\", \"What do you usually have for breakfast?\", \"Which would you like with your meal, rice or noodles?\", \"Noodles, please!\"], \"answer\": \"Which would you like with your meal, rice or noodles?\", \"explanation\": \"课本原句：Which would you like with your meal, rice or noodles?\"}]"
+    },
+    {
+      "id": "erjgr7b0501",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Is he exercising at the park?",
+          "zh": "他在公园里锻炼吗？"
+        },
+        {
+          "en": "No. He's shopping at the supermarket.",
+          "zh": "不，他在超市购物。"
+        },
+        {
+          "en": "Are you making zongzi for the Dragon Boat Festival?",
+          "zh": "您在为端午节包粽子吗？"
+        },
+        {
+          "en": "Yes. We're watching the races on TV too.",
+          "zh": "是的。我们也在电视上看比赛。"
+        },
+        {
+          "en": "What are you doing right now?",
+          "zh": "你现在在做什么？"
+        },
+        {
+          "en": "I'm doing my homework.",
+          "zh": "我在写作业。"
+        },
+        {
+          "en": "What is he doing at the moment?",
+          "zh": "他此刻在做什么？"
+        },
+        {
+          "en": "He's watching a film.",
+          "zh": "他在看电影。"
+        },
+        {
+          "en": "What are they doing?",
+          "zh": "他们 在 做 什么 ？"
+        },
+        {
+          "en": "They're having breakfast.",
+          "zh": "他们正在吃早餐。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "No. He's shopping at the supermarket.",
+          "zh": "不，他在超市购物。",
+          "note": ""
+        },
+        {
+          "en": "Are you making zongzi for the Dragon Boat Festival?",
+          "zh": "您在为端午节包粽子吗？",
+          "note": ""
+        },
+        {
+          "en": "Yes. We're watching the races on TV too.",
+          "zh": "是的。我们也在电视上看比赛。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Is he exercising at the park?",
+          "zh": "他在公园里锻炼吗？",
+          "source": "人教版 七年级下册 Unit 5 Here and Now"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“他在公园里锻炼吗”？\", \"options\": [\"No. He's shopping at the supermarket.\", \"Are you making zongzi for the Dragon Boat Festival?\", \"Is he exercising at the park?\", \"Yes. We're watching the races on TV too.\"], \"answer\": \"Is he exercising at the park?\", \"explanation\": \"课本原句：Is he exercising at the park?\"}, {\"type\": \"build\", \"q\": \"连词成句： park / Is / he / ? / exercising / at / the\", \"answer\": \"Is he exercising at the park?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“不，他在超市购物”？\", \"options\": [\"Is he exercising at the park?\", \"Are you making zongzi for the Dragon Boat Festival?\", \"No. He's shopping at the supermarket.\", \"Yes. We're watching the races on TV too.\"], \"answer\": \"No. He's shopping at the supermarket.\", \"explanation\": \"课本原句：No. He's shopping at the supermarket.\"}]"
+    },
+    {
+      "id": "erjgr7b0701",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Did you see anything interesting at the science museum yesterday?",
+          "zh": "你昨天在科技馆看到什么有意思的东西了吗？"
+        },
+        {
+          "en": "Yes, I did. There was a space exhibition. There were robots.",
+          "zh": "是的，我去了。那里有一个太空展览。还有机器人。"
+        },
+        {
+          "en": "Did Teng Fei give the tourists the right directions last weekend?",
+          "zh": "上周末，Teng Fei是否为游客提供了正确的路线指引？"
+        },
+        {
+          "en": "No, he didn't. He felt bad about that.",
+          "zh": "不，他没有。他对此感到很内疚。"
+        },
+        {
+          "en": "Did you go on a school trip a week ago?",
+          "zh": "你一周前去参加学校组织的旅行了吗？"
+        },
+        {
+          "en": "Yes, we did. We went to a wastewater plant.",
+          "zh": "是的，我们去了。我们去了一家污水处理厂。"
+        },
+        {
+          "en": "What did you do the day before yesterday?",
+          "zh": "你前天做了什么？"
+        },
+        {
+          "en": "I visited the zoo with my family.",
+          "zh": "我和家人一起去了动物园。"
+        },
+        {
+          "en": "How was your weekend?",
+          "zh": "（周末过得怎么样？）"
+        },
+        {
+          "en": "It was terrible. I got on the wrong bus. I left my book on the bus too.",
+          "zh": "太糟糕了。我坐错巴士了。我也把书忘在公交车上了。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Yes, I did. There was a space exhibition. There were robots.",
+          "zh": "是的，我去了。那里有一个太空展览。还有机器人。",
+          "note": ""
+        },
+        {
+          "en": "Did Teng Fei give the tourists the right directions last weekend?",
+          "zh": "上周末，Teng Fei是否为游客提供了正确的路线指引？",
+          "note": ""
+        },
+        {
+          "en": "No, he didn't. He felt bad about that.",
+          "zh": "不，他没有。他对此感到很内疚。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Did you see anything interesting at the science museum yesterday?",
+          "zh": "你昨天在科技馆看到什么有意思的东西了吗？",
+          "source": "人教版 七年级下册 Unit 7 A Day to Remember"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你昨天在科技馆看到什么有意思的东西了吗”？\", \"options\": [\"No, he didn't. He felt bad about that.\", \"Yes, I did. There was a space exhibition. There were robots.\", \"Did you see anything interesting at the science museum yesterday?\", \"Did Teng Fei give the tourists the right directions last weekend?\"], \"answer\": \"Did you see anything interesting at the science museum yesterday?\", \"explanation\": \"课本原句：Did you see anything interesting at the science museum yesterday?\"}, {\"type\": \"build\", \"q\": \"连词成句： see / interesting / the / yesterday / anything / museum / ? / at / Did / you / science\", \"answer\": \"Did you see anything interesting at the science museum yesterday?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，我去了。那里有一个太空展览。还有机器人”？\", \"options\": [\"Did Teng Fei give the tourists the right directions last weekend?\", \"Did you see anything interesting at the science museum yesterday?\", \"No, he didn't. He felt bad about that.\", \"Yes, I did. There was a space exhibition. There were robots.\"], \"answer\": \"Yes, I did. There was a space exhibition. There were robots.\", \"explanation\": \"课本原句：Yes, I did. There was a space exhibition. There were robots.\"}]"
+    },
+    {
+      "id": "erjgr7b0801",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Did you read Little Women for English class?",
+          "zh": "你为英语课读过《小妇人》吗？"
+        },
+        {
+          "en": "Yes, I did. It is a great book. / No, I didn't. We chose a different book.",
+          "zh": "是的，我读过。这是一本很棒的书。/ 不，我没有。我们选择了另一本书。"
+        },
+        {
+          "en": "Do you know the story of The Emperor's New Clothes?",
+          "zh": "您知道《皇帝的新装》的故事吗？"
+        },
+        {
+          "en": "Yes, I do. It's a funny story! / No, I don't. Please tell me about it.",
+          "zh": "是的，我有。这是一个有趣的故事！/ 不，我不知道。请跟我说说。"
+        },
+        {
+          "en": "How did the mouse help the lion?",
+          "zh": "老鼠是如何帮助狮子的？"
+        },
+        {
+          "en": "It bit through the net, and the lion got out.",
+          "zh": "它咬破了网，狮子就跑出来了。"
+        },
+        {
+          "en": "What did the brothers do?",
+          "zh": "兄弟俩做了什么？"
+        },
+        {
+          "en": "They lied to the emperor.",
+          "zh": "他们对皇帝撒了谎。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Yes, I did. It is a great book. / No, I didn't. We chose a different book.",
+          "zh": "是的，我读过。这是一本很棒的书。/ 不，我没有。我们选择了另一本书。",
+          "note": ""
+        },
+        {
+          "en": "Do you know the story of The Emperor's New Clothes?",
+          "zh": "您知道《皇帝的新装》的故事吗？",
+          "note": ""
+        },
+        {
+          "en": "Yes, I do. It's a funny story! / No, I don't. Please tell me about it.",
+          "zh": "是的，我有。这是一个有趣的故事！/ 不，我不知道。请跟我说说。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Did you read Little Women for English class?",
+          "zh": "你为英语课读过《小妇人》吗？",
+          "source": "人教版 七年级下册 Unit 8 Once upon a Time"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你为英语课读过《小妇人》吗”？\", \"options\": [\"Yes, I do. It's a funny story! / No, I don't. Please tell me about it.\", \"Did you read Little Women for English class?\", \"Yes, I did. It is a great book. / No, I didn't. We chose a different book.\", \"Do you know the story of The Emperor's New Clothes?\"], \"answer\": \"Did you read Little Women for English class?\", \"explanation\": \"课本原句：Did you read Little Women for English class?\"}, {\"type\": \"build\", \"q\": \"连词成句： ? / you / read / English / for / Did / class / Little / Women\", \"answer\": \"Did you read Little Women for English class?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“是的，我读过。这是一本很棒的书。/ 不，我没有。我们选择了另一本书”？\", \"options\": [\"Yes, I do. It's a funny story! / No, I don't. Please tell me about it.\", \"Do you know the story of The Emperor's New Clothes?\", \"Yes, I did. It is a great book. / No, I didn't. We chose a different book.\", \"Did you read Little Women for English class?\"], \"answer\": \"Yes, I did. It is a great book. / No, I didn't. We chose a different book.\", \"explanation\": \"课本原句：Yes, I did. It is a great book. / No, I didn't. We chose a different book.\"}]"
+    },
+    {
+      "id": "erjgr8a0101",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Where did you go on holiday?",
+          "zh": "你假期去哪里了？"
+        },
+        {
+          "en": "I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.",
+          "zh": "我没有去什么特别的地方，但我尝试了一些新事物——我在博物馆当导游。"
+        },
+        {
+          "en": "Did you do anything interesting on your holiday?",
+          "zh": "你在假期里做了什么有趣的事情吗？"
+        },
+        {
+          "en": "No, nothing special. But I met someone interesting.",
+          "zh": "不，没什么特别的。但我遇到一个有意思的人。"
+        },
+        {
+          "en": "Did you go anywhere interesting?",
+          "zh": "你去过任何有趣的地方吗？"
+        },
+        {
+          "en": "Yes, I went to Yunnan.",
+          "zh": "是的，我去过云南。"
+        },
+        {
+          "en": "Did you go with anyone?",
+          "zh": "您是和谁一起去的？"
+        },
+        {
+          "en": "Yes, I went with my family.",
+          "zh": "是的，我和家人一起去的。"
+        },
+        {
+          "en": "Did you eat anything special?",
+          "zh": "你吃了什么特别的东西吗？"
+        },
+        {
+          "en": "Yes, we did! Everything tasted good, especially the steamed chicken soup. Everyone loved it.",
+          "zh": "是的，我们吃了！一切都很好吃，尤其是清蒸鸡汤。大家都很喜欢。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.",
+          "zh": "我没有去什么特别的地方，但我尝试了一些新事物——我在博物馆当导游。",
+          "note": ""
+        },
+        {
+          "en": "Did you do anything interesting on your holiday?",
+          "zh": "你在假期里做了什么有趣的事情吗？",
+          "note": ""
+        },
+        {
+          "en": "No, nothing special. But I met someone interesting.",
+          "zh": "不，没什么特别的。但我遇到一个有意思的人。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Where did you go on holiday?",
+          "zh": "你假期去哪里了？",
+          "source": "人教版 八年级上册 Unit 1 Happy Holiday"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你假期去哪里了”？\", \"options\": [\"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"Did you do anything interesting on your holiday?\", \"Where did you go on holiday?\", \"No, nothing special. But I met someone interesting.\"], \"answer\": \"Where did you go on holiday?\", \"explanation\": \"课本原句：Where did you go on holiday?\"}, {\"type\": \"build\", \"q\": \"连词成句： ? / holiday / go / did / on / Where / you\", \"answer\": \"Where did you go on holiday?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我没有去什么特别的地方，但我尝试了一些新事物——我在博物馆当导游”？\", \"options\": [\"No, nothing special. But I met someone interesting.\", \"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"Did you do anything interesting on your holiday?\", \"Where did you go on holiday?\"], \"answer\": \"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"explanation\": \"课本原句：I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\"}]"
+    },
+    {
+      "id": "erjgr8a0102",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Where did you go on holiday?",
+          "zh": "你假期去哪里了？"
+        },
+        {
+          "en": "I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.",
+          "zh": "我没有去什么特别的地方，但我尝试了一些新事物——我在博物馆当导游。"
+        },
+        {
+          "en": "Did you do anything interesting on your holiday?",
+          "zh": "你在假期里做了什么有趣的事情吗？"
+        },
+        {
+          "en": "No, nothing special. But I met someone interesting.",
+          "zh": "不，没什么特别的。但我遇到一个有意思的人。"
+        },
+        {
+          "en": "Did you go anywhere interesting?",
+          "zh": "你去过任何有趣的地方吗？"
+        },
+        {
+          "en": "Yes, I went to Yunnan.",
+          "zh": "是的，我去过云南。"
+        },
+        {
+          "en": "Did you go with anyone?",
+          "zh": "您是和谁一起去的？"
+        },
+        {
+          "en": "Yes, I went with my family.",
+          "zh": "是的，我和家人一起去的。"
+        },
+        {
+          "en": "Did you eat anything special?",
+          "zh": "你吃了什么特别的东西吗？"
+        },
+        {
+          "en": "Yes, we did! Everything tasted good, especially the steamed chicken soup. Everyone loved it.",
+          "zh": "是的，我们吃了！一切都很好吃，尤其是清蒸鸡汤。大家都很喜欢。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "Did you do anything interesting on your holiday?",
+          "zh": "你在假期里做了什么有趣的事情吗？",
+          "note": ""
+        },
+        {
+          "en": "No, nothing special. But I met someone interesting.",
+          "zh": "不，没什么特别的。但我遇到一个有意思的人。",
+          "note": ""
+        },
+        {
+          "en": "Did you go anywhere interesting?",
+          "zh": "你去过任何有趣的地方吗？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.",
+          "zh": "我没有去什么特别的地方，但我尝试了一些新事物——我在博物馆当导游。",
+          "source": "人教版 八年级上册 Unit 1 Happy Holiday"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我没有去什么特别的地方，但我尝试了一些新事物——我在博物馆当导游”？\", \"options\": [\"No, nothing special. But I met someone interesting.\", \"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"Did you do anything interesting on your holiday?\", \"Where did you go on holiday?\"], \"answer\": \"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"explanation\": \"课本原句：I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\"}, {\"type\": \"build\", \"q\": \"连词成句： worked / as / guide / — / tried / museum / go / at / anywhere / I / I / I / new / but / , / tour / special / didn’t / something / . / a / a\", \"answer\": \"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“你在假期里做了什么有趣的事情吗”？\", \"options\": [\"Did you do anything interesting on your holiday?\", \"Where did you go on holiday?\", \"I didn’t go anywhere special, but I tried something new — I worked as a tour guide at a museum.\", \"No, nothing special. But I met someone interesting.\"], \"answer\": \"Did you do anything interesting on your holiday?\", \"explanation\": \"课本原句：Did you do anything interesting on your holiday?\"}]"
+    },
+    {
+      "id": "erjgr8a0501",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What an amazing smell (it is)!",
+          "zh": "（这）真是一种美妙的香味！"
+        },
+        {
+          "en": "How delicious the dish looks!",
+          "zh": "这道菜看起来真好吃！"
+        },
+        {
+          "en": "What a mess (it is)!",
+          "zh": "真是一团糟！"
+        },
+        {
+          "en": "How clever you are!",
+          "zh": "你真聪明！"
+        },
+        {
+          "en": "What luck (we have)!",
+          "zh": "（我们）真幸运！"
+        },
+        {
+          "en": "How wonderful life is!",
+          "zh": "生活真美好！"
+        }
+      ],
+      "samples": [
+        {
+          "en": "How delicious the dish looks!",
+          "zh": "这道菜看起来真好吃！",
+          "note": ""
+        },
+        {
+          "en": "What a mess (it is)!",
+          "zh": "真是一团糟！",
+          "note": ""
+        },
+        {
+          "en": "How clever you are!",
+          "zh": "你真聪明！",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What an amazing smell (it is)!",
+          "zh": "（这）真是一种美妙的香味！",
+          "source": "人教版 八年级上册 Unit 5 What a Delicious Meal!"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“（这）真是一种美妙的香味”？\", \"options\": [\"What a mess (it is)!\", \"How clever you are!\", \"How delicious the dish looks!\", \"What an amazing smell (it is)!\"], \"answer\": \"What an amazing smell (it is)!\", \"explanation\": \"课本原句：What an amazing smell (it is)!\"}, {\"type\": \"build\", \"q\": \"连词成句： ! / smell / amazing / ) / What / ( / it / is / an\", \"answer\": \"What an amazing smell (it is)!\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“这道菜看起来真好吃”？\", \"options\": [\"How delicious the dish looks!\", \"How clever you are!\", \"What an amazing smell (it is)!\", \"What a mess (it is)!\"], \"answer\": \"How delicious the dish looks!\", \"explanation\": \"课本原句：How delicious the dish looks!\"}]"
+    },
+    {
+      "id": "erjgr8a0502",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What an amazing smell (it is)!",
+          "zh": "（这）真是一种美妙的香味！"
+        },
+        {
+          "en": "How delicious the dish looks!",
+          "zh": "这道菜看起来真好吃！"
+        },
+        {
+          "en": "What a mess (it is)!",
+          "zh": "真是一团糟！"
+        },
+        {
+          "en": "How clever you are!",
+          "zh": "你真聪明！"
+        },
+        {
+          "en": "What luck (we have)!",
+          "zh": "（我们）真幸运！"
+        },
+        {
+          "en": "How wonderful life is!",
+          "zh": "生活真美好！"
+        }
+      ],
+      "samples": [
+        {
+          "en": "What a mess (it is)!",
+          "zh": "真是一团糟！",
+          "note": ""
+        },
+        {
+          "en": "How clever you are!",
+          "zh": "你真聪明！",
+          "note": ""
+        },
+        {
+          "en": "What luck (we have)!",
+          "zh": "（我们）真幸运！",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "How delicious the dish looks!",
+          "zh": "这道菜看起来真好吃！",
+          "source": "人教版 八年级上册 Unit 5 What a Delicious Meal!"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“这道菜看起来真好吃”？\", \"options\": [\"How delicious the dish looks!\", \"How clever you are!\", \"What an amazing smell (it is)!\", \"What a mess (it is)!\"], \"answer\": \"How delicious the dish looks!\", \"explanation\": \"课本原句：How delicious the dish looks!\"}, {\"type\": \"build\", \"q\": \"连词成句： the / How / dish / ! / delicious / looks\", \"answer\": \"How delicious the dish looks!\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“真是一团糟”？\", \"options\": [\"How clever you are!\", \"What an amazing smell (it is)!\", \"What a mess (it is)!\", \"How delicious the dish looks!\"], \"answer\": \"What a mess (it is)!\", \"explanation\": \"课本原句：What a mess (it is)!\"}]"
+    },
+    {
+      "id": "erjgr8a0601",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What do you want to be in the future?",
+          "zh": "你将来想做什么？"
+        },
+        {
+          "en": "I want to be an IT engineer.",
+          "zh": "我想成为一名IT工程师。"
+        },
+        {
+          "en": "How do you plan to do that?",
+          "zh": "怎么要回来？"
+        },
+        {
+          "en": "I'm going to work hard at maths.",
+          "zh": "我打算好好学数学。"
+        },
+        {
+          "en": "Are you going to read more books about IT?",
+          "zh": "您打算多读一些关于IT的书吗？"
+        },
+        {
+          "en": "Yes, I am.",
+          "zh": "是的。"
+        },
+        {
+          "en": "What else are you going to do?",
+          "zh": "接下來 你要做什麼 ？"
+        },
+        {
+          "en": "I'm going to learn about AI too.",
+          "zh": "我也要去了解一下人工智能。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I want to be an IT engineer.",
+          "zh": "我想成为一名IT工程师。",
+          "note": ""
+        },
+        {
+          "en": "How do you plan to do that?",
+          "zh": "怎么要回来？",
+          "note": ""
+        },
+        {
+          "en": "I'm going to work hard at maths.",
+          "zh": "我打算好好学数学。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What do you want to be in the future?",
+          "zh": "你将来想做什么？",
+          "source": "人教版 八年级上册 Unit 6 Plan for Yourself"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你将来想做什么”？\", \"options\": [\"I want to be an IT engineer.\", \"What do you want to be in the future?\", \"How do you plan to do that?\", \"I'm going to work hard at maths.\"], \"answer\": \"What do you want to be in the future?\", \"explanation\": \"课本原句：What do you want to be in the future?\"}, {\"type\": \"build\", \"q\": \"连词成句： future / to / ? / you / be / the / want / What / in / do\", \"answer\": \"What do you want to be in the future?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我想成为一名IT工程师”？\", \"options\": [\"I want to be an IT engineer.\", \"How do you plan to do that?\", \"I'm going to work hard at maths.\", \"What do you want to be in the future?\"], \"answer\": \"I want to be an IT engineer.\", \"explanation\": \"课本原句：I want to be an IT engineer.\"}]"
+    },
+    {
+      "id": "erjgr8a0602",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What do you want to be in the future?",
+          "zh": "你将来想做什么？"
+        },
+        {
+          "en": "I want to be an IT engineer.",
+          "zh": "我想成为一名IT工程师。"
+        },
+        {
+          "en": "How do you plan to do that?",
+          "zh": "怎么要回来？"
+        },
+        {
+          "en": "I'm going to work hard at maths.",
+          "zh": "我打算好好学数学。"
+        },
+        {
+          "en": "Are you going to read more books about IT?",
+          "zh": "您打算多读一些关于IT的书吗？"
+        },
+        {
+          "en": "Yes, I am.",
+          "zh": "是的。"
+        },
+        {
+          "en": "What else are you going to do?",
+          "zh": "接下來 你要做什麼 ？"
+        },
+        {
+          "en": "I'm going to learn about AI too.",
+          "zh": "我也要去了解一下人工智能。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "How do you plan to do that?",
+          "zh": "怎么要回来？",
+          "note": ""
+        },
+        {
+          "en": "I'm going to work hard at maths.",
+          "zh": "我打算好好学数学。",
+          "note": ""
+        },
+        {
+          "en": "Are you going to read more books about IT?",
+          "zh": "您打算多读一些关于IT的书吗？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I want to be an IT engineer.",
+          "zh": "我想成为一名IT工程师。",
+          "source": "人教版 八年级上册 Unit 6 Plan for Yourself"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我想成为一名IT工程师”？\", \"options\": [\"I want to be an IT engineer.\", \"How do you plan to do that?\", \"I'm going to work hard at maths.\", \"What do you want to be in the future?\"], \"answer\": \"I want to be an IT engineer.\", \"explanation\": \"课本原句：I want to be an IT engineer.\"}, {\"type\": \"build\", \"q\": \"连词成句： IT / engineer / to / be / want / an / I / .\", \"answer\": \"I want to be an IT engineer.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“怎么要回来”？\", \"options\": [\"I want to be an IT engineer.\", \"What do you want to be in the future?\", \"How do you plan to do that?\", \"I'm going to work hard at maths.\"], \"answer\": \"How do you plan to do that?\", \"explanation\": \"课本原句：How do you plan to do that?\"}]"
+    },
+    {
+      "id": "erjgr8b0101",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What do you do in your free time?",
+          "zh": "你空余时间喜欢做什么？"
+        },
+        {
+          "en": "I play the flute to relax.",
+          "zh": "我吹笛子来放松。"
+        },
+        {
+          "en": "How did you spend your weekend?",
+          "zh": "你周末是怎么过的？"
+        },
+        {
+          "en": "I went to the sports centre to ice-skate.",
+          "zh": "我去了体育中心滑冰。"
+        },
+        {
+          "en": "How did you get into painting?",
+          "zh": "您是如何开始画画的？"
+        },
+        {
+          "en": "I saw my mother paint. I decided to give it a go.",
+          "zh": "我看到我妈妈在画画。我决定也试试。"
+        },
+        {
+          "en": "What did your instructor say?",
+          "zh": "您的导师说了什么？"
+        },
+        {
+          "en": "She told me not to give up so easily.",
+          "zh": "她告诉我不要那么轻易放弃。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I play the flute to relax.",
+          "zh": "我吹笛子来放松。",
+          "note": ""
+        },
+        {
+          "en": "How did you spend your weekend?",
+          "zh": "你周末是怎么过的？",
+          "note": ""
+        },
+        {
+          "en": "I went to the sports centre to ice-skate.",
+          "zh": "我去了体育中心滑冰。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What do you do in your free time?",
+          "zh": "你空余时间喜欢做什么？",
+          "source": "人教版 八年级下册 Unit 1 Time to Relax"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“你空余时间喜欢做什么”？\", \"options\": [\"What do you do in your free time?\", \"I went to the sports centre to ice-skate.\", \"I play the flute to relax.\", \"How did you spend your weekend?\"], \"answer\": \"What do you do in your free time?\", \"explanation\": \"课本原句：What do you do in your free time?\"}, {\"type\": \"build\", \"q\": \"连词成句： ? / free / in / What / you / your / time / do / do\", \"answer\": \"What do you do in your free time?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我吹笛子来放松”？\", \"options\": [\"What do you do in your free time?\", \"I went to the sports centre to ice-skate.\", \"I play the flute to relax.\", \"How did you spend your weekend?\"], \"answer\": \"I play the flute to relax.\", \"explanation\": \"课本原句：I play the flute to relax.\"}]"
+    },
+    {
+      "id": "erjgr8b0201",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What's wrong?",
+          "zh": "怎么"
+        },
+        {
+          "en": "I ate too much last night. Now my stomach aches.",
+          "zh": "我昨晚吃得太多了。现在我的肚子疼。"
+        },
+        {
+          "en": "You shouldn't eat so much next time.",
+          "zh": "下次你不要吃那么多。"
+        },
+        {
+          "en": "What's the matter?",
+          "zh": "怎么了"
+        },
+        {
+          "en": "I have a really bad toothache.",
+          "zh": "我牙疼得厉害。"
+        },
+        {
+          "en": "You should see the dentist and get an X-ray. You could eat some soft food for now.",
+          "zh": "您应该去看牙医并拍一张X光片。您现在可以吃一些软食。"
+        },
+        {
+          "en": "How did you hurt yourself?",
+          "zh": "你伤着自己了吗？"
+        },
+        {
+          "en": "I hurt myself when I fell off my bike.",
+          "zh": "我从自行车上摔下来时弄伤了自己。"
+        },
+        {
+          "en": "Be more careful next time. If we are not careful, we can easily hurt ourselves.",
+          "zh": "下次要更加小心。如果不小心，我们很容易伤到自己。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "I ate too much last night. Now my stomach aches.",
+          "zh": "我昨晚吃得太多了。现在我的肚子疼。",
+          "note": ""
+        },
+        {
+          "en": "You shouldn't eat so much next time.",
+          "zh": "下次你不要吃那么多。",
+          "note": ""
+        },
+        {
+          "en": "What's the matter?",
+          "zh": "怎么了",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What's wrong?",
+          "zh": "怎么",
+          "source": "人教版 八年级下册 Unit 2 Stay Healthy"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“怎么”？\", \"options\": [\"I ate too much last night. Now my stomach aches.\", \"You shouldn't eat so much next time.\", \"What's the matter?\", \"What's wrong?\"], \"answer\": \"What's wrong?\", \"explanation\": \"课本原句：What's wrong?\"}, {\"type\": \"build\", \"q\": \"连词成句： wrong / ? / What's\", \"answer\": \"What's wrong?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“我昨晚吃得太多了。现在我的肚子疼”？\", \"options\": [\"What's wrong?\", \"I ate too much last night. Now my stomach aches.\", \"What's the matter?\", \"You shouldn't eat so much next time.\"], \"answer\": \"I ate too much last night. Now my stomach aches.\", \"explanation\": \"课本原句：I ate too much last night. Now my stomach aches.\"}]"
+    },
+    {
+      "id": "erjgr8b0202",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What's wrong?",
+          "zh": "怎么"
+        },
+        {
+          "en": "I ate too much last night. Now my stomach aches.",
+          "zh": "我昨晚吃得太多了。现在我的肚子疼。"
+        },
+        {
+          "en": "You shouldn't eat so much next time.",
+          "zh": "下次你不要吃那么多。"
+        },
+        {
+          "en": "What's the matter?",
+          "zh": "怎么了"
+        },
+        {
+          "en": "I have a really bad toothache.",
+          "zh": "我牙疼得厉害。"
+        },
+        {
+          "en": "You should see the dentist and get an X-ray. You could eat some soft food for now.",
+          "zh": "您应该去看牙医并拍一张X光片。您现在可以吃一些软食。"
+        },
+        {
+          "en": "How did you hurt yourself?",
+          "zh": "你伤着自己了吗？"
+        },
+        {
+          "en": "I hurt myself when I fell off my bike.",
+          "zh": "我从自行车上摔下来时弄伤了自己。"
+        },
+        {
+          "en": "Be more careful next time. If we are not careful, we can easily hurt ourselves.",
+          "zh": "下次要更加小心。如果不小心，我们很容易伤到自己。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "You shouldn't eat so much next time.",
+          "zh": "下次你不要吃那么多。",
+          "note": ""
+        },
+        {
+          "en": "What's the matter?",
+          "zh": "怎么了",
+          "note": ""
+        },
+        {
+          "en": "I have a really bad toothache.",
+          "zh": "我牙疼得厉害。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "I ate too much last night. Now my stomach aches.",
+          "zh": "我昨晚吃得太多了。现在我的肚子疼。",
+          "source": "人教版 八年级下册 Unit 2 Stay Healthy"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“我昨晚吃得太多了。现在我的肚子疼”？\", \"options\": [\"What's wrong?\", \"I ate too much last night. Now my stomach aches.\", \"What's the matter?\", \"You shouldn't eat so much next time.\"], \"answer\": \"I ate too much last night. Now my stomach aches.\", \"explanation\": \"课本原句：I ate too much last night. Now my stomach aches.\"}, {\"type\": \"build\", \"q\": \"连词成句： stomach / night / much / Now / I / too / last / aches / my / ate / . / .\", \"answer\": \"I ate too much last night. Now my stomach aches.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“下次你不要吃那么多”？\", \"options\": [\"What's the matter?\", \"What's wrong?\", \"I ate too much last night. Now my stomach aches.\", \"You shouldn't eat so much next time.\"], \"answer\": \"You shouldn't eat so much next time.\", \"explanation\": \"课本原句：You shouldn't eat so much next time.\"}]"
+    },
+    {
+      "id": "erjgr8b0401",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What is the biggest desert in the world?",
+          "zh": "世界上最大的沙漠是哪一个？"
+        },
+        {
+          "en": "It is the Sahara Desert.",
+          "zh": "这里是撒哈拉沙漠。"
+        },
+        {
+          "en": "How big is it?",
+          "zh": "有多大"
+        },
+        {
+          "en": "It is about 9,000,000 square kilometres in size.",
+          "zh": "其面积约900万平方公里。"
+        },
+        {
+          "en": "Where is the deepest point in the ocean?",
+          "zh": "海洋最深的点在哪里？"
+        },
+        {
+          "en": "It is in the Mariana Trench.",
+          "zh": "它位于马里亚纳海沟。"
+        },
+        {
+          "en": "How deep is it?",
+          "zh": "怎么样？"
+        },
+        {
+          "en": "It is about 11,000 metres deep.",
+          "zh": "它的深度约为11000米。"
+        },
+        {
+          "en": "Some deep-sea animals are blind, but they can “see” as well as others.",
+          "zh": "有些深海动物是盲目的，但它们也能像其他动物一样“看”到东西。"
+        },
+        {
+          "en": "Mount Qomolangma is one of the greatest wonders of the world, and it is still growing taller.",
+          "zh": "珠穆朗玛峰是世界上最壮观的奇景之一，而且仍在不断长高。"
+        },
+        {
+          "en": "The Yangtze River travels the farthest in China and is about 6,300 kilometres long.",
+          "zh": "长江是中国最长的河流，全长约6300公里。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "It is the Sahara Desert.",
+          "zh": "这里是撒哈拉沙漠。",
+          "note": ""
+        },
+        {
+          "en": "How big is it?",
+          "zh": "有多大",
+          "note": ""
+        },
+        {
+          "en": "It is about 9,000,000 square kilometres in size.",
+          "zh": "其面积约900万平方公里。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "What is the biggest desert in the world?",
+          "zh": "世界上最大的沙漠是哪一个？",
+          "source": "人教版 八年级下册 Unit 4 The Wonders of Nature"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“世界上最大的沙漠是哪一个”？\", \"options\": [\"How big is it?\", \"It is about 9,000,000 square kilometres in size.\", \"It is the Sahara Desert.\", \"What is the biggest desert in the world?\"], \"answer\": \"What is the biggest desert in the world?\", \"explanation\": \"课本原句：What is the biggest desert in the world?\"}, {\"type\": \"build\", \"q\": \"连词成句： biggest / What / ? / in / desert / is / the / the / world\", \"answer\": \"What is the biggest desert in the world?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“这里是撒哈拉沙漠”？\", \"options\": [\"How big is it?\", \"It is about 9,000,000 square kilometres in size.\", \"It is the Sahara Desert.\", \"What is the biggest desert in the world?\"], \"answer\": \"It is the Sahara Desert.\", \"explanation\": \"课本原句：It is the Sahara Desert.\"}]"
+    },
+    {
+      "id": "erjgr8b0402",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "What is the biggest desert in the world?",
+          "zh": "世界上最大的沙漠是哪一个？"
+        },
+        {
+          "en": "It is the Sahara Desert.",
+          "zh": "这里是撒哈拉沙漠。"
+        },
+        {
+          "en": "How big is it?",
+          "zh": "有多大"
+        },
+        {
+          "en": "It is about 9,000,000 square kilometres in size.",
+          "zh": "其面积约900万平方公里。"
+        },
+        {
+          "en": "Where is the deepest point in the ocean?",
+          "zh": "海洋最深的点在哪里？"
+        },
+        {
+          "en": "It is in the Mariana Trench.",
+          "zh": "它位于马里亚纳海沟。"
+        },
+        {
+          "en": "How deep is it?",
+          "zh": "怎么样？"
+        },
+        {
+          "en": "It is about 11,000 metres deep.",
+          "zh": "它的深度约为11000米。"
+        },
+        {
+          "en": "Some deep-sea animals are blind, but they can “see” as well as others.",
+          "zh": "有些深海动物是盲目的，但它们也能像其他动物一样“看”到东西。"
+        },
+        {
+          "en": "Mount Qomolangma is one of the greatest wonders of the world, and it is still growing taller.",
+          "zh": "珠穆朗玛峰是世界上最壮观的奇景之一，而且仍在不断长高。"
+        },
+        {
+          "en": "The Yangtze River travels the farthest in China and is about 6,300 kilometres long.",
+          "zh": "长江是中国最长的河流，全长约6300公里。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "How big is it?",
+          "zh": "有多大",
+          "note": ""
+        },
+        {
+          "en": "It is about 9,000,000 square kilometres in size.",
+          "zh": "其面积约900万平方公里。",
+          "note": ""
+        },
+        {
+          "en": "Where is the deepest point in the ocean?",
+          "zh": "海洋最深的点在哪里？",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "It is the Sahara Desert.",
+          "zh": "这里是撒哈拉沙漠。",
+          "source": "人教版 八年级下册 Unit 4 The Wonders of Nature"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“这里是撒哈拉沙漠”？\", \"options\": [\"How big is it?\", \"It is about 9,000,000 square kilometres in size.\", \"It is the Sahara Desert.\", \"What is the biggest desert in the world?\"], \"answer\": \"It is the Sahara Desert.\", \"explanation\": \"课本原句：It is the Sahara Desert.\"}, {\"type\": \"build\", \"q\": \"连词成句： Sahara / It / Desert / . / is / the\", \"answer\": \"It is the Sahara Desert.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“有多大”？\", \"options\": [\"It is the Sahara Desert.\", \"How big is it?\", \"It is about 9,000,000 square kilometres in size.\", \"What is the biggest desert in the world?\"], \"answer\": \"How big is it?\", \"explanation\": \"课本原句：How big is it?\"}]"
+    },
+    {
+      "id": "erjgr8b0801",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "Have you been to our animal shelter before?",
+          "zh": "您以前去过我们的动物收容所吗？"
+        },
+        {
+          "en": "No, I haven’t. But one of my friends has volunteered here for a long time.",
+          "zh": "不，我没有。但我有一个朋友在这里做了很长时间的志愿者。"
+        },
+        {
+          "en": "Has she ever done volunteer work?",
+          "zh": "她做过志愿工作吗？"
+        },
+        {
+          "en": "Yes, she has. She has been a volunteer at a nursing home since last August.",
+          "zh": "是的，她有。自去年8月以来，她一直在一家养老院做志愿者。"
+        },
+        {
+          "en": "How long have you been a volunteer?",
+          "zh": "您当志愿者多久了？"
+        },
+        {
+          "en": "I have been a volunteer here for a few months.",
+          "zh": "我在这里当了几个月的志愿者。"
+        },
+        {
+          "en": "How long has he worked as a volunteer at the museum?",
+          "zh": "他在博物馆当志愿者多长时间了？"
+        },
+        {
+          "en": "He has volunteered here since his summer holidays started.",
+          "zh": "自从暑假开始以来，他就一直在在这里做志愿服务。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "No, I haven’t. But one of my friends has volunteered here for a long time.",
+          "zh": "不，我没有。但我有一个朋友在这里做了很长时间的志愿者。",
+          "note": ""
+        },
+        {
+          "en": "Has she ever done volunteer work?",
+          "zh": "她做过志愿工作吗？",
+          "note": ""
+        },
+        {
+          "en": "Yes, she has. She has been a volunteer at a nursing home since last August.",
+          "zh": "是的，她有。自去年8月以来，她一直在一家养老院做志愿者。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "Have you been to our animal shelter before?",
+          "zh": "您以前去过我们的动物收容所吗？",
+          "source": "人教版 八年级下册 Unit 8 Making a Difference"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“您以前去过我们的动物收容所吗”？\", \"options\": [\"Have you been to our animal shelter before?\", \"Has she ever done volunteer work?\", \"Yes, she has. She has been a volunteer at a nursing home since last August.\", \"No, I haven’t. But one of my friends has volunteered here for a long time.\"], \"answer\": \"Have you been to our animal shelter before?\", \"explanation\": \"课本原句：Have you been to our animal shelter before?\"}, {\"type\": \"build\", \"q\": \"连词成句： our / animal / Have / shelter / ? / been / to / you / before\", \"answer\": \"Have you been to our animal shelter before?\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“不，我没有。但我有一个朋友在这里做了很长时间的志愿者”？\", \"options\": [\"Yes, she has. She has been a volunteer at a nursing home since last August.\", \"Have you been to our animal shelter before?\", \"No, I haven’t. But one of my friends has volunteered here for a long time.\", \"Has she ever done volunteer work?\"], \"answer\": \"No, I haven’t. But one of my friends has volunteered here for a long time.\", \"explanation\": \"课本原句：No, I haven’t. But one of my friends has volunteered here for a long time.\"}]"
+    },
+    {
+      "id": "erjgr9a0201",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "It was great of ... to develop a new kind of rice and help reduce hunger.",
+          "zh": "……培育出新型稻米并帮助减少饥饿，真是太棒了。"
+        },
+        {
+          "en": "It was amazing that ... did research in physics and chemistry even though ...",
+          "zh": "令人惊叹的是……尽管……还是进行了物理和化学方面的研究。"
+        },
+        {
+          "en": "It was difficult for ... to do that kind of work back in those days.",
+          "zh": "在那个年代，……做那种工作很困难。"
+        },
+        {
+          "en": "It’s really very nice of ... to support and encourage ...",
+          "zh": "……的支持和鼓励……真的非常贴心。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "It was amazing that ... did research in physics and chemistry even though ...",
+          "zh": "令人惊叹的是……尽管……还是进行了物理和化学方面的研究。",
+          "note": ""
+        },
+        {
+          "en": "It was difficult for ... to do that kind of work back in those days.",
+          "zh": "在那个年代，……做那种工作很困难。",
+          "note": ""
+        },
+        {
+          "en": "It’s really very nice of ... to support and encourage ...",
+          "zh": "……的支持和鼓励……真的非常贴心。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "It was great of ... to develop a new kind of rice and help reduce hunger.",
+          "zh": "……培育出新型稻米并帮助减少饥饿，真是太棒了。",
+          "source": "人教版 九年级上册 Unit 2 Inspiring People"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“……培育出新型稻米并帮助减少饥饿，真是太棒了”？\", \"options\": [\"It was amazing that ... did research in physics and chemistry even though ...\", \"It was difficult for ... to do that kind of work back in those days.\", \"It’s really very nice of ... to support and encourage ...\", \"It was great of ... to develop a new kind of rice and help reduce hunger.\"], \"answer\": \"It was great of ... to develop a new kind of rice and help reduce hunger.\", \"explanation\": \"课本原句：It was great of ... to develop a new kind of rice and help reduce hunger.\"}, {\"type\": \"build\", \"q\": \"连词成句： and / was / hunger / a / kind / help / reduce / . / . / . / . / develop / great / new / to / rice / It / of / of\", \"answer\": \"It was great of ... to develop a new kind of rice and help reduce hunger.\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“令人惊叹的是……尽管……还是进行了物理和化学方面的研究”？\", \"options\": [\"It was amazing that ... did research in physics and chemistry even though ...\", \"It was great of ... to develop a new kind of rice and help reduce hunger.\", \"It was difficult for ... to do that kind of work back in those days.\", \"It’s really very nice of ... to support and encourage ...\"], \"answer\": \"It was amazing that ... did research in physics and chemistry even though ...\", \"explanation\": \"课本原句：It was amazing that ... did research in physics and chemistry even though ...\"}]"
+    },
+    {
+      "id": "erjgr9a0202",
+      "mode": "replace",
+      "examples": [
+        {
+          "en": "It was great of ... to develop a new kind of rice and help reduce hunger.",
+          "zh": "……培育出新型稻米并帮助减少饥饿，真是太棒了。"
+        },
+        {
+          "en": "It was amazing that ... did research in physics and chemistry even though ...",
+          "zh": "令人惊叹的是……尽管……还是进行了物理和化学方面的研究。"
+        },
+        {
+          "en": "It was difficult for ... to do that kind of work back in those days.",
+          "zh": "在那个年代，……做那种工作很困难。"
+        },
+        {
+          "en": "It’s really very nice of ... to support and encourage ...",
+          "zh": "……的支持和鼓励……真的非常贴心。"
+        }
+      ],
+      "samples": [
+        {
+          "en": "It was difficult for ... to do that kind of work back in those days.",
+          "zh": "在那个年代，……做那种工作很困难。",
+          "note": ""
+        },
+        {
+          "en": "It’s really very nice of ... to support and encourage ...",
+          "zh": "……的支持和鼓励……真的非常贴心。",
+          "note": ""
+        },
+        {
+          "en": "It was great of ... to develop a new kind of rice and help reduce hunger.",
+          "zh": "……培育出新型稻米并帮助减少饥饿，真是太棒了。",
+          "note": ""
+        }
+      ],
+      "textbook": [
+        {
+          "en": "It was amazing that ... did research in physics and chemistry even though ...",
+          "zh": "令人惊叹的是……尽管……还是进行了物理和化学方面的研究。",
+          "source": "人教版 九年级上册 Unit 2 Inspiring People"
+        }
+      ],
+      "exercises": "[{\"type\": \"choice\", \"q\": \"下列哪一句表示“令人惊叹的是……尽管……还是进行了物理和化学方面的研究”？\", \"options\": [\"It was amazing that ... did research in physics and chemistry even though ...\", \"It was great of ... to develop a new kind of rice and help reduce hunger.\", \"It was difficult for ... to do that kind of work back in those days.\", \"It’s really very nice of ... to support and encourage ...\"], \"answer\": \"It was amazing that ... did research in physics and chemistry even though ...\", \"explanation\": \"课本原句：It was amazing that ... did research in physics and chemistry even though ...\"}, {\"type\": \"build\", \"q\": \"连词成句： . / . / . / . / . / . / and / physics / chemistry / in / It / though / even / research / amazing / was / that / did\", \"answer\": \"It was amazing that ... did research in physics and chemistry even though ...\", \"explanation\": \"按正确语序连成句子。\"}, {\"type\": \"choice\", \"q\": \"下列哪一句表示“在那个年代，……做那种工作很困难”？\", \"options\": [\"It was great of ... to develop a new kind of rice and help reduce hunger.\", \"It was amazing that ... did research in physics and chemistry even though ...\", \"It’s really very nice of ... to support and encourage ...\", \"It was difficult for ... to do that kind of work back in those days.\"], \"answer\": \"It was difficult for ... to do that kind of work back in those days.\", \"explanation\": \"课本原句：It was difficult for ... to do that kind of work back in those days.\"}]"
     }
   ]
 }
