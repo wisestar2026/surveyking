@@ -1,0 +1,130 @@
+/* wrongBookCharts.css - 错题本数据分析图表（环形图 + 条形统计）
+ * 被谁引用: components/student/WrongBookCharts.jsx（数学/英语错题本共用）
+ */
+/* ---------------- 顶部统计区 ---------------- */
+.wrong-stats {
+  display: grid;
+  grid-template-columns: calc(330 * var(--page-u)) 1fr 1fr;
+  gap: calc(16 * var(--page-u));
+  margin-bottom: calc(12 * var(--page-u));
+}
+.wrong-stats-pie {
+  display: flex;
+  align-items: center;
+  gap: calc(14 * var(--page-u));
+  background: #f8fcff;
+  border: calc(1 * var(--page-u)) solid #e3f2fd;
+  border-radius: calc(12 * var(--page-u));
+  padding: calc(14 * var(--page-u));
+}
+.wrong-donut {
+  width: calc(132 * var(--page-u));
+  height: calc(132 * var(--page-u));
+  flex: 0 0 auto;
+}
+.wrong-donut-total {
+  font-size: calc(39 * var(--page-u));
+  font-weight: 700;
+  fill: #0277bd;
+}
+.wrong-donut-label {
+  font-size: calc(18 * var(--page-u));
+  fill: #90a4ae;
+}
+.wrong-donut-legend {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.wrong-legend-row {
+  display: flex;
+  align-items: center;
+  gap: calc(6 * var(--page-u));
+  font-size: calc(19.5 * var(--page-u));
+  color: #455a64;
+  padding: calc(3 * var(--page-u)) 0;
+}
+.wrong-legend-dot {
+  width: calc(11 * var(--page-u));
+  height: calc(11 * var(--page-u));
+  border-radius: calc(3 * var(--page-u));
+  flex: 0 0 auto;
+}
+.wrong-legend-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.wrong-legend-count {
+  color: #0288d1;
+  font-weight: 600;
+}
+
+.wrong-stat-block {
+  background: #f8fcff;
+  border: calc(1 * var(--page-u)) solid #e3f2fd;
+  border-radius: calc(12 * var(--page-u));
+  padding: calc(14 * var(--page-u));
+}
+.wrong-stat-block-title {
+  font-size: calc(21 * var(--page-u));
+  font-weight: 700;
+  color: #0277bd;
+  margin-bottom: calc(8 * var(--page-u));
+}
+.wrong-stat-empty {
+  font-size: calc(19.5 * var(--page-u));
+  color: #90a4ae;
+  padding: calc(8 * var(--page-u)) 0;
+}
+.wrong-stat-list {
+  display: flex;
+  flex-direction: column;
+}
+.wrong-stat-row {
+  display: flex;
+  align-items: center;
+  gap: calc(8 * var(--page-u));
+  padding: calc(4 * var(--page-u)) 0;
+  font-size: calc(19.5 * var(--page-u));
+  color: #455a64;
+}
+.wrong-stat-name {
+  flex: 0 0 calc(96 * var(--page-u));
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.wrong-stat-bar {
+  flex: 1 1 auto;
+  height: calc(9 * var(--page-u));
+  border-radius: calc(4 * var(--page-u));
+  background: #e3f2fd;
+  overflow: hidden;
+}
+.wrong-stat-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: calc(4 * var(--page-u));
+  background: linear-gradient(90deg, #4bb7e8, #7ed3a4);
+}
+.wrong-stat-count {
+  flex: 0 0 calc(28 * var(--page-u));
+  text-align: right;
+  color: #0288d1;
+  font-weight: 600;
+}
+
+
+/* 窄屏：统计区纵向堆叠 */
+@media (max-width: 900px) {
+  .wrong-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 英语错题本：单元名较长，加宽名称列 */
+.wrong-stats--eng .wrong-stat-name {
+  flex-basis: calc(180 * var(--page-u));
+}

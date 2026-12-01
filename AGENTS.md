@@ -76,12 +76,13 @@ cd research-platform/client && npm install && npm run dev
 - 重型库按需动态加载（如 `jsencrypt` 在点登录时 `import()`）；首屏 gzip 预算约 300KB，新增全局依赖前先估算。
 - 低配降级：`utils/perfLight.js` 自动判定（`hardwareConcurrency<=4`/`deviceMemory<=4`）并加 `html.low-perf`，`styles/low-perf.css` 关闭毛玻璃与无限装饰动画；`?perf=light|high` 可人工强制。
 - 学员端新增样式避免 `backdrop-filter` 与大面积常驻 `animation`，需要时用 `low-perf` 类提供降级写法。
-- 学员端页面按视口比例缩放：`styles/page-scale.css` 在 `:root` 提供 `--page-u`（及其原始值 `--page-u-raw`；1366→1px，宽屏按视口宽/1366 放大，封顶 1.75，≤760px 固定 1px）。学员端页面 CSS（首页/研习/知识点/检测/错题/档案/商城/英语/登录）与共用 `quiz-stage.css`、`QuestionCard.css`、`VirtualKeyboard.css`、`IconTile.css` 的尺寸统一写 `calc(原px * var(--page-u))`；SVG 的 `size` 属性用 `utils/pageScale.js` 的 `usePageUnit()` 同步。顶部通栏在 `student.css` 里把 `--page-u` 局部封顶 1.2，避免宽屏徽标把它挤成两行；管理端 CSS 不要引用该变量。`@media` 断点仍用视口 px，不随变量换算。三列/多列流程按容器宽度收敛：带单元栏的页面整页宽度 100%（上限 1600×变量），1281~1600 收窄箭头与主环，≤1280 堆叠并隐藏箭头；新增学员页沿用该口径，不要在页面里另写媒体查询跳档。
+- 学员端页面按视口比例缩放：`styles/page-scale.css` 在 `:root` 提供 `--page-u`（及其原始值 `--page-u-raw`；1366→1px，宽屏按视口宽/1366 放大，封顶 1.75，≤760px 固定 1px）。学员端页面 CSS（首页/研习/知识点/检测/错题/档案/商城/英语/登录）与共用 `quiz-stage.css`、`QuestionCard.css`、`VirtualKeyboard.css`、`IconTile.css`、`wrongBookCharts.css` 的尺寸统一写 `calc(原px * var(--page-u))`；SVG 的 `size` 属性用 `utils/pageScale.js` 的 `usePageUnit()` 同步。顶部通栏在 `student.css` 里把 `--page-u` 局部封顶 1.2，避免宽屏徽标把它挤成两行；管理端 CSS 不要引用该变量。`@media` 断点仍用视口 px，不随变量换算。三列/多列流程按容器宽度收敛：带单元栏的页面整页宽度 100%（上限 1600×变量），1281~1600 收窄箭头与主环，≤1280 堆叠并隐藏箭头；新增学员页沿用该口径，不要在页面里另写媒体查询跳档。
 
 ## 做题界面版式约定（学员端）
 
 - 逐题作答统一走 `KnowledgePage` 的 `quizMode` 版式：容器 1340px、`.qz-shell` 网格「主卡 + 240px 答题卡」，右栏 sticky 题号卡 + 三态图例，底部 `.qz-nav` 胶囊导航；≤1180px 单列、答题卡置顶横排。
 - 尺寸基准：题卡 `padding 28/32`、圆角 18；题干 17px/1.85；选项 `min-height 58`、`padding 15/18`、文本 16px、字母标 30px；提交按钮 46px 高。
+- 错题本数据分析图表统一用 `components/student/WrongBookCharts.jsx`（`WrongDonut` / `StatBars` / `WrongStats`）+ `styles/wrongBookCharts.css`，数学 `WrongBookPanel` 与英语 `EnglishWrongBookPanel` 共用；数学按知识点/题型统计，英语按单元/题型统计（题数口径，`wrongCount` 只做卡片文案）；图例与条形块条目超过 8 条时自动把尾部合并成「其他 N 项」，块内不出现滚动条，新增学科错题本直接复用该组件，不要再各写一份环形图/条形图。
 - 共用 `QuestionCard`（检测/单元练习/语法练习/错题重做/练习答题）容器 1000、题干 20px/1.8/字重 500、选项 `padding 14/18` + `min-height 54`、选项文本 18px，改它即全站同步，勿在单页覆盖同名字号。
 - 做题/学习页字号自第 252 节起对齐「小珈享学」参考站，回归紧凑排版（题干 18px/字重 500/行高 1.8、选项文本 17px、选项 `min-height 54`、题卡 `padding 26/32`、`min-height 440`），取消第 198 节的整体 +50% 放大；新增页面沿用当前紧凑尺度，保持海洋配色与既有元素，长应用题优先保证一屏可读、不频繁滚动。
 - 即时判题（`eng-feedback` 那类结论）一律放在白卡外，用 `components/student/MascotBubble`（海豚头像 + 对话气泡）播报，卡内不再写判题文案：气泡容器固定高度、只换文案与配色，作答不会把选项往下挤。素材 `public/student-assets/dolphin-captain.webp` 由首页 `ship-start.webp` 裁出。

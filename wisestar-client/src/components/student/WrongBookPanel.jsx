@@ -22,95 +22,8 @@ import {
   typeLabel, formatTime, groupByKnowledgePoint, groupByChapter, groupBySection,
   filterBySection, buildWrongStats,
 } from '../../utils/wrongBook';
+import { WrongStats } from './WrongBookCharts';
 import '../../pages/student/WrongBookPage.css';
-
-const DONUT_COLORS = ['#4bb7e8', '#ff9f6b', '#7ed3a4', '#b08bff', '#ffc53d', '#ff7ba9', '#6bd3d3', '#a0b4c4'];
-
-/** 知识点错题环形图（内联 SVG，无第三方依赖） */
-function WrongDonut({ data, total }) {
-  const radius = 54;
-  const circumference = 2 * Math.PI * radius;
-  let offset = 0;
-  return (
-    <svg viewBox="0 0 140 140" className="wrong-donut" role="img" aria-label="知识点错题分布">
-      <circle cx="70" cy="70" r={radius} fill="none" stroke="#eef4f8" strokeWidth="18" />
-      {data.map((item, i) => {
-        const len = total ? (item.count / total) * circumference : 0;
-        const node = (
-          <circle
-            key={item.name}
-            cx="70"
-            cy="70"
-            r={radius}
-            fill="none"
-            stroke={DONUT_COLORS[i % DONUT_COLORS.length]}
-            strokeWidth="18"
-            strokeDasharray={`${len} ${circumference - len}`}
-            strokeDashoffset={-offset}
-            transform="rotate(-90 70 70)"
-          />
-        );
-        offset += len;
-        return node;
-      })}
-      <text x="70" y="68" textAnchor="middle" className="wrong-donut-total">{total}</text>
-      <text x="70" y="88" textAnchor="middle" className="wrong-donut-label">道错题</text>
-    </svg>
-  );
-}
-
-/** 统计区条形数据块 */
-function StatBars({ title, items, emptyText }) {
-  const max = items.reduce((m, it) => Math.max(m, it.count), 0) || 1;
-  return (
-    <div className="wrong-stat-block">
-      <div className="wrong-stat-block-title">{title}</div>
-      {items.length === 0 && <div className="wrong-stat-empty">{emptyText}</div>}
-      <div className="wrong-stat-list">
-        {items.map((item) => (
-          <div className="wrong-stat-row" key={item.key}>
-            <span className="wrong-stat-name" title={item.name}>{item.name}</span>
-            <span className="wrong-stat-bar">
-              <span style={{ width: `${Math.round((item.count / max) * 100)}%` }} />
-            </span>
-            <span className="wrong-stat-count">{item.count}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-/** 顶部统计区 */
-function WrongStats({ stats, total }) {
-  const legend = stats.kpStats.slice(0, 8);
-  return (
-    <div className="wrong-stats">
-      <div className="wrong-stats-pie">
-        <WrongDonut data={legend} total={total} />
-        <div className="wrong-donut-legend">
-          {legend.map((item, i) => (
-            <div className="wrong-legend-row" key={item.name}>
-              <span className="wrong-legend-dot" style={{ background: DONUT_COLORS[i % DONUT_COLORS.length] }} />
-              <span className="wrong-legend-name" title={item.name}>{item.name}</span>
-              <span className="wrong-legend-count">{item.count}</span>
-            </div>
-          ))}
-        </div>
-      </div>
-      <StatBars
-        title="按知识点划分的错题数据"
-        emptyText="暂无错题"
-        items={stats.kpStats.map((it) => ({ key: it.id || it.name, name: it.name, count: it.count }))}
-      />
-      <StatBars
-        title="按错题类型划分的错题数据"
-        emptyText="暂无错题"
-        items={stats.typeStats.map((it) => ({ key: it.type, name: it.label, count: it.count }))}
-      />
-    </div>
-  );
-}
 
 /** 错题卡片 */
 function WrongCard({ item, onEliminate }) {
@@ -292,7 +205,20 @@ export default function WrongBookPanel() {
 
       {!loading && list.length > 0 && (
         <>
-          <WrongStats stats={stats} total={list.length} />
+          <WrongStats
+            total={list.length}
+            legend={stats.kpStats.map((it) => ({ key: it.id || it.name, name: it.name, count: it.count }))}
+            bars={[
+              {
+                title: '按知识点划分的错题数据',
+                items: stats.kpStats.map((it) => ({ key: it.id || it.name, name: it.name, count: it.count })),
+              },
+              {
+                title: '按错题类型划分的错题数据',
+                items: stats.typeStats.map((it) => ({ key: it.type, name: it.label, count: it.count })),
+              },
+            ]}
+          />
           <Tabs
             items={[
               {

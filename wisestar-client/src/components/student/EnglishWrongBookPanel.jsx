@@ -2,8 +2,9 @@
  * EnglishWrongBookPanel.jsx - 英语错题列表（学员端可复用）
  *
  * 功能:
- *   1. 按单元分组展示英语错题：知识点标签、错误次数、题目预览
- *   2. 「消灭错题」打开页内做题弹层，答对即从错题本移除
+ *   1. 顶部统计区：按单元错题环形图 + 按单元 / 错题类型错题数据（与数学错题本一致）
+ *   2. 按单元分组展示英语错题：知识点标签、错误次数、题目预览
+ *   3. 「消灭错题」打开页内做题弹层，答对即从错题本移除
  *
  * 数据源: GET /api/english/student/wrong-questions（列表）
  *         GET /api/english/student/wrong-question（单题详情，重做用）
@@ -14,10 +15,12 @@
  *   - WrongBookPage（英语学科下的 /student/wrong，自行拉取）
  */
 
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Empty, Tag } from 'antd';
 import QuestionPreview from '../practice/QuestionPreview';
+import { WrongStats } from './WrongBookCharts';
 import WrongDrillModal from '../../pages/student/WrongDrillModal';
+import { groupBy, typeLabel } from '../../utils/wrongBook';
 import {
   getEnglishWrongQuestions,
   getEnglishWrongQuestion,
@@ -38,6 +41,17 @@ function groupByUnit(list) {
   return Array.from(map.entries());
 }
 
+/** 顶部统计：按单元 / 按错题类型（题数口径，与数学错题本一致） */
+function buildEnglishWrongStats(list) {
+  const unitStats = groupBy(list, (item) => item.chapter || '未分单元')
+    .map(([name, items]) => ({ key: name, name, count: items.length }))
+    .sort((a, b) => b.count - a.count);
+  const typeStats = groupBy(list, (item) => item.questionType || '__unknown__')
+    .map(([type, items]) => ({ key: type, name: typeLabel(items[0].questionType), count: items.length }))
+    .sort((a, b) => b.count - a.count);
+  return { unitStats, typeStats };
+}
+
 /**
  * @param {Object} props
  * @param {Array} [props.items] 外部已加载的错题列表；不传则组件自行请求
@@ -47,6 +61,8 @@ function groupByUnit(list) {
 export default function EnglishWrongBookPanel({ items, onEliminated, emptyText = '暂无错题，继续加油' }) {
   const [list, setList] = useState(items || []);
   const [drillItem, setDrillItem] = useState(null);
+
+  const stats = useMemo(() => buildEnglishWrongStats(list), [list]);
 
   const load = useCallback(() => {
     getEnglishWrongQuestions({ limit: 100 })
@@ -79,6 +95,15 @@ export default function EnglishWrongBookPanel({ items, onEliminated, emptyText =
 
   return (
     <>
+      <WrongStats
+        className="wrong-stats--eng"
+        total={list.length}
+        legend={stats.unitStats}
+        bars={[
+          { title: '按单元划分的错题数据', items: stats.unitStats },
+          { title: '按错题类型划分的错题数据', items: stats.typeStats },
+        ]}
+      />
       <div className="eng-wrong-list">
         {groupByUnit(list.map((w) => ({ ...w, unit: w.chapter }))).map(([unit, group]) => (
           <div className="eng-rv-wrong-group" key={unit}>
