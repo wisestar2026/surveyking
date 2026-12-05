@@ -1,5 +1,5 @@
 import { Layout, Menu, Space, Tag, Typography, Button } from 'antd'
-import { ApartmentOutlined, FileTextOutlined, LogoutOutlined, ReadOutlined } from '@ant-design/icons'
+import { ApartmentOutlined, BookOutlined, FileTextOutlined, LogoutOutlined, ReadOutlined } from '@ant-design/icons'
 import { Navigate, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useAuthStore } from '../store/auth'
 
@@ -16,6 +16,11 @@ export default function MainLayout() {
   }
 
   const roleName = { ADMIN: '系统管理员', SUPERVISOR: '教学主管', TEACHER: '任课老师' }[user?.role] || '教研用户'
+  const selectedKey = location.pathname.startsWith('/graph')
+    ? '/graph'
+    : location.pathname.startsWith('/lessons')
+      ? '/lessons'
+      : '/plans'
 
   return (
     <Layout className="app-shell">
@@ -28,10 +33,11 @@ export default function MainLayout() {
         </Space>
         <Menu
           mode="horizontal"
-          selectedKeys={[location.pathname.startsWith('/graph') ? '/graph' : '/plans']}
+          selectedKeys={[selectedKey]}
           className="app-menu"
           items={[
             { key: '/plans', icon: <FileTextOutlined />, label: '班课方案' },
+            { key: '/lessons', icon: <BookOutlined />, label: '课次备课' },
             { key: '/graph', icon: <ApartmentOutlined />, label: '知识图谱' },
           ]}
           onClick={({ key }) => navigate(key)}

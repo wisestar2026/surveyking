@@ -63,6 +63,54 @@ CREATE TABLE IF NOT EXISTS t_research_flow_log (
 );
 CREATE INDEX IF NOT EXISTS idx_research_flow_biz ON t_research_flow_log (biz_type, biz_id);
 
+CREATE TABLE IF NOT EXISTS t_research_lesson (
+    id VARCHAR(32) NOT NULL,
+    plan_id VARCHAR(32) NOT NULL,
+    seq INT NOT NULL DEFAULT 1,
+    title VARCHAR(200) NOT NULL,
+    total_goal VARCHAR(2000),
+    subject_ref VARCHAR(255),
+    board_outline VARCHAR(4000),
+    attachments TEXT,
+    homework TEXT,
+    status VARCHAR(16) NOT NULL DEFAULT 'DRAFT',
+    review_remark VARCHAR(500),
+    submit_by VARCHAR(32),
+    submit_at DATETIME,
+    approve_by VARCHAR(32),
+    approve_at DATETIME,
+    create_at DATETIME,
+    create_by VARCHAR(32),
+    update_at DATETIME,
+    update_by VARCHAR(32),
+    is_deleted TINYINT NOT NULL DEFAULT 0,
+    PRIMARY KEY (id)
+);
+CREATE INDEX IF NOT EXISTS idx_research_lesson_plan ON t_research_lesson (plan_id, seq);
+
+CREATE TABLE IF NOT EXISTS t_research_lesson_card (
+    id VARCHAR(32) NOT NULL,
+    lesson_id VARCHAR(32) NOT NULL,
+    sort_no INT NOT NULL DEFAULT 1,
+    name VARCHAR(200) NOT NULL,
+    minutes INT NOT NULL DEFAULT 0,
+    pre_assess VARCHAR(2000),
+    objectives VARCHAR(2000),
+    question_types VARCHAR(2000),
+    strategies TEXT,
+    examples TEXT,
+    exercises TEXT,
+    card_homework TEXT,
+    completed TINYINT NOT NULL DEFAULT 0,
+    create_at DATETIME,
+    create_by VARCHAR(32),
+    update_at DATETIME,
+    update_by VARCHAR(32),
+    is_deleted TINYINT NOT NULL DEFAULT 0,
+    PRIMARY KEY (id)
+);
+CREATE INDEX IF NOT EXISTS idx_research_card_lesson ON t_research_lesson_card (lesson_id, sort_no);
+
 -- 内置管理员：admin / 123456（BCrypt），远端不可用时仍可登录
 INSERT INTO t_research_admin (id, username, password, name, role, status, create_at, create_by, is_deleted)
 SELECT '1', 'admin', '$2a$10$KUohXnxBeIYysDpXDJ2OXeyLasTmoz19wo8fE5qhan82dBkFLk2A2', '教研管理员', 'ADMIN', 1, CURRENT_TIMESTAMP, 'system', 0

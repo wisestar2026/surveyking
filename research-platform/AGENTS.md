@@ -37,6 +37,8 @@ AI 自习室一侧的改动仍需按其根目录 `AGENTS.md` 构建：`cd server
 - `server/src/main/java/cn/wisestar/research/common`：统一响应 `R`、分页、异常、审计字段与自动填充、MyBatis-Plus 配置
 - `auth`：本地管理员、JWT、鉴权过滤器、远端账号校验
 - `plan`：班课方案实体、服务、接口、DTO
+- `lesson`：课次实体、状态流转、服务、接口、DTO（单方案最多 20 节）
+- `card`：知识点卡片实体、完成度计算、排序、服务、接口、DTO
 - `flow`：流程日志（创建/修改/提交/审核/撤回/删除）
 - `system`：健康检查
 - `server/src/main/resources/db`：H2 与 MySQL 两份幂等脚本，必须同步修改
@@ -46,6 +48,9 @@ AI 自习室一侧的改动仍需按其根目录 `AGENTS.md` 构建：`cd server
 
 - 角色三级：`ADMIN`（全部数据）、`SUPERVISOR`（全部数据 + 审核）、`TEACHER`（仅本人创建的数据）
 - 方案状态：`DRAFT → PENDING → APPROVED / REJECTED`；撤回 `APPROVED → DRAFT`
+- 课次状态：`DRAFT → PENDING → FINAL`，撤回/驳回回 `DRAFT`；单方案最多 20 节，超出拒绝新增；数据权限跟随所属方案（老师仅本人方案）
+- 知识点卡片：名称、时长、学情预判、学习目标、题型清单、授课策略均非空才 `completed`；课次 `PENDING` 时禁止增删改；卡片/课次信息变更使已定稿课次回流 `DRAFT` 并记 `REOPEN`
+- 双来源选题/跳转组卷依赖远端题库检索接口，当前契约（`contract/open-research-v1.yaml`）未提供，先保留卡片 `examples/exercises/card_homework` 字段，接口就绪后再接入
 - 同一 `semester + subject + grade + classType` 只允许一个已发布方案：发布时写 `published_key='1'`，其余为 NULL，靠唯一索引兜底
 - 学员账号不能登录教研平台；远端服务不可用时仅本地管理员可登录
 - 审核通过/驳回必须写 `t_research_flow_log`，不要绕过 `FlowLogService`
@@ -61,6 +66,8 @@ AI 自习室一侧的改动仍需按其根目录 `AGENTS.md` 构建：`cd server
 ## 常见坑
 
 - 本系统后端源码按 JDK 17 编译；AI 自习室 `api` 模块仍按 1.8 编译，不要把 record / switch 表达式写进 `server/api`
+- MyBatis-Plus Mapper 接口必须显式加 `@Mapper`（本系统未在启动类做 `@MapperScan`），否则启动报 `NoSuchBeanDefinitionException`
+- 前端使用 antd 6，`Space` 用 `orientation="vertical"`（`direction` 已废弃）
 - `R` 统一响应在 AI 侧由 `CustomResponseBodyAdvice` 自动包装，本系统由 Controller 显式返回 `R`
 - JWT 密钥至少 32 字符，生产必须覆盖默认值
 - 前端直接访问 `/login` 需要 nginx 的 SPA 兜底，否则刷新 404

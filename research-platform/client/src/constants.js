@@ -18,3 +18,11 @@ export const PLAN_STATUS = [
 ]
 
 export const statusMeta = (value) => PLAN_STATUS.find((item) => item.value === value) || PLAN_STATUS[0]
+
+export const LESSON_STATUS = [
+  { value: 'DRAFT', label: '草稿', color: 'default' },
+  { value: 'PENDING', label: '待审核', color: 'gold' },
+  { value: 'FINAL', label: '已定稿', color: 'green' },
+]
+
+export const lessonStatusMeta = (value) => LESSON_STATUS.find((item) => item.value === value) || LESSON_STATUS[0]
