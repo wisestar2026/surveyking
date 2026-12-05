@@ -27,6 +27,7 @@ import {
   ReadOutlined,
   CustomerServiceOutlined,
   FlagOutlined,
+  FormOutlined,
   SyncOutlined,
 } from '@ant-design/icons';
 import useStudentStore from '../../stores/useStudentStore';
@@ -69,8 +70,9 @@ export default function EnglishCenterPage() {
   const [drillOpen, setDrillOpen] = useState(false);
   // 强制巩固的干扰项池：当前单元词库，保证「看英文选中文」始终能凑出四选一
   const [drillPool, setDrillPool] = useState([]);
-  // 阅读理解 / 单元练习的历史最好成绩（按当前单元）
+  // 阅读理解 / 完形填空 / 单元练习的历史最好成绩（按当前单元）
   const [readingSummary, setReadingSummary] = useState(null);
+  const [clozeSummary, setClozeSummary] = useState(null);
   const [unitSummary, setUnitSummary] = useState(null);
   const [historyModal, setHistoryModal] = useState({ open: false, module: 'unit', title: '' });
 
@@ -154,7 +156,7 @@ export default function EnglishCenterPage() {
     };
   }, [activeUnit, version, grade, term]);
 
-  // 切换单元后刷新阅读理解 / 单元练习的最高分与练习次数
+  // 切换单元后刷新阅读理解 / 完形填空 / 单元练习的最高分与练习次数
   useEffect(() => {
     if (!activeUnit) {
       return undefined;
@@ -162,6 +164,7 @@ export default function EnglishCenterPage() {
     let cancelled = false;
     // 切换单元瞬间先清空，避免短暂显示上一个单元的成绩
     setReadingSummary(null);
+    setClozeSummary(null);
     setUnitSummary(null);
     getEnglishPracticeSummary({ module: 'reading', unit: activeUnit })
       .then((res) => {
@@ -169,6 +172,13 @@ export default function EnglishCenterPage() {
       })
       .catch(() => {
         if (!cancelled) setReadingSummary(null);
+      });
+    getEnglishPracticeSummary({ module: 'cloze', unit: activeUnit })
+      .then((res) => {
+        if (!cancelled) setClozeSummary(res?.data || null);
+      })
+      .catch(() => {
+        if (!cancelled) setClozeSummary(null);
       });
     getEnglishPracticeSummary({ module: 'unit', unit: activeUnit })
       .then((res) => {
@@ -398,6 +408,37 @@ export default function EnglishCenterPage() {
                       </>
                     ) : (
                       <span className="eng-mod-sub">短文 · 选择题 · 点击开始</span>
+                    )}
+                  </button>
+                  <button
+                    type="button"
+                    className="eng-mod-card eng-mod-cloze"
+                    onClick={() => go('/student/english/cloze', active.unit)}
+                  >
+                    <span className="eng-mod-icon"><FormOutlined /></span>
+                    <span className="eng-mod-title">完形填空</span>
+                    {clozeSummary?.attempts > 0 ? (
+                      <>
+                        <span className="eng-mod-sub">
+                          最高 {clozeSummary.bestScore} 分 · 已练 {clozeSummary.attempts} 次
+                        </span>
+                        <span
+                          className="eng-mod-history"
+                          role="link"
+                          tabIndex={0}
+                          onClick={(event) => openHistory(event, 'cloze', '完形填空')}
+                          onKeyDown={(event) => {
+                            if (event.key === 'Enter' || event.key === ' ') {
+                              event.preventDefault();
+                              openHistory(event, 'cloze', '完形填空');
+                            }
+                          }}
+                        >
+                          查看过往记录 ›
+                        </span>
+                      </>
+                    ) : (
+                      <span className="eng-mod-sub">短文 · 选词填空 · 点击开始</span>
                     )}
                   </button>
                   <button

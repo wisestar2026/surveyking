@@ -92,6 +92,11 @@ export function getEnglishReading(params) {
   return request.get('/english/student/reading', { params, timeout: 120000 });
 }
 
+/** 单元完形填空（多篇文章 + 每篇 15 空；无固化内容时 AI 生成 2 篇兜底） */
+export function getEnglishCloze(params) {
+  return request.get('/english/student/cloze', { params, timeout: 120000 });
+}
+
 /** 单元课文跟读（篇章 + 逐句中英文） */
 export function getEnglishReadAloud(params) {
   return request.get('/english/student/read-aloud', { params });

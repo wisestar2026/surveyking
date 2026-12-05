@@ -890,6 +890,7 @@ input.eng-dictation-field:focus {
 .eng-mod-grammar { background: #fdf1cf; color: #c1901a; }
 .eng-mod-unit { background: #d9f2df; color: #1f8f4d; }
 .eng-mod-reading { background: #d8ecfb; color: #176b9e; }
+.eng-mod-cloze { background: #e4e1fb; color: #5b4bc4; }
 .eng-mod-readaloud { background: #ffe6d8; color: #b3542a; }
 
 /* 句式通关：两个入口大卡（底部对齐，撑满容器） */
@@ -1290,6 +1291,7 @@ input.eng-dictation-field:focus {
 .eng-mod-grammar { background: linear-gradient(150deg, #fffdf5 0%, #fcf0cd 100%); }
 .eng-mod-unit { background: linear-gradient(150deg, #f5fcf7 0%, #dcf2e2 100%); }
 .eng-mod-reading { background: linear-gradient(150deg, #f4fbff 0%, #dceefb 100%); }
+.eng-mod-cloze { background: linear-gradient(150deg, #f8f6ff 0%, #e5e1fb 100%); }
 .eng-mod-readaloud { background: linear-gradient(150deg, #fff9f6 0%, #ffe7da 100%); }
 
 /* ---------- 通关首页：句式入口与单词分组 ---------- */

@@ -15,6 +15,7 @@ import cn.wisestar.server.domain.dto.english.EnglishPracticeSummaryView;
 import cn.wisestar.server.domain.dto.english.EnglishReadAloudView;
 import cn.wisestar.server.domain.dto.english.EnglishReviewCandidateView;
 import cn.wisestar.server.domain.dto.english.EnglishSectionProgressView;
+import cn.wisestar.server.domain.dto.english.EnglishClozeView;
 import cn.wisestar.server.domain.dto.english.EnglishReadingView;
 import cn.wisestar.server.domain.dto.english.EnglishScenarioView;
 import cn.wisestar.server.domain.dto.english.EnglishSentenceExercise;
@@ -30,8 +31,8 @@ import cn.wisestar.server.domain.dto.student.StudentPreviewCompleteView;
 import cn.wisestar.server.domain.dto.student.StudentQuestionView;
 import cn.wisestar.server.domain.dto.student.StudentWrongRedoRequest;
 import cn.wisestar.server.domain.dto.student.StudentWrongRedoView;
-import cn.wisestar.server.service.EnglishLearningRuleService;
-import cn.wisestar.server.service.EnglishPracticeRecordService;
+import cn.wisestar.server.service.EnglishClozeService;
+import cn.wisestar.server.service.EnglishLearningRuleService;import cn.wisestar.server.service.EnglishPracticeRecordService;
 import cn.wisestar.server.service.EnglishReadAloudService;
 import cn.wisestar.server.service.EnglishReadingService;
 import cn.wisestar.server.service.EnglishScenarioPackService;
@@ -72,6 +73,8 @@ public class EnglishStudentApi {
 	private final EnglishSentencePackService sentencePackService;
 
 	private final EnglishReadingService readingService;
+
+	private final EnglishClozeService clozeService;
 
 	private final EnglishReadAloudService readAloudService;
 
@@ -276,6 +279,18 @@ public class EnglishStudentApi {
 			@RequestParam(required = false) String term,
 			@RequestParam(required = false) String unit) {
 		return readingService.getReadings(version, grade, term, unit);
+	}
+
+	/**
+	 * 单元完形填空：读取已固化的多篇完形；无内容时生成 2 篇并缓存。
+	 */
+	@GetMapping("/cloze")
+	@PreAuthorize("isAuthenticated()")
+	public List<EnglishClozeView> cloze(@RequestParam(required = false) String version,
+			@RequestParam(required = false) String grade,
+			@RequestParam(required = false) String term,
+			@RequestParam(required = false) String unit) {
+		return clozeService.getClozes(version, grade, term, unit);
 	}
 
 	/**

@@ -44,6 +44,11 @@ public final class AiPromptKeys {
 	public static final String EN_READING = "en_reading";
 
 	/**
+	 * 英语·单元完形填空。
+	 */
+	public static final String EN_CLOZE = "en_cloze";
+
+	/**
 	 * 提示词元数据：key、中文名称、用途说明、内置默认提示词。
 	 */
 	public static class PromptMeta {
@@ -235,6 +240,31 @@ public final class AiPromptKeys {
 					+ "禁止使用 narrator / gymnasium / auditorium 这类超纲词，用 writer / sports hall / school hall；\n"
 					+ "5) explanation 用简短中文说明依据；所有字符串中的双引号必须转义，输出必须是合法 JSON。";
 
+	private static final String EN_CLOZE_DEFAULT =
+			"你是一名资深中小学英语教研员，擅长以中考完形填空真题为蓝本，为单元内容改编贴合学情的完形填空题。"
+					+ "用户会给你：年级、单元，以及本单元的核心单词和重点句子。请据此编写一篇带 15 个空格的完形填空，"
+					+ "直接输出一个 JSON 对象，不要输出任何解释、前后缀或代码块之外的文字。\n"
+					+ "JSON 结构必须严格如下：\n"
+					+ "{\n"
+					+ "  \"title\": \"短文标题(中文简短)\",\n"
+					+ "  \"passage\": \"英文短文，含 {{1}} … {{15}} 占位符\",\n"
+					+ "  \"passageZh\": \"短文中文参考译文\",\n"
+					+ "  \"blanks\": [\n"
+					+ "    {\"no\": 1, \"options\": [\"选项1\", \"选项2\", \"选项3\", \"选项4\"], "
+					+ "\"answer\": \"与正确选项逐字相同的文本\", \"answerIndex\": 0, \"explanation\": \"简短中文解析\"}\n"
+					+ "  ]\n"
+					+ "}\n"
+					+ "要求：\n"
+					+ "1) 短文必须是一篇连贯的记叙文或说明文，只有一个叙述者、一个主要场景、一条主线；"
+					+ "严禁把给定单词和句子逐条拼贴，原句逐字照抄最多 2 句；词汇难度符合该年级；\n"
+					+ "2) 全文恰好 15 个空，空位用 {{1}}、{{2}} … {{15}} 依次标注并取代被挖掉的词或短语；\n"
+					+ "3) 每空恰好 4 个选项、只有 1 个正确；干扰项必须与上下文语法一致但语义不符，"
+					+ "不得出现「All of the above」「None of the above」或两个都说得通的选项；\n"
+					+ "4) 选项不要带 A./B./C./D. 前缀；answerIndex 为 0-3 的正确下标，answer 必须与其中一个选项逐字相同；"
+					+ "每空正确答案必须能由上下文唯一确定；英文正文与选项中禁止出现中文（中文只写在 passageZh 与 explanation）；\n"
+					+ "5) explanation 用简短中文说明依据；任何字段内容里都禁止出现英文双引号字符，英文对话一律用单引号 '，"
+					+ "需要引用时用中文引号「」，保证 JSON 无需转义双引号；输出必须是合法 JSON。";
+
 	private static final List<PromptMeta> CATALOG = List.of(
 			new PromptMeta(QA, "AI 问答（智能陪学）", "学员对话问答与学习轨迹报告生成；留空使用内置默认（siliconflow.md）。",
 					QA_DEFAULT),
@@ -248,7 +278,9 @@ public final class AiPromptKeys {
 			new PromptMeta(EN_SENTENCE, "英语·单元句子同步练习", "围绕单元重点句式与核心词汇生成 20-25 道分层练习（选择/填空/连词成句/默写），输出严格 JSON。",
 					EN_SENTENCE_DEFAULT),
 			new PromptMeta(EN_READING, "英语·单元阅读理解", "为单元生成短文与 5 道阅读理解选择题，输出严格 JSON。",
-					EN_READING_DEFAULT));
+					EN_READING_DEFAULT),
+			new PromptMeta(EN_CLOZE, "英语·单元完形填空", "以中考完形填空真题为蓝本改编，每篇 15 空、每空 4 选项，输出严格 JSON。",
+					EN_CLOZE_DEFAULT));
 
 	/**
 	 * 返回全部场景提示词元数据（key、名称、说明、内置默认提示词）。

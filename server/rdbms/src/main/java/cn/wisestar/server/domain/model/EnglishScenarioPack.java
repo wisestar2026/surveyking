@@ -46,4 +46,7 @@ public class EnglishScenarioPack extends BaseModel {
 	/** 单元阅读理解 JSON（短文 + 选择题，首次访问时生成并缓存） */
 	private String readingContent;
 
+	/** 单元完形填空 JSON（15 空短文 + 每空选项，首次访问时生成并缓存） */
+	private String clozeContent;
+
 }

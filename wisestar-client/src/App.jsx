@@ -65,6 +65,7 @@ const EnglishWordLearnPage = lazy(() => import('./pages/student/EnglishWordLearn
 const EnglishWordPracticePage = lazy(() => import('./pages/student/EnglishWordPracticePage'));
 const EnglishWordUsePage = lazy(() => import('./pages/student/EnglishWordUsePage'));
 const EnglishReadingPage = lazy(() => import('./pages/student/EnglishReadingPage'));
+const EnglishClozePage = lazy(() => import('./pages/student/EnglishClozePage'));
 const EnglishReadAloudPage = lazy(() => import('./pages/student/EnglishReadAloudPage'));
 const EnglishSentenceLearnPage = lazy(() => import('./pages/student/EnglishSentenceLearnPage'));
 const EnglishGrammarLearnPage = lazy(() => import('./pages/student/EnglishGrammarLearnPage'));
@@ -206,6 +207,7 @@ export default function App() {
             <Route path="english/pattern-scenario" element={<EnglishPatternScenarioPage />} />
             {/* 英语智能复习（单词 / 重点句子 / 语法 三类） */}
             <Route path="english/reading" element={<EnglishReadingPage />} />
+            <Route path="english/cloze" element={<EnglishClozePage />} />
             <Route path="english/read-aloud" element={<EnglishReadAloudPage />} />
             <Route path="english/review" element={<EnglishReviewPage />} />
           </Route>
