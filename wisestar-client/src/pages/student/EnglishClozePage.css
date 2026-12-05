@@ -153,7 +153,7 @@
 .eng-cloze-opt.correct .eng-cloze-opt-label { background: #bdeed1; color: #187a45; }
 .eng-cloze-opt.wrong { border-color: #e26666; background: #ffecec; color: #b83b3b; }
 .eng-cloze-opt.wrong .eng-cloze-opt-label { background: #f8cfcf; color: #b83b3b; }
-.eng-cloze-explain { margin-top: calc(8 * var(--page-u)); padding: calc(8 * var(--page-u)) calc(12 * var(--page-u)); border-radius: calc(10 * var(--page-u)); background: #f3f7fb; color: #5b6570; font-size: calc(17 * var(--page-u)); line-height: 1.6; }
+.eng-cloze-explain { margin-top: calc(8 * var(--page-u)); padding: calc(8 * var(--page-u)) calc(12 * var(--page-u)); border-radius: calc(10 * var(--page-u)); background: #f3f7fb; color: #5b6570; font-size: calc(17 * var(--page-u)); line-height: 1.7; white-space: pre-line; text-align: left; }
 
 .eng-cloze-passage, .eng-cloze-rail { scrollbar-width: thin; scrollbar-color: #bfd9e8 transparent; }
 .eng-cloze-passage::-webkit-scrollbar, .eng-cloze-rail::-webkit-scrollbar { width: calc(8 * var(--page-u)); }

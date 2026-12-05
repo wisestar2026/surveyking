@@ -459,8 +459,10 @@ export default function EnglishReadingPage() {
               </div>
               {submitted && (
                 <div className={`eng-read-explain ${answers[qi] === q.answerIndex ? 'ok' : 'bad'}`}>
-                  {answers[qi] === q.answerIndex ? '回答正确' : `正确答案：${String.fromCharCode(65 + q.answerIndex)}`}
-                  {q.explanation ? ` · ${q.explanation}` : ''}
+                  <div className="eng-read-verdict">
+                    {answers[qi] === q.answerIndex ? '回答正确' : `正确答案：${String.fromCharCode(65 + q.answerIndex)}`}
+                  </div>
+                  {q.explanation ? <div className="eng-read-explain-body">解析：{q.explanation}</div> : null}
                 </div>
               )}
             </div>

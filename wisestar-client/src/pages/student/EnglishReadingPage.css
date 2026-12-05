@@ -150,6 +150,8 @@
 .eng-read-explain {
   margin-top: calc(12 * var(--page-u)); padding: calc(10 * var(--page-u)) calc(14 * var(--page-u)); border-radius: calc(12 * var(--page-u)); font-size: calc(19.5 * var(--page-u)); line-height: 1.7;
 }
+.eng-read-verdict { font-weight: 800; }
+.eng-read-explain-body { margin-top: calc(6 * var(--page-u)); font-size: calc(18 * var(--page-u)); font-weight: 500; color: #33414f; line-height: 1.8; white-space: pre-line; text-align: left; }
 .eng-read-explain.ok { background: #eaf9f0; color: #1b7c49; }
 .eng-read-explain.bad { background: #fff1ef; color: #b04835; }
 
