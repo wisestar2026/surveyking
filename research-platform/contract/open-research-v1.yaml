@@ -32,6 +32,62 @@ paths:
                     properties:
                       data:
                         $ref: '#/components/schemas/VerifyResult'
+  /open/research/v1/knowledge/subjects:
+    get:
+      summary: 学科列表（知识图谱页学科下拉）
+      security:
+        - ServiceToken: []
+      responses:
+        '200':
+          description: 统一响应，data 为学科数组
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        type: array
+                        items:
+                          $ref: '#/components/schemas/Subject'
+  /open/research/v1/knowledge/graph:
+    get:
+      summary: 知识点关系图谱（节点 + 前置/相关边）
+      description: |
+        按学科 + 可选年级/学期返回图谱。边方向 from -> to 表示「学 to 之前先完成 from」；
+        relation=prereq 为前置，related 为相关；strength 1=必须、2=建议。
+        同一学科内才允许连边，main 端保证无前置环。
+      security:
+        - ServiceToken: []
+      parameters:
+        - in: query
+          name: subjectId
+          required: true
+          schema:
+            type: string
+        - in: query
+          name: grade
+          required: false
+          schema:
+            type: string
+        - in: query
+          name: term
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: 统一响应，data 为图谱
+          content:
+            application/json:
+              schema:
+                allOf:
+                  - $ref: '#/components/schemas/ApiResponse'
+                  - type: object
+                    properties:
+                      data:
+                        $ref: '#/components/schemas/KnowledgeGraph'
   /open/research/v1/ping:
     get:
       summary: 连通性探针
@@ -64,6 +120,83 @@ components:
         username:
           type: string
         password:
+          type: string
+    Subject:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        code:
+          type: string
+        icon:
+          type: string
+        themeColor:
+          type: string
+        sort:
+          type: integer
+        chapterCount:
+          type: integer
+    KnowledgeGraph:
+      type: object
+      properties:
+        subjectId:
+          type: string
+        nodeCount:
+          type: integer
+        edgeCount:
+          type: integer
+        nodes:
+          type: array
+          items:
+            $ref: '#/components/schemas/KnowledgeNode'
+        edges:
+          type: array
+          items:
+            $ref: '#/components/schemas/KnowledgeEdge'
+    KnowledgeNode:
+      type: object
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        sectionId:
+          type: string
+        sectionName:
+          type: string
+        chapterId:
+          type: string
+        chapterName:
+          type: string
+        grade:
+          type: string
+        term:
+          type: string
+        importance:
+          type: string
+          description: key=重点 / minor=次重点 / normal=一般
+        sort:
+          type: integer
+    KnowledgeEdge:
+      type: object
+      properties:
+        id:
+          type: string
+        fromId:
+          type: string
+          description: 起点知识点（前置）
+        toId:
+          type: string
+          description: 终点知识点（后继）
+        relation:
+          type: string
+          description: prereq=前置 / related=相关
+        strength:
+          type: integer
+          description: 1=必须 / 2=建议
+        note:
           type: string
     VerifyResult:
       type: object

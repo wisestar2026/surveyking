@@ -78,6 +78,7 @@ const ChapterManagePage = lazy(() => import('./pages/knowledge/ChapterManagePage
 const SectionManagePage = lazy(() => import('./pages/knowledge/SectionManagePage'));
 const KnowledgePointManagePage = lazy(() => import('./pages/knowledge/KnowledgePointManagePage'));
 const PracticeStrategyPage = lazy(() => import('./pages/knowledge/PracticeStrategyPage'));
+const KnowledgeGraphPage = lazy(() => import('./pages/knowledge/KnowledgeGraphPage'));
 const StudentManagePage = lazy(() => import('./pages/student/StudentManagePage'));
 const StudentArchivePage = lazy(() => import('./pages/student/StudentArchivePage'));
 const OrderManagePage = lazy(() => import('./pages/student/OrderManagePage'));
@@ -311,6 +312,12 @@ export default function App() {
               path="/knowledge/strategy"
               element={
                 <AuthGuard required={['knowledge:strategy']}><PracticeStrategyPage /></AuthGuard>
+              }
+            />
+            <Route
+              path="/knowledge/graph"
+              element={
+                <AuthGuard required={['knowledge:graph:view']}><KnowledgeGraphPage /></AuthGuard>
               }
             />
 

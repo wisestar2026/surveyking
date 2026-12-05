@@ -45,6 +45,7 @@ import {
   ProfileOutlined,
   PartitionOutlined,
   BulbOutlined,
+  ApartmentOutlined,
   TeamOutlined,
   SolutionOutlined,
 } from '@ant-design/icons';
@@ -142,6 +143,7 @@ export default function MainLayout() {
         { key: '/knowledge/chapters', icon: <ProfileOutlined />, label: '章节管理', required: ['knowledge:list'] },
         { key: '/knowledge/sections', icon: <PartitionOutlined />, label: '小节管理', required: ['knowledge:list'] },
         { key: '/knowledge/points',   icon: <BulbOutlined />,    label: '知识点管理', required: ['knowledge:list'] },
+        { key: '/knowledge/graph',    icon: <ApartmentOutlined />, label: '知识图谱', required: ['knowledge:graph:view'] },
         { key: '/knowledge/strategy', icon: <SettingOutlined />, label: '出题策略', required: ['knowledge:strategy'] },
       ],
     },

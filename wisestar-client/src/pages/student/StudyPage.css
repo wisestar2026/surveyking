@@ -8,8 +8,8 @@
 
 .study-page {
   display: grid;
-  /* 左栏固定 400，中栏最多 768（640 加长 1/5，空间不足时收缩），右栏 260；整组相对全局居中 */
-  grid-template-columns: calc(400 * var(--page-u)) minmax(calc(440 * var(--page-u)), calc(768 * var(--page-u))) calc(260 * var(--page-u));
+  /* 左栏固定 400，中栏占满剩余空间（最多 1120，原右栏学习助手已移除）；整组相对全局居中 */
+  grid-template-columns: calc(400 * var(--page-u)) minmax(calc(560 * var(--page-u)), calc(1120 * var(--page-u)));
   gap: calc(18 * var(--page-u));
   align-items: stretch;
   justify-content: center;
@@ -34,6 +34,8 @@
 }
 .study-left-sub {
   margin-left: auto;
+  flex-shrink: 0;
+  white-space: nowrap;
   font-size: calc(18 * var(--page-u));
   font-weight: 600;
   color: #fff;
@@ -77,15 +79,16 @@
   align-items: center;
   gap: calc(6 * var(--page-u));
   min-width: 0;
-  font-size: calc(21 * var(--page-u));
+  font-size: calc(20 * var(--page-u));
   font-weight: 800;
   color: #2b4a6b;
+  line-height: 1.3;
 }
+/* 章节名过长时换行显示，不再省略号截断 */
 .study-chapter-title-text {
   min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 .study-chapter-badge {
   flex: 0 0 auto;
@@ -319,17 +322,18 @@
   flex-wrap: wrap;
   row-gap: calc(4 * var(--page-u));
   gap: calc(8 * var(--page-u));
-  font-size: calc(28.5 * var(--page-u));
+  font-size: calc(27 * var(--page-u));
   font-weight: 800;
   color: #2b4a6b;
 }
 .study-sec-title .study-kp-badge { flex-shrink: 0; }
+/* 小节名允许换行，长名不再省略号截断（中栏已加宽，常规名称仍单行） */
 .study-sec-name {
   flex: 0 1 auto;
   min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
 }
 .study-sec-imp {
   flex-shrink: 0;
@@ -415,10 +419,8 @@
 
 /* ---------- 中栏: 主内容 ---------- */
 .study-center {
-  padding: calc(20 * var(--page-u)) calc(16 * var(--page-u));
+  padding: calc(20 * var(--page-u)) calc(18 * var(--page-u));
   min-height: calc(420 * var(--page-u));
-  overflow-y: auto;
-  max-height: calc(100vh - calc(200 * var(--page-u)));
 }
 
 /* 未选中: 整体进度大图 */
@@ -609,7 +611,7 @@
 .study-dash-item.good { background: #f1faf3; }
 .study-dash-item.bad  { background: #fdf3f3; }
 .study-dash-item:hover { filter: brightness(0.97); }
-.study-dash-item-name { font-weight: 700; color: #2b4a6b; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.study-dash-item-name { font-weight: 700; color: #2b4a6b; white-space: normal; overflow-wrap: anywhere; }
 .study-dash-item-meta { flex-shrink: 0; font-size: calc(18 * var(--page-u)); font-weight: 700; color: #5b7a99; }
 /* 薄弱按小节聚合 */
 .study-dash-weak-sec {
@@ -705,54 +707,100 @@
   padding-left: calc(2 * var(--page-u));
 }
 
-/* ---------- 右栏: 学习助手 ---------- */
-.study-right {
-  padding: calc(20 * var(--page-u)) calc(18 * var(--page-u));
-  display: flex;
-  flex-direction: column;
-  gap: calc(16 * var(--page-u));
-  position: sticky;
-  top: 0;
-  align-self: flex-start;
-}
-.study-right-title { font-size: calc(25.5 * var(--page-u)); font-weight: 800; color: #2b4a6b; }
-
-/* AI 小鲸向导 */
-.study-ai {
-  background: linear-gradient(135deg, #eaf6ff, #dff0ff);
-  border-radius: calc(18 * var(--page-u));
-  padding: calc(16 * var(--page-u)) calc(18 * var(--page-u));
-  border: calc(1 * var(--page-u)) solid #cde7fb;
-}
-.study-ai-title { font-size: calc(22.5 * var(--page-u)); font-weight: 800; color: #1976d2; margin-bottom: calc(10 * var(--page-u)); }
-.study-ai-text {
-  font-size: calc(21 * var(--page-u));
-  color: #5b7a99;
-  line-height: 1.75;
-}
-
 /* ---------- 响应式 ---------- */
 /* ---------- 响应式：宽屏 → 平板横屏（≥1024 可用） ---------- */
 /* 紧凑桌面：三栏整体收窄，中栏自适应 */
 @media (max-width: 1360px) {
-  .study-page { grid-template-columns: calc(340 * var(--page-u)) minmax(0, 1fr) calc(220 * var(--page-u)); gap: calc(16 * var(--page-u)); }
+  .study-page { grid-template-columns: calc(340 * var(--page-u)) minmax(0, 1fr); gap: calc(16 * var(--page-u)); }
 }
-/* 小桌面：进一步收窄左右栏 */
+/* 小桌面：进一步收窄左栏 */
 @media (max-width: 1200px) {
-  .study-page { grid-template-columns: calc(300 * var(--page-u)) minmax(0, 1fr) calc(200 * var(--page-u)); gap: calc(14 * var(--page-u)); }
+  .study-page { grid-template-columns: calc(300 * var(--page-u)) minmax(0, 1fr); gap: calc(14 * var(--page-u)); }
 }
-/* 平板横屏：收起右栏学习助手，左栏 + 中栏两列，保证小节卡片完整显示 */
+/* 平板横屏：左栏 + 中栏两列，保证小节卡片完整显示 */
 @media (max-width: 1120px) {
   .study-page { grid-template-columns: calc(300 * var(--page-u)) minmax(0, 1fr); gap: calc(14 * var(--page-u)); }
-  .study-right { display: none; }
-  .study-left, .study-center { max-height: none; }
 }
 /* 窄屏兜底：单列堆叠 */
 @media (max-width: 1000px) {
   .study-page { grid-template-columns: 1fr; }
-  .study-left, .study-center { max-height: none; }
 }
 /* 窄屏左栏只有 300u，双倍徽章会挤掉章节名，收回到 42u 保证标题可读 */
 @media (max-width: 1200px) {
   .study-chapter-badge { max-width: calc(42 * var(--page-u)); max-height: calc(42 * var(--page-u)); }
+  .study-left-title { font-size: calc(21 * var(--page-u)); gap: calc(6 * var(--page-u)); }
+  .study-left-sub { font-size: calc(15 * var(--page-u)); padding: calc(2 * var(--page-u)) calc(8 * var(--page-u)); }
+}
+/* 中栏变窄时学习情况按 3 列排（5 张卡不再出现 4+1 落单） */
+@media (max-width: 1120px) {
+  .study-stat-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 760px) {
+  .study-stat-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* 小节前置知识点提示（知识图谱，只提示不拦截） */
+.study-kp-prereq {
+  margin-top: calc(10px * var(--page-u));
+  padding: calc(12px * var(--page-u)) calc(14px * var(--page-u));
+  border-radius: calc(12px * var(--page-u));
+  background: linear-gradient(135deg, #f0f7ff 0%, #f7fbff 100%);
+  border: 1px solid #d6e8ff;
+}
+
+.study-kp-prereq .study-kp-guide-title {
+  margin-bottom: calc(6px * var(--page-u));
+}
+
+.study-kp-prereq-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(10px * var(--page-u));
+  padding: calc(6px * var(--page-u)) calc(8px * var(--page-u));
+  border-radius: calc(8px * var(--page-u));
+  background: rgba(255, 255, 255, 0.75);
+  margin-top: calc(6px * var(--page-u));
+  font-size: calc(13px * var(--page-u));
+}
+
+.study-kp-prereq-item.is-done {
+  background: #f6ffed;
+}
+
+.study-kp-prereq-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: calc(6px * var(--page-u));
+  color: #1f3352;
+}
+
+.study-kp-prereq-name em {
+  font-style: normal;
+  font-size: calc(12px * var(--page-u));
+  color: #7b8aa3;
+}
+
+.study-kp-prereq-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(8px * var(--page-u));
+  white-space: nowrap;
+  color: #5b6b82;
+}
+
+.study-kp-prereq-meta b {
+  color: #d46b08;
+  font-weight: 600;
+}
+
+.study-kp-prereq-meta b.is-hint {
+  color: #1677ff;
+}
+
+.study-kp-prereq-tip {
+  margin-top: calc(8px * var(--page-u));
+  font-size: calc(12px * var(--page-u));
+  color: #8a97ab;
 }

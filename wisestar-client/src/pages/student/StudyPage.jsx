@@ -4,7 +4,7 @@
  * 功能:
  *   1. 左栏章节学海洲岛导航：后台配置的章节 → 小节（真实数据，按订单权限过滤）
  *   2. 中栏：学科概览 / 选中小节的学习内容（学习目标/内容概述/讲解要点）
- *   3. 右栏：快捷操作（进入知识点页预习/练习/试炼/错题）
+ *   3. 快捷操作（预习/练习/试炼/错题）放在每个小节行内
  *
  * 数据源:
  *   真实模式（studyContent.subjects 已加载且非空）：
@@ -18,7 +18,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { message } from 'antd';
 import useStudentStore, { SUBJECTS, masteryLevel } from '../../stores/useStudentStore';
-import { getStudySections, uploadActivity, getStudentStats } from '../../api/student';
+import { getStudySections, uploadActivity, getStudentStats, getSectionPrerequisites } from '../../api/student';
 import IconTile from '../../components/common/IconTile';
 import MasteryBadge from '../../components/common/MasteryBadge';
 import MasteryLegend from '../../components/common/MasteryLegend';
@@ -62,6 +62,8 @@ export default function StudyPage() {
   const [selectedKp, setSelectedKp] = useState(null);
   // 各章节的小节缓存（按章节 id 隔离，避免串数据）
   const [sectionsMap, setSectionsMap] = useState({});
+  // 选中小节的前置知识点提示（知识图谱，只提示不拦截）
+  const [prereqs, setPrereqs] = useState([]);
 
   // 真实学科模式：已加载真实学科（有权限）且当前学科为真实学科 id
   const visibleSubjects = getVisibleSubjects();
@@ -126,15 +128,22 @@ export default function StudyPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [realMode, selectedSection]);
 
+  // 选中小节 → 拉取前置知识点（只提示不拦截；接口失败静默降级）
+  useEffect(() => {
+    if (!realMode || !selectedSection?.id) {
+      setPrereqs([]);
+      return;
+    }
+    getSectionPrerequisites(selectedSection.id)
+      .then((res) => setPrereqs(res?.data || []))
+      .catch(() => setPrereqs([]));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [realMode, selectedSection]);
+
   // 章节完成度（mock）/ 小节数（真实）
   const avgProgress = chapters.length
     ? Math.round(chapters.reduce((sum, c) => sum + (c.progress || 0), 0) / chapters.length)
     : 0;
-
-  // AI 建议
-  const advice = (realMode ? selectedSection : selectedKp)
-    ? { text: realMode ? '选中小节后，点击该行右侧的「预习 / 练习 / 通关 / 错题」进入对应功能。' : '已选中知识点，点击该行右侧的「预习 / 练习 / 通关 / 错题」开始学习。' }
-    : { text: realMode ? `在「${realSubject?.name || subject.name}」的海域里，选择一个小节开始今天的研习吧。` : `在「${subject.name}」的海域里，挑选一个知识点开始今天的研习吧。` };
 
   // 小节行内快捷操作 → 知识点页（真实模式按小节进入；mock 按知识点进入）
   const navigateToAction = (target, action) => {
@@ -612,6 +621,24 @@ export default function StudyPage() {
             {realMode && selectedSection && (
               <div className="study-kp-detail study-kp-detail-inline">
                 <div className="study-kp-detail-title"><IconTile emoji="🌊" tone="teal" size="sm" /> {selectedSection.name}</div>
+                {prereqs.length > 0 && (
+                  <div className="study-kp-prereq">
+                    <div className="study-kp-guide-title"><IconTile emoji="🧩" tone="blue" size="xs" /> 建议先完成的前置知识点</div>
+                    {prereqs.map((item) => (
+                      <div className={`study-kp-prereq-item ${item.mastered ? 'is-done' : ''}`} key={`${item.knowledgePointId}-${item.targetKnowledgePointId}`}>
+                        <span className="study-kp-prereq-name">
+                          {item.mastered ? '✅' : '🔸'} {item.name}
+                          {item.chapterName ? <em>{item.chapterName}{item.sectionName ? ` · ${item.sectionName}` : ''}</em> : null}
+                        </span>
+                        <span className="study-kp-prereq-meta">
+                          <span>掌握率 {item.mastery}%</span>
+                          {item.strength === 1 ? <b>必须</b> : <b className="is-hint">建议</b>}
+                        </span>
+                      </div>
+                    ))}
+                    <div className="study-kp-prereq-tip">仅作学习建议，不影响本小节的预习、练习与检测。</div>
+                  </div>
+                )}
                 {sectionContent ? (
                   <>
                     <div className="study-kp-detail-desc">
@@ -681,17 +708,6 @@ export default function StudyPage() {
           </div>
         )}
       </main>
-
-      {/* ---- 右栏: 学习助手（四个快捷操作已移入各小节行内） ---- */}
-      <aside className="sll-card study-right">
-        <div className="study-right-title"><IconTile emoji="🐬" tone="sky" size="sm" /> 学习助手</div>
-
-        {/* AI 小鲸向导 */}
-        <div className="study-ai">
-          <div className="study-ai-title"><IconTile emoji="🐬" tone="sky" size="xs" /> AI 小鲸向导</div>
-          <div className="study-ai-text">{advice.text}</div>
-        </div>
-      </aside>
       </div>
     </div>
   );

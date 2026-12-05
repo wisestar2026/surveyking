@@ -345,3 +345,49 @@ export async function importKnowledgePoints(file) {
   formData.append('file', file);
   return importExcel('/api/knowledge-point/import', formData);
 }
+
+// ============================================================
+// 知识图谱（知识点前置/相关关系）
+// ============================================================
+
+/**
+ * 读取知识图谱（节点 + 关系边）
+ * 后端接口: GET /api/knowledge-graph/graph
+ * @param {Object} params - { subjectId(必填), grade?, term? }
+ * @returns {Object} data: { subjectId, nodes[], edges[], nodeCount, edgeCount }
+ *   节点: { id, name, sectionId, sectionName, chapterId, chapterName, grade, term, importance, sort }
+ *   边:   { id, fromId, toId, relation(prereq|related), strength(1|2), note }
+ * 调用方: KnowledgeGraphPage、教研平台只读图谱（后者走开放接口）
+ */
+export async function getKnowledgeGraph(params) {
+  return request.get('/knowledge-graph/graph', { params });
+}
+
+/**
+ * 保存关系边（同 from/to/relation 幂等更新；成环后端直接拒绝）
+ * 后端接口: POST /api/knowledge-graph/edge/save
+ * @param {Object} data - { fromId, toId, relation?, strength?, note? }
+ * @returns {string} data: 关系边 id
+ */
+export async function saveKnowledgeEdge(data) {
+  return request.post('/knowledge-graph/edge/save', data);
+}
+
+/**
+ * 删除关系边（逻辑删除）
+ * 后端接口: POST /api/knowledge-graph/edge/delete
+ * @param {string} id - 关系边 id
+ */
+export async function deleteKnowledgeEdge(id) {
+  return request.post('/knowledge-graph/edge/delete', { id });
+}
+
+/**
+ * 图谱自检（自环/端点缺失/跨学科/前置环路）
+ * 后端接口: GET /api/knowledge-graph/validate
+ * @param {Object} params - { subjectId?, grade?, term? }，subjectId 为空时校验全量
+ * @returns {Object} data: { ok, nodeCount, edgeCount, issues[] }
+ */
+export async function validateKnowledgeGraph(params) {
+  return request.get('/knowledge-graph/validate', { params });
+}

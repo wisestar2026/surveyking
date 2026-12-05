@@ -5,6 +5,7 @@ import { Spin } from 'antd'
 const LoginPage = lazy(() => import('./pages/LoginPage'))
 const MainLayout = lazy(() => import('./layouts/MainLayout'))
 const PlanListPage = lazy(() => import('./pages/PlanListPage'))
+const KnowledgeGraphPage = lazy(() => import('./pages/KnowledgeGraphPage'))
 
 const basename = (import.meta.env.BASE_URL || '/').replace(/\/$/, '') || '/'
 
@@ -23,6 +24,7 @@ export default function App() {
           <Route path="/" element={<MainLayout />}>
             <Route index element={<Navigate to="/plans" replace />} />
             <Route path="plans" element={<PlanListPage />} />
+            <Route path="graph" element={<KnowledgeGraphPage />} />
           </Route>
           <Route path="*" element={<Navigate to="/plans" replace />} />
         </Routes>

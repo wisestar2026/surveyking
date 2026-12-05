@@ -58,6 +58,10 @@ public final class PermissionConsts {
 	public static final String KNOWLEDGE_DELETE = "knowledge:delete";
 	/** 出题策略配置（全局默认题量/防重复窗口/缺题储备目标） */
 	public static final String KNOWLEDGE_STRATEGY = "knowledge:strategy";
+	/** 知识图谱（知识点前置关系）查看 */
+	public static final String KNOWLEDGE_GRAPH_VIEW = "knowledge:graph:view";
+	/** 知识图谱（知识点前置关系）编辑 */
+	public static final String KNOWLEDGE_GRAPH_EDIT = "knowledge:graph:edit";
 
 	/** 学员管理 */
 	public static final String STUDENT_LIST = "student:list";
@@ -304,7 +308,8 @@ public final class PermissionConsts {
 				ops(QUESTION_LIST, "查看", QUESTION_CREATE, "新增", QUESTION_UPDATE, "修改", QUESTION_DELETE, "删除")));
 		tree.add(node("knowledge", "知识管理",
 				ops(KNOWLEDGE_LIST, "查看", KNOWLEDGE_CREATE, "新增", KNOWLEDGE_UPDATE, "修改", KNOWLEDGE_DELETE, "删除",
-						KNOWLEDGE_STRATEGY, "出题策略")));
+						KNOWLEDGE_STRATEGY, "出题策略", KNOWLEDGE_GRAPH_VIEW, "图谱查看", KNOWLEDGE_GRAPH_EDIT,
+						"图谱编辑")));
 		tree.add(node("student", "学员管理",
 				ops(STUDENT_LIST, "查看", STUDENT_CREATE, "新增", STUDENT_UPDATE, "修改", STUDENT_DELETE, "删除",
 						STUDENT_SUPERVISION, "督学", STUDENT_ARCHIVE, "学员档案", STUDENT_ARCHIVE_EDIT, "档案编辑")));

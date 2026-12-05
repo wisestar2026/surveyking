@@ -264,3 +264,19 @@ export async function getStudentStats() {
 export async function addCoin(data) {
   return request.post('/student/coin', data);
 }
+
+// ------------------------------------------------------------
+// 学习前置提示（知识图谱只提示不拦截）
+// ------------------------------------------------------------
+
+/**
+ * 小节前置知识点（含本人掌握度，只用于提示）
+ * 后端接口: GET /api/knowledge-graph/section-prerequisites?sectionId=
+ * @param {string} sectionId - 小节 id
+ * @returns {Object} data: [{ knowledgePointId, name, sectionId, sectionName, chapterId,
+ *   chapterName, targetKnowledgePointId, targetKnowledgePointName, mastery, mastered, strength, relation }]
+ * 调用方: StudyPage 选中小节时展示「建议先完成」卡片
+ */
+export async function getSectionPrerequisites(sectionId) {
+  return request.get('/knowledge-graph/section-prerequisites', { params: { sectionId } });
+}

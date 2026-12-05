@@ -1,5 +1,5 @@
 import { Layout, Menu, Space, Tag, Typography, Button } from 'antd'
-import { FileTextOutlined, LogoutOutlined, ReadOutlined } from '@ant-design/icons'
+import { ApartmentOutlined, FileTextOutlined, LogoutOutlined, ReadOutlined } from '@ant-design/icons'
 import { Navigate, Outlet, useLocation, useNavigate } from 'react-router-dom'
 import { useAuthStore } from '../store/auth'
 
@@ -28,9 +28,12 @@ export default function MainLayout() {
         </Space>
         <Menu
           mode="horizontal"
-          selectedKeys={[location.pathname.startsWith('/plans') ? '/plans' : '/plans']}
+          selectedKeys={[location.pathname.startsWith('/graph') ? '/graph' : '/plans']}
           className="app-menu"
-          items={[{ key: '/plans', icon: <FileTextOutlined />, label: '班课方案' }]}
+          items={[
+            { key: '/plans', icon: <FileTextOutlined />, label: '班课方案' },
+            { key: '/graph', icon: <ApartmentOutlined />, label: '知识图谱' },
+          ]}
           onClick={({ key }) => navigate(key)}
         />
         <Space size={8}>

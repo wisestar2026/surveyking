@@ -5,6 +5,11 @@ import cn.wisestar.server.core.constant.ErrorCode;
 import cn.wisestar.server.core.exception.ErrorCodeException;
 import cn.wisestar.server.core.security.PasswordEncoder;
 import cn.wisestar.server.domain.dto.UserInfo;
+import cn.wisestar.server.domain.dto.knowledge.KnowledgeGraphQuery;
+import cn.wisestar.server.domain.dto.knowledge.KnowledgeGraphView;
+import cn.wisestar.server.domain.dto.knowledge.SubjectView;
+import cn.wisestar.server.service.KnowledgeGraphService;
+import cn.wisestar.server.service.SubjectService;
 import cn.wisestar.server.service.UserService;
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -46,6 +51,10 @@ public class OpenResearchApi {
 	private final UserService userService;
 
 	private final PasswordEncoder passwordEncoder;
+
+	private final KnowledgeGraphService knowledgeGraphService;
+
+	private final SubjectService subjectService;
 
 	@Value("${research.open.token:${RESEARCH_OPEN_TOKEN:dev-research-token}}")
 	private String openToken;
@@ -101,6 +110,29 @@ public class OpenResearchApi {
 	public Map<String, Object> ping(@RequestHeader(value = "X-Research-Token", required = false) String token) {
 		assertToken(token);
 		return Map.of("ok", true, "version", "v1");
+	}
+
+	/**
+	 * 学科列表（教研平台图谱页学科下拉用）。
+	 */
+	@GetMapping("/knowledge/subjects")
+	public List<SubjectView> knowledgeSubjects(
+			@RequestHeader(value = "X-Research-Token", required = false) String token) {
+		assertToken(token);
+		return subjectService.listSubjects();
+	}
+
+	/**
+	 * 知识点关系图谱（教研平台只读展示用）。
+	 *
+	 * <p>按学科 + 可选年级/学期返回知识点节点与前置/相关边，结构与管理端一致；
+	 * 仅读不写，编辑入口仍在 AI 自习室后台。</p>
+	 */
+	@GetMapping("/knowledge/graph")
+	public KnowledgeGraphView knowledgeGraph(@RequestHeader(value = "X-Research-Token", required = false) String token,
+			KnowledgeGraphQuery query) {
+		assertToken(token);
+		return knowledgeGraphService.loadGraph(query);
 	}
 
 	private void assertToken(String token) {
